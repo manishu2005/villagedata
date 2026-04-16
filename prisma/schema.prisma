@@ -1,0 +1,125 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+
+model State{
+  id      Int       @id @default(autoincrement())
+  code    String    @unique
+  name    String
+
+  districts District[]
+  @@index([name])
+  stateAccess StateAccess[]
+}
+
+model District{
+  id         Int       @id @default(autoincrement())
+  code       String  
+  name       String
+
+  stateId    Int?
+  state      State?      @relation(fields:[stateId], references:[id]) 
+
+  subdistricts SubDistrict[]
+
+  @@unique([code,stateId])
+  @@index([name])
+
+}
+
+model SubDistrict{
+  id          Int       @id @default(autoincrement())
+  code        String
+  name        String
+
+  districtId  Int?
+  district    District?    @relation(fields:[districtId], references:[id])
+
+  villages    Village[]
+
+  @@unique([code, districtId])
+  @@index([name])
+
+}
+
+model Village{
+  id            Int         @id @default(autoincrement())
+  code          String
+  name          String
+
+  subdistrictId  Int?
+  subdistrict     SubDistrict?   @relation(fields:[subdistrictId], references:[id])
+  @@unique([code, subdistrictId])
+  @@index([name])
+  @@index([subdistrictId])
+
+}
+
+model ApiKey {
+  id          Int      @id @default(autoincrement())
+  name        String
+  apiKey      String   @unique
+  apiSecret   String
+  userId      Int
+  status      String   @default("ACTIVE")
+  expiresAt   DateTime?   
+  createdAt   DateTime @default(now())
+  lastUsed    DateTime?
+
+  user        User @relation(fields: [userId], references: [id], onDelete:Cascade)
+}
+
+model ApiUsage{
+  id              Int         @id @default(autoincrement())
+  apiKey         String
+  count           Int         @default(0)
+  date            DateTime
+}
+
+model User{
+  id              Int         @id @default(autoincrement())
+  email           String      @unique
+  password        String 
+  bussinessName   String
+  phone           String
+  gstNumber       String?
+  role            String      @default("USER")
+  status          String      @default("PENDING")      
+  plan            String      @default("FREE")
+  createdAt        DateTime   @default(now())
+  lastActive       DateTime?
+
+  apiKeys         ApiKey[]
+  stateAccess     StateAccess[]
+}
+
+model StateAccess {
+  id               Int        @id  @default(autoincrement())
+  userId            Int
+  stateId           Int
+
+  user User   @relation(fields:[userId], references:[id])
+  state     State   @relation(fields:[stateId], references:[id])
+}
+
+model ApiLog{
+  id              Int       @id @default(autoincrement())
+  apiKey          String
+  userId          Int
+  endpoint        String
+  method          String
+  statusCode      Int
+  responseTime    Int
+  ip              String
+  createdAt       DateTime    @default(now())
+}

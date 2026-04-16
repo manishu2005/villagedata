@@ -1,0 +1,5659 @@
+subdistrict_code,subdistrict_name,district_code
+0,HIMACHAL PRADESH,0.0
+0,Chamba,23.0
+83,Pangi,23.0
+84,Chaurah,23.0
+85,Saluni,23.0
+86,Bhalai,23.0
+87,Dalhousie,23.0
+88,Bhattiyat,23.0
+89,Sihunta,23.0
+90,Chamba,23.0
+91,Holi,23.0
+92,Brahmaur,23.0
+0,Kangra,24.0
+93,Nurpur,24.0
+94,Indora,24.0
+95,Fatehpur,24.0
+96,Jawali,24.0
+97,Harchakian,24.0
+98,Shahpur,24.0
+99,Dharmsala,24.0
+100,Kangra,24.0
+101,Nagrota Bagwan,24.0
+102,Baroh,24.0
+103,Dera Gopipur,24.0
+104,Jawalamukhi,24.0
+105,Jaswan,24.0
+106,Rakkar,24.0
+107,Khundian,24.0
+108,Thural,24.0
+109,Dhira,24.0
+110,Jaisinghpur,24.0
+111,Palampur,24.0
+112,Baijnath,24.0
+113,Multhan,24.0
+0,Lahul & Spiti,25.0
+114,Udaipur,25.0
+115,Lahul,25.0
+116,Spiti,25.0
+0,Kullu,26.0
+117,Manali,26.0
+118,Kullu,26.0
+119,Sainj,26.0
+120,Banjar,26.0
+121,Ani,26.0
+122,Nermand,26.0
+0,Mandi,27.0
+123,Padhar,27.0
+124,Jogindarnagar,27.0
+125,Lad Bharol,27.0
+126,Sandhol,27.0
+127,Dharmpur,27.0
+128,Kotli,27.0
+129,Sarkaghat,27.0
+130,Bhadrota,27.0
+131,Baldwara,27.0
+132,Sundarnagar,27.0
+133,Mandi,27.0
+134,Aut,27.0
+135,Bali Chowki,27.0
+136,Thunag,27.0
+137,Chachyot,27.0
+138,Nihri,27.0
+139,Karsog,27.0
+0,Hamirpur,28.0
+140,Tira Sujanpur,28.0
+141,Nadaun,28.0
+142,Galore,28.0
+143,Hamirpur,28.0
+144,Barsar,28.0
+145,Dhatwal,28.0
+146,Bhoranj,28.0
+0,Una,29.0
+147,Bharwain,29.0
+148,Amb,29.0
+149,Bangana,29.0
+150,Una,29.0
+151,Haroli,29.0
+0,Bilaspur,30.0
+152,Ghumarwin,30.0
+153,Bharari,30.0
+154,Jhanduta,30.0
+155,Naina Devi,30.0
+156,Bilaspur Sadar,30.0
+157,Namhol,30.0
+0,Solan,31.0
+158,Arki,31.0
+159,Darlaghat,31.0
+160,Ramshahr,31.0
+161,Nalagarh,31.0
+162,Baddi,31.0
+163,Krishangarh,31.0
+164,Kasauli,31.0
+165,Solan,31.0
+166,Kandaghat,31.0
+0,Sirmaur,32.0
+167,Rajgarh,32.0
+168,Nohra,32.0
+169,Pachhad,32.0
+170,Renuka,32.0
+171,Dadahu,32.0
+172,Nahan,32.0
+173,Paonta Sahib,32.0
+174,Kamrau,32.0
+175,Shalai,32.0
+176,Ronhat,32.0
+0,Shimla,33.0
+177,Rampur,33.0
+178,Nankhari,33.0
+179,Kumharsain,33.0
+180,Seoni,33.0
+181,Shimla   ( Rural ),33.0
+182,Shimla (urban),33.0
+183,Junga,33.0
+184,Theog,33.0
+185,Chaupal,33.0
+186,Cheta,33.0
+187,Nerua,33.0
+188,Jubbal,33.0
+189,Kotkhai,33.0
+190,Tikar,33.0
+191,Rohru,33.0
+192,Chirgaon,33.0
+193,Dodra Kwar,33.0
+0,Kinnaur,34.0
+194,Hangrang,34.0
+195,Poo,34.0
+196,Morang,34.0
+197,Kalpa,34.0
+198,Nichar,34.0
+199,Sangla,34.0
+0,PUNJAB,0.0
+0,Gurdaspur,35.0
+200,Dhar Kalan,35.0
+201,Pathankot,35.0
+202,Gurdaspur,35.0
+203,Batala,35.0
+204,Dera Baba Nanak,35.0
+0,Kapurthala,36.0
+205,Bhulath,36.0
+206,Kapurthala,36.0
+207,Sultanpur Lodhi,36.0
+208,Phagwara,36.0
+0,Jalandhar,37.0
+209,Shahkot,37.0
+210,Nakodar,37.0
+211,Phillaur,37.0
+212,Jalandhar - I,37.0
+213,Jalandhar - II,37.0
+0,Hoshiarpur,38.0
+214,Dasua,38.0
+215,Mukerian,38.0
+216,Hoshiarpur,38.0
+217,Garhshankar,38.0
+0,Shahid Bhagat Singh Nagar,39.0
+218,Nawanshahr,39.0
+219,Balachaur,39.0
+0,Fatehgarh Sahib,40.0
+220,Bassi Pathana,40.0
+221,Fatehgarh Sahib,40.0
+222,Amloh,40.0
+223,Khamanon,40.0
+0,Ludhiana,41.0
+224,Samrala,41.0
+225,Khanna,41.0
+226,Payal,41.0
+227,Ludhiana (East),41.0
+228,Ludhiana (West),41.0
+229,Raikot,41.0
+230,Jagraon,41.0
+0,Moga,42.0
+231,Nihal Singhwala,42.0
+232,Bagha Purana,42.0
+233,Moga,42.0
+0,Firozpur,43.0
+234,Zira,43.0
+235,Firozpur,43.0
+236,Jalalabad,43.0
+237,Fazilka,43.0
+238,Abohar,43.0
+0,Muktsar,44.0
+239,Malout,44.0
+240,Gidderbaha,44.0
+241,Muktsar,44.0
+0,Faridkot,45.0
+242,Faridkot,45.0
+243,Jaitu,45.0
+0,Bathinda,46.0
+244,Rampura Phul,46.0
+245,Bathinda,46.0
+246,Talwandi Sabo,46.0
+0,Mansa,47.0
+247,Sardulgarh,47.0
+248,Budhlada,47.0
+249,Mansa,47.0
+0,Patiala,48.0
+250,Samana,48.0
+251,Patran,48.0
+252,Nabha,48.0
+253,Patiala,48.0
+254,Rajpura,48.0
+0,Amritsar,49.0
+255,Ajnala,49.0
+256,Amritsar -I,49.0
+257,Amritsar- II,49.0
+258,Baba Bakala,49.0
+0,Tarn Taran,50.0
+259,Tarn Taran,50.0
+260,Patti,50.0
+261,Khadur Sahib,50.0
+0,Rupnagar,51.0
+262,Anandpur Sahib,51.0
+263,Nangal,51.0
+264,Rup Nagar,51.0
+265,Chamkaur Sahib,51.0
+0,Sahibzada Ajit Singh Nagar,52.0
+266,Kharar,52.0
+267,SAS Nagar (Mohali),52.0
+268,Dera Bassi,52.0
+0,Sangrur,53.0
+269,Malerkotla,53.0
+270,Dhuri,53.0
+271,Sangrur,53.0
+272,Sunam,53.0
+273,Lehra,53.0
+274,Moonak,53.0
+0,Barnala,54.0
+275,Barnala,54.0
+276,Tapa,54.0
+0,HARYANA,0.0
+0,Panchkula,69.0
+356,Kalka,69.0
+357,Panchkula,69.0
+0,Ambala,70.0
+358,Naraingarh,70.0
+359,Ambala,70.0
+360,Barara,70.0
+0,Yamunanagar,71.0
+361,Jagadhri,71.0
+362,Bilaspur,71.0
+363,Chhachhrauli,71.0
+0,Kurukshetra,72.0
+364,Shahbad,72.0
+365,Pehowa,72.0
+366,Thanesar,72.0
+0,Kaithal,73.0
+367,Guhla,73.0
+368,Kaithal,73.0
+369,Fatehpur Pundri,73.0
+0,Karnal,74.0
+370,Nilokheri,74.0
+371,Indri,74.0
+372,Karnal,74.0
+373,Assandh,74.0
+374,Gharaunda,74.0
+0,Panipat,75.0
+375,Panipat,75.0
+376,Israna,75.0
+377,Samalkha,75.0
+0,Sonipat,76.0
+378,Gohana,76.0
+379,Ganaur,76.0
+380,Sonipat,76.0
+381,Kharkhoda,76.0
+0,Jind,77.0
+382,Narwana,77.0
+383,Jind,77.0
+384,Julana,77.0
+385,Safidon,77.0
+0,Fatehabad,78.0
+386,Ratia,78.0
+387,Tohana,78.0
+388,Fatehabad,78.0
+0,Sirsa,79.0
+389,Dabwali,79.0
+390,Sirsa,79.0
+391,Rania,79.0
+392,Ellenabad,79.0
+0,Hisar,80.0
+393,Adampur,80.0
+394,Hisar,80.0
+395,Narnaund,80.0
+396,Hansi,80.0
+0,Bhiwani,81.0
+397,Bawani Khera,81.0
+398,Bhiwani,81.0
+399,Tosham,81.0
+400,Siwani,81.0
+401,Loharu,81.0
+402,Dadri,81.0
+403,Badhra,81.0
+0,Rohtak,82.0
+404,Maham,82.0
+405,Rohtak,82.0
+406,Sampla,82.0
+0,Jhajjar,83.0
+407,Beri,83.0
+408,Bahadurgarh,83.0
+409,Jhajjar,83.0
+410,Matenhail,83.0
+0,Mahendragarh,84.0
+411,Mahendragarh,84.0
+412,Narnaul,84.0
+0,Rewari,85.0
+413,Kosli,85.0
+414,Rewari,85.0
+415,Bawal,85.0
+0,Gurgaon,86.0
+416,Pataudi,86.0
+417,Gurgaon,86.0
+418,Farrukhnagar,86.0
+419,Manesar,86.0
+420,Sohna,86.0
+0,Mewat,87.0
+421,Taoru,87.0
+422,Nuh,87.0
+423,Ferozepur Jhirka,87.0
+424,Punahana,87.0
+0,Faridabad,88.0
+425,Faridabad,88.0
+426,Ballabgarh,88.0
+0,Palwal,89.0
+427,Palwal,89.0
+428,Hathin,89.0
+429,Hodal,89.0
+0,RAJASTHAN,0.0
+0,Ganganagar,99.0
+457,Karanpur,99.0
+458,Ganganagar,99.0
+459,Sadulshahar,99.0
+460,Padampur,99.0
+461,Raisinghnagar,99.0
+462,Anupgarh,99.0
+463,Gharsana,99.0
+464,Vijainagar,99.0
+465,Suratgarh,99.0
+0,Hanumangarh,100.0
+466,Sangaria,100.0
+467,Tibi,100.0
+468,Hanumangarh,100.0
+469,Pilibanga,100.0
+470,Rawatsar,100.0
+471,Nohar,100.0
+472,Bhadra,100.0
+0,Bikaner,101.0
+473,Bikaner,101.0
+474,Poogal,101.0
+475,Lunkaransar,101.0
+476,Kolayat,101.0
+477,Nokha,101.0
+478,Khajuwala,101.0
+479,Chhatargarh,101.0
+480,Sridungargarh,101.0
+0,Churu,102.0
+481,Taranagar,102.0
+482,Rajgarh,102.0
+483,Sardarshahar,102.0
+484,Churu,102.0
+485,Ratangarh,102.0
+486,Sujangarh,102.0
+0,Jhunjhunun,103.0
+487,Jhunjhunun,103.0
+488,Chirawa,103.0
+489,Buhana,103.0
+490,Khetri,103.0
+491,Nawalgarh,103.0
+492,Udaipurwati,103.0
+0,Alwar,104.0
+493,Behror,104.0
+494,Mandawar,104.0
+495,Kotkasim,104.0
+496,Tijara,104.0
+497,Kishangarh Bas,104.0
+498,Ramgarh,104.0
+499,Alwar,104.0
+500,Bansur,104.0
+501,Thanagazi,104.0
+502,Rajgarh,104.0
+503,Lachhmangarh,104.0
+504,Kathumar,104.0
+0,Bharatpur,105.0
+505,Pahari,105.0
+506,Kaman,105.0
+507,Nagar,105.0
+508,Deeg,105.0
+509,Nadbai,105.0
+510,Kumher,105.0
+511,Bharatpur,105.0
+512,Weir,105.0
+513,Bayana,105.0
+514,Rupbas,105.0
+0,Dhaulpur,106.0
+515,Baseri,106.0
+516,Bari,106.0
+517,Sepau,106.0
+518,Dhaulpur,106.0
+519,Rajakhera,106.0
+0,Karauli,107.0
+520,Todabhim,107.0
+521,Nadoti,107.0
+522,Hindaun,107.0
+523,Karauli,107.0
+524,Mandrail,107.0
+525,Sapotra,107.0
+0,Sawai Madhopur,108.0
+526,Gangapur,108.0
+527,Bamanwas,108.0
+528,Malarna Doongar,108.0
+529,Bonli,108.0
+530,Chauth Ka Barwara,108.0
+531,Sawai Madhopur,108.0
+532,Khandar,108.0
+0,Dausa,109.0
+533,Baswa,109.0
+534,Mahwa,109.0
+535,Sikrai,109.0
+536,Dausa,109.0
+537,Lalsot,109.0
+0,Jaipur,110.0
+538,Kotputli,110.0
+539,Viratnagar,110.0
+540,Shahpura,110.0
+541,Chomu,110.0
+542,Phulera (Hq.Sambhar),110.0
+543,Mauzamabad,110.0
+544,Phagi,110.0
+545,Sanganer,110.0
+546,Jaipur,110.0
+547,Amber,110.0
+548,Jamwa Ramgarh,110.0
+549,Bassi,110.0
+550,Chaksu,110.0
+0,Sikar,111.0
+551,Fatehpur,111.0
+552,Lachhmangarh,111.0
+553,Sikar,111.0
+554,Danta Ramgarh,111.0
+555,Sri Madhopur,111.0
+556,Neem-Ka-Thana,111.0
+0,Nagaur,112.0
+557,Ladnu,112.0
+558,Didwana,112.0
+559,Jayal,112.0
+560,Nagaur,112.0
+561,Kheenvsar,112.0
+562,Merta,112.0
+563,Degana,112.0
+564,Parbatsar,112.0
+565,Makrana,112.0
+566,Nawa,112.0
+0,Jodhpur,113.0
+567,Phalodi,113.0
+568,Osian,113.0
+569,Bhopalgarh,113.0
+570,Jodhpur,113.0
+571,Shergarh,113.0
+572,Luni,113.0
+573,Bilara,113.0
+0,Jaisalmer,114.0
+574,Jaisalmer,114.0
+575,Pokaran,114.0
+576,Fatehgarh,114.0
+0,Barmer,115.0
+577,Sheo,115.0
+578,Baytoo,115.0
+579,Pachpadra,115.0
+580,Siwana,115.0
+581,Gudha Malani,115.0
+582,Barmer,115.0
+583,Ramsar,115.0
+584,Chohtan,115.0
+0,Jalor,116.0
+585,Sayla,116.0
+586,Ahore,116.0
+587,Jalor,116.0
+588,Bhinmal,116.0
+589,Bagora,116.0
+590,Sanchore,116.0
+591,Raniwara,116.0
+0,Sirohi,117.0
+592,Sheoganj,117.0
+593,Sirohi,117.0
+594,Pindwara,117.0
+595,Abu Road,117.0
+596,Reodar,117.0
+0,Pali,118.0
+597,Jaitaran,118.0
+598,Raipur,118.0
+599,Sojat,118.0
+600,Rohat,118.0
+601,Pali,118.0
+602,Marwar Junction,118.0
+603,Desuri,118.0
+604,Sumerpur,118.0
+605,Bali,118.0
+0,Ajmer,119.0
+606,Kishangarh,119.0
+607,Ajmer,119.0
+608,Peesangan,119.0
+609,Beawar,119.0
+610,Masuda,119.0
+611,Nasirabad,119.0
+612,Bhinay,119.0
+613,Sarwar,119.0
+614,Kekri,119.0
+0,Tonk,120.0
+615,Malpura,120.0
+616,Peeplu,120.0
+617,Niwai,120.0
+618,Tonk,120.0
+619,Todaraisingh,120.0
+620,Deoli,120.0
+621,Uniara,120.0
+0,Bundi,121.0
+622,Hindoli,121.0
+626,Bundi,121.0
+623,Nainwa,121.0
+624,Indragarh,121.0
+625,Keshoraipatan,121.0
+0,Bhilwara,122.0
+627,Asind,122.0
+628,Hurda,122.0
+629,Shahpura,122.0
+630,Banera,122.0
+631,Mandal,122.0
+632,Raipur,122.0
+633,Sahara,122.0
+634,Bhilwara,122.0
+635,Kotri,122.0
+636,Jahazpur,122.0
+637,Mandalgarh,122.0
+638,Beejoliya,122.0
+0,Rajsamand,123.0
+639,Bhim,123.0
+640,Deogarh,123.0
+641,Amet,123.0
+642,Kumbhalgarh,123.0
+643,Rajsamand,123.0
+644,Railmagra,123.0
+645,Nathdwara,123.0
+0,Dungarpur,124.0
+646,Dungarpur,124.0
+647,Aspur,124.0
+648,Sagwara,124.0
+649,Simalwara,124.0
+0,Banswara,125.0
+650,Ghatol,125.0
+651,Garhi,125.0
+652,Banswara,125.0
+653,Bagidora,125.0
+654,Kushalgarh,125.0
+0,Chittaurgarh,126.0
+655,Rashmi,126.0
+656,Gangrar,126.0
+657,Begun,126.0
+658,Rawatbhata,126.0
+659,Chittaurgarh,126.0
+660,Kapasan,126.0
+661,Dungla,126.0
+662,Bhadesar,126.0
+663,Nimbahera,126.0
+664,Bari Sadri,126.0
+0,Kota,127.0
+665,Pipalda,127.0
+666,Digod,127.0
+667,Ladpura,127.0
+668,Ramganj Mandi,127.0
+669,Sangod,127.0
+0,Baran,128.0
+670,Mangrol,128.0
+671,Antah,128.0
+672,Baran,128.0
+673,Atru,128.0
+674,Kishanganj,128.0
+675,Shahbad,128.0
+676,Chhabra,128.0
+677,Chhipabarod,128.0
+0,Jhalawar,129.0
+678,Khanpur,129.0
+679,Jhalrapatan,129.0
+680,Aklera,129.0
+681,Manohar Thana,129.0
+682,Pachpahar,129.0
+683,Pirawa,129.0
+684,Gangdhar,129.0
+0,Udaipur,130.0
+685,Mavli,130.0
+686,Gogunda,130.0
+687,Kotra,130.0
+688,Jhadol,130.0
+689,Girwa,130.0
+690,Vallabhnagar,130.0
+691,Lasadiya,130.0
+692,Salumbar,130.0
+693,Sarada,130.0
+694,Rishabhdeo,130.0
+695,Kherwara,130.0
+0,Pratapgarh,131.0
+696,Dhariawad,131.0
+697,Peepalkhoont,131.0
+698,Chhoti Sadri,131.0
+699,Pratapgarh,131.0
+700,Arnod,131.0
+0,BIHAR,0.0
+0,Pashchim Champaran,203.0
+1013,Sidhaw,203.0
+1014,Ramnagar,203.0
+1015,Gaunaha,203.0
+1016,Mainatanr,203.0
+1017,Narkatiaganj,203.0
+1018,Lauriya,203.0
+1019,Bagaha,203.0
+1020,Piprasi,203.0
+1021,Madhubani,203.0
+1022,Bhitaha,203.0
+1023,Thakrahan,203.0
+1024,Jogapatti,203.0
+1025,Chanpatia,203.0
+1026,Sikta,203.0
+1027,Majhaulia,203.0
+1028,Bettiah,203.0
+1029,Bairia,203.0
+1030,Nautan,203.0
+0,Purba Champaran,204.0
+1031,Raxaul,204.0
+1032,Adapur,204.0
+1033,Ramgarhwa,204.0
+1034,Sugauli,204.0
+1035,Banjaria,204.0
+1036,Narkatia,204.0
+1037,Bankatwa,204.0
+1038,Ghorasahan,204.0
+1039,Dhaka,204.0
+1040,Chiraia,204.0
+1041,Motihari,204.0
+1042,Turkaulia,204.0
+1043,Harsidhi,204.0
+1044,Paharpur,204.0
+1045,Areraj,204.0
+1046,Sangrampur,204.0
+1047,Kesaria,204.0
+1048,Kalyanpur,204.0
+1049,Kotwa,204.0
+1050,Piprakothi,204.0
+1051,Chakia(Pipra),204.0
+1052,Pakri Dayal,204.0
+1053,Patahi,204.0
+1054,Phenhara,204.0
+1055,Madhuban,204.0
+1056,Tetaria,204.0
+1057,Mehsi,204.0
+0,Sheohar,205.0
+1058,Purnahiya,205.0
+1059,Piprarhi,205.0
+1060,Sheohar,205.0
+1061,Dumri Katsari,205.0
+1062,Tariani Chowk,205.0
+0,Sitamarhi,206.0
+1063,Bairgania,206.0
+1064,Suppi,206.0
+1065,Majorganj,206.0
+1066,Sonbarsa,206.0
+1067,Parihar,206.0
+1068,Sursand,206.0
+1069,Bathnaha,206.0
+1070,Riga,206.0
+1071,Parsauni,206.0
+1072,Belsand,206.0
+1073,Runisaidpur,206.0
+1074,Dumra,206.0
+1075,Bajpatti,206.0
+1076,Charaut,206.0
+1077,Pupri,206.0
+1078,Nanpur,206.0
+1079,Bokhara,206.0
+0,Madhubani,207.0
+1080,Madhwapur,207.0
+1081,Harlakhi,207.0
+1082,Basopatti,207.0
+1083,Jainagar,207.0
+1084,Ladania,207.0
+1085,Laukaha,207.0
+1086,Laukahi,207.0
+1087,Phulparas,207.0
+1088,Babubarhi,207.0
+1089,Khajauli,207.0
+1090,Kaluahi,207.0
+1091,Benipatti,207.0
+1092,Bisfi,207.0
+1093,Madhubani,207.0
+1094,Pandaul,207.0
+1095,Rajnagar,207.0
+1096,Andhratharhi,207.0
+1097,Jhanjharpur,207.0
+1098,Ghoghardiha,207.0
+1099,Lakhnaur,207.0
+1100,Madhepur,207.0
+0,Supaul,208.0
+1101,Nirmali,208.0
+1102,Basantpur,208.0
+1103,Chhatapur,208.0
+1104,Pratapganj,208.0
+1105,Raghopur,208.0
+1106,Saraigarh Bhaptiyahi,208.0
+1107,Kishanpur,208.0
+1108,Marauna,208.0
+1109,Supaul,208.0
+1110,Pipra,208.0
+1111,Tribeniganj,208.0
+0,Araria,209.0
+1112,Narpatganj,209.0
+1113,Forbesganj,209.0
+1114,Bhargama,209.0
+1115,Raniganj,209.0
+1116,Araria,209.0
+1117,Kursakatta,209.0
+1118,Sikti,209.0
+1119,Palasi,209.0
+1120,Jokihat,209.0
+0,Kishanganj,210.0
+1121,Terhagachh,210.0
+1122,Dighalbank,210.0
+1123,Thakurganj,210.0
+1124,Pothia,210.0
+1125,Bahadurganj,210.0
+1126,Kochadhamin,210.0
+1127,Kishanganj,210.0
+0,Purnia,211.0
+1128,Banmankhi,211.0
+1129,Barhara,211.0
+1130,Bhawanipur,211.0
+1131,Rupauli,211.0
+1132,Dhamdaha,211.0
+1133,Krityanand Nagar,211.0
+1134,Purnia East,211.0
+1135,Kasba,211.0
+1136,Srinagar,211.0
+1137,Jalalgarh,211.0
+1138,Amour,211.0
+1139,Baisa,211.0
+1140,Baisi,211.0
+1141,Dagarua,211.0
+0,Katihar,212.0
+1142,Falka,212.0
+1143,Korha,212.0
+1144,Hasanganj,212.0
+1145,Kadwa,212.0
+1146,Balrampur,212.0
+1147,Barsoi,212.0
+1148,Azamnagar,212.0
+1149,Pranpur,212.0
+1150,Dandkhora,212.0
+1151,Katihar,212.0
+1152,Mansahi,212.0
+1153,Barari,212.0
+1154,Sameli,212.0
+1155,Kursela,212.0
+1156,Manihari,212.0
+1157,Amdabad,212.0
+0,Madhepura,213.0
+1158,Gamharia,213.0
+1159,Singheshwar,213.0
+1160,Ghailarh,213.0
+1161,Madhepura,213.0
+1162,Shankarpur,213.0
+1163,Kumarkhand,213.0
+1164,Murliganj,213.0
+1165,Gwalpara,213.0
+1166,Bihariganj,213.0
+1167,Kishanganj,213.0
+1168,Puraini,213.0
+1169,Alamnagar,213.0
+1170,Chausa,213.0
+0,Saharsa,214.0
+1171,Nauhatta,214.0
+1172,Satar Kataiya,214.0
+1173,Mahishi,214.0
+1174,Kahara,214.0
+1175,Saur Bazar,214.0
+1176,Patarghat,214.0
+1177,Sonbarsa,214.0
+1178,Simri Bakhtiarpur,214.0
+1179,Salkhua,214.0
+1180,Banma Itahri,214.0
+0,Darbhanga,215.0
+1181,Jale,215.0
+1182,Singhwara,215.0
+1183,Keotiranway,215.0
+1184,Darbhanga,215.0
+1185,Manigachhi,215.0
+1186,Tardih,215.0
+1187,Alinagar,215.0
+1188,Benipur,215.0
+1189,Bahadurpur,215.0
+1190,Hanumannagar,215.0
+1191,Hayaghat,215.0
+1192,Baheri,215.0
+1193,Biraul,215.0
+1194,Ghanshyampur,215.0
+1195,Kiratpur,215.0
+1196,Gora Bauram,215.0
+1197,Kusheshwar Asthan,215.0
+1198,Kusheshwar Asthan Purbi,215.0
+0,Muzaffarpur,216.0
+1199,Sahebganj,216.0
+1200,Baruraj (Motipur),216.0
+1201,Paroo,216.0
+1202,Saraiya,216.0
+1203,Marwan,216.0
+1204,Kanti,216.0
+1205,Minapur,216.0
+1206,Bochaha,216.0
+1207,Aurai,216.0
+1208,Katra,216.0
+1209,Gaighat,216.0
+1210,Bandra,216.0
+1211,Dholi (Moraul),216.0
+1212,Musahri,216.0
+1213,Kurhani,216.0
+1214,Sakra,216.0
+0,Gopalganj,217.0
+1215,Katiya,217.0
+1216,Bijaipur,217.0
+1217,Bhorey,217.0
+1218,Pach Deuri,217.0
+1219,Kuchaikote,217.0
+1220,Phulwaria,217.0
+1221,Hathua,217.0
+1222,Uchkagaon,217.0
+1223,Thawe,217.0
+1224,Gopalganj,217.0
+1225,Manjha,217.0
+1226,Barauli,217.0
+1227,Sidhwalia,217.0
+1228,Baikunthpur,217.0
+0,Siwan,218.0
+1229,Nautan,218.0
+1230,Siwan,218.0
+1231,Barharia,218.0
+1232,Goriakothi,218.0
+1233,Lakri Nabiganj,218.0
+1234,Basantpur,218.0
+1235,Bhagwanpur Hat,218.0
+1236,Maharajganj,218.0
+1237,Pachrukhi,218.0
+1238,Hussainganj,218.0
+1239,Ziradei,218.0
+1240,Mairwa,218.0
+1241,Guthani,218.0
+1242,Darauli,218.0
+1243,Andar,218.0
+1244,Raghunathpur,218.0
+1245,Hasanpura,218.0
+1246,Daraundha,218.0
+1247,Siswan,218.0
+0,Saran,219.0
+1248,Mashrakh,219.0
+1249,Panapur,219.0
+1250,Taraiya,219.0
+1251,Ishupur,219.0
+1252,Baniapur,219.0
+1253,Lahladpur,219.0
+1254,Ekma,219.0
+1255,Manjhi,219.0
+1256,Jalalpur,219.0
+1257,Revelganj,219.0
+1258,Chapra,219.0
+1259,Nagra,219.0
+1260,Marhaura,219.0
+1261,Amnour,219.0
+1262,Maker,219.0
+1263,Parsa,219.0
+1264,Dariapur,219.0
+1265,Garkha,219.0
+1266,Dighwara,219.0
+1267,Sonepur,219.0
+0,Vaishali,220.0
+1268,Vaishali,220.0
+1269,Paterhi Belsar,220.0
+1270,Lalganj,220.0
+1271,Bhagwanpur,220.0
+1272,Goraul,220.0
+1273,Chehra Kalan,220.0
+1274,Patepur,220.0
+1275,Mahua,220.0
+1276,Jandaha,220.0
+1277,Raja Pakar,220.0
+1278,Hajipur,220.0
+1279,Raghopur,220.0
+1280,Bidupur,220.0
+1281,Desri,220.0
+1282,Sahdai Buzurg,220.0
+1283,Mahnar,220.0
+0,Samastipur,221.0
+1284,Kalyanpur,221.0
+1285,Warisnagar,221.0
+1286,Shivaji Nagar,221.0
+1287,Khanpur,221.0
+1288,Samastipur,221.0
+1289,Pusa,221.0
+1290,Tajpur,221.0
+1291,Morwa,221.0
+1292,Patori,221.0
+1293,Mohanpur,221.0
+1294,Mohiuddinagar,221.0
+1295,Sarairanjan,221.0
+1296,Vidyapati Nagar,221.0
+1297,Dalsinghsarai,221.0
+1298,Ujiarpur,221.0
+1299,Bibhutpur,221.0
+1300,Rosera,221.0
+1301,Singhia,221.0
+1302,Hasanpur,221.0
+1303,Bithan,221.0
+0,Begusarai,222.0
+1304,Khudabandpur,222.0
+1305,Chhorahi,222.0
+1306,Garhpura,222.0
+1307,Cheria Bariarpur,222.0
+1308,Bhagwanpur,222.0
+1309,Mansurchak,222.0
+1310,Bachhwara,222.0
+1311,Teghra,222.0
+1312,Barauni,222.0
+1313,Birpur,222.0
+1314,Begusarai,222.0
+1315,Naokothi,222.0
+1316,Bakhri,222.0
+1317,Dandari,222.0
+1318,Sahebpur Kamal,222.0
+1319,Balia,222.0
+1320,Matihani,222.0
+1321,Shamho Akha Kurha,222.0
+0,Khagaria,223.0
+1322,Alauli,223.0
+1323,Khagaria,223.0
+1324,Mansi,223.0
+1325,Chautham,223.0
+1326,Beldaur,223.0
+1327,Gogri,223.0
+1328,Parbatta,223.0
+0,Bhagalpur,224.0
+1329,Narayanpur,224.0
+1330,Bihpur,224.0
+1331,Kharik,224.0
+1332,Naugachhia,224.0
+1333,Rangra Chowk,224.0
+1334,Gopalpur,224.0
+1335,Pirpainti,224.0
+1336,Colgong,224.0
+1337,Ismailpur,224.0
+1338,Sabour,224.0
+1339,Nathnagar,224.0
+1340,Sultanganj,224.0
+1341,Shahkund,224.0
+1342,Goradih,224.0
+1343,Jagdishpur,224.0
+1344,Sonhaula,224.0
+0,Banka,225.0
+1345,Shambhuganj,225.0
+1346,Amarpur,225.0
+1347,Rajaun,225.0
+1348,Dhuraiya,225.0
+1349,Barahat,225.0
+1350,Banka,225.0
+1351,Phulidumar,225.0
+1352,Belhar,225.0
+1353,Chanan,225.0
+1354,Katoria,225.0
+1355,Bausi,225.0
+0,Munger,226.0
+1356,Munger,226.0
+1357,Bariarpur,226.0
+1358,Jamalpur,226.0
+1359,Dharhara,226.0
+1360,Kharagpur,226.0
+1361,Asarganj,226.0
+1362,Tarapur,226.0
+1363,Tetiha Bambor,226.0
+1364,Sangrampur,226.0
+0,Lakhisarai,227.0
+1365,Barahiya,227.0
+1366,Pipariya,227.0
+1367,Surajgarha,227.0
+1368,Lakhisarai,227.0
+1369,Chanan*,227.0
+1370,Ramgarh Chowk,227.0
+1371,Halsi,227.0
+0,Sheikhpura,228.0
+1372,Barbigha,228.0
+1373,Shekhopur Sarai,228.0
+1374,Sheikhpura,228.0
+1375,Ghat Kusumbha,228.0
+1376,Chewara,228.0
+1377,Ariari,228.0
+0,Nalanda,229.0
+1378,Karai Parsurai,229.0
+1379,Nagar Nausa,229.0
+1380,Harnaut,229.0
+1381,Chandi,229.0
+1382,Rahui,229.0
+1383,Bind,229.0
+1384,Sarmera,229.0
+1385,Asthawan,229.0
+1386,Bihar,229.0
+1387,Noorsarai,229.0
+1388,Tharthari,229.0
+1389,Parbalpur,229.0
+1390,Hilsa,229.0
+1391,Ekangarsarai,229.0
+1392,Islampur,229.0
+1393,Ben,229.0
+1394,Rajgir,229.0
+1395,Silao,229.0
+1396,Giriak,229.0
+1397,Katrisarai,229.0
+0,Patna,230.0
+1398,Maner,230.0
+1399,Dinapur-Cum-Khagaul,230.0
+1400,Patna Rural,230.0
+1401,Sampatchak,230.0
+1402,Phulwari,230.0
+1403,Bihta,230.0
+1404,Naubatpur,230.0
+1405,Bikram,230.0
+1406,Dulhin Bazar,230.0
+1407,Paliganj,230.0
+1408,Masaurhi,230.0
+1409,Dhanarua,230.0
+1410,Punpun,230.0
+1411,Fatwah,230.0
+1412,Daniawan,230.0
+1413,Khusrupur,230.0
+1414,Bakhtiarpur,230.0
+1415,Athmalgola,230.0
+1416,Belchhi,230.0
+1417,Barh,230.0
+1418,Pandarak,230.0
+1419,Ghoswari,230.0
+1420,Mokameh,230.0
+0,Bhojpur,231.0
+1421,Shahpur,231.0
+1422,Arrah,231.0
+1423,Barhara,231.0
+1424,Koilwar,231.0
+1425,Sandesh,231.0
+1426,Udwant Nagar,231.0
+1427,Behea,231.0
+1428,Jagdishpur,231.0
+1429,Piro,231.0
+1430,Charpokhari,231.0
+1431,Garhani,231.0
+1432,Agiaon,231.0
+1433,Tarari,231.0
+1434,Sahar,231.0
+0,Buxar,232.0
+1435,Simri,232.0
+1436,Chakki,232.0
+1437,Barhampur,232.0
+1438,Chaugain,232.0
+1439,Kesath,232.0
+1440,Dumraon,232.0
+1441,Buxar,232.0
+1442,Chausa,232.0
+1443,Rajpur,232.0
+1444,Itarhi,232.0
+1445,Nawanagar,232.0
+0,Kaimur (Bhabua),233.0
+1446,Ramgarh,233.0
+1447,Nuaon,233.0
+1448,Kudra,233.0
+1449,Mohania,233.0
+1450,Durgawati,233.0
+1451,Chand,233.0
+1452,Chainpur,233.0
+1453,Bhabua,233.0
+1454,Rampur,233.0
+1455,Bhagwanpur,233.0
+1456,Adhaura,233.0
+0,Rohtas,234.0
+1457,Kochas,234.0
+1458,Dinara,234.0
+1459,Dawath,234.0
+1460,Suryapura,234.0
+1461,Bikramganj,234.0
+1462,Karakat,234.0
+1463,Nasriganj,234.0
+1464,Rajpur,234.0
+1465,Sanjhauli,234.0
+1466,Nokha,234.0
+1467,Kargahar,234.0
+1468,Chenari,234.0
+1469,Nauhatta,234.0
+1470,Sheosagar,234.0
+1471,Sasaram,234.0
+1472,Akorhi Gola,234.0
+1473,Dehri,234.0
+1474,Tilouthu,234.0
+1475,Rohtas,234.0
+0,Aurangabad,235.0
+1476,Daudnagar,235.0
+1477,Haspura,235.0
+1478,Goh,235.0
+1479,Rafiganj,235.0
+1480,Obra,235.0
+1481,Aurangabad,235.0
+1482,Barun,235.0
+1483,Nabinagar,235.0
+1484,Kutumba,235.0
+1485,Deo,235.0
+1486,Madanpur,235.0
+0,Gaya,236.0
+1487,Konch,236.0
+1488,Tikari,236.0
+1489,Belaganj,236.0
+1490,Khizirsarai,236.0
+1491,Neem Chak Bathani,236.0
+1492,Muhra,236.0
+1493,Atri,236.0
+1494,Manpur,236.0
+1495,Gaya Town C.D.Block,236.0
+1496,Paraiya,236.0
+1497,Guraru,236.0
+1498,Gurua,236.0
+1499,Amas,236.0
+1500,Banke Bazar,236.0
+1501,Imamganj,236.0
+1502,Dumaria,236.0
+1503,Sherghati,236.0
+1504,Dobhi,236.0
+1505,Bodh Gaya,236.0
+1506,Tan Kuppa,236.0
+1507,Wazirganj,236.0
+1508,Fatehpur,236.0
+1509,Mohanpur,236.0
+1510,Barachatti,236.0
+0,Nawada,237.0
+1511,Nardiganj,237.0
+1512,Nawada,237.0
+1513,Warisaliganj,237.0
+1514,Kashi Chak,237.0
+1515,Pakribarawan,237.0
+1516,Kawakol,237.0
+1517,Roh,237.0
+1518,Gobindpur,237.0
+1519,Akbarpur,237.0
+1520,Hisua,237.0
+1521,Narhat,237.0
+1522,Meskaur,237.0
+1523,Sirdala,237.0
+1524,Rajauli,237.0
+0,Jamui,238.0
+1525,Islamnagar Aliganj,238.0
+1526,Sikandra,238.0
+1527,Jamui,238.0
+1528,Barhat,238.0
+1529,Lakshmipur,238.0
+1530,Jhajha,238.0
+1531,Gidhaur,238.0
+1532,Khaira,238.0
+1533,Sono,238.0
+1534,Chakai,238.0
+0,Jehanabad,239.0
+1535,Ratni Faridpur,239.0
+1536,Jehanabad,239.0
+1537,Kako,239.0
+1538,Modanganj,239.0
+1539,Ghoshi,239.0
+1540,Makhdumpur,239.0
+1541,Hulasganj,239.0
+0,Arwal,240.0
+1542,Arwal,240.0
+1543,Kaler,240.0
+1544.0,Karpi,240.0
+1545.0,Sonbhadra Banshi Suryapur,240.0
+1546.0,Kurtha,240.0
+0.0,SIKKIM,0.0
+0.0,North  District,241.0
+1547.0,Chungthang,241.0
+1548.0,Mangan,241.0
+0.0,West District,242.0
+1549.0,Gyalshing,242.0
+1550.0,Soreng,242.0
+0.0,South District,243.0
+1551.0,Namchi,243.0
+1552.0,Ravong,243.0
+0.0,East District,244.0
+1553.0,Gangtok,244.0
+1554.0,Pakyong,244.0
+1555.0,Rongli,244.0
+0.0,ARUNACHAL PRADESH,0.0
+0.0,Tawang,245.0
+1556.0,Zemithang,245.0
+1557.0,Lumla,245.0
+1558.0,Dudunghar,245.0
+1559.0,Tawang,245.0
+1560.0,Kitpi,245.0
+1561.0,Jang,245.0
+1562.0,Lhou,245.0
+1563.0,Mukto,245.0
+1564.0,Bongkhar,245.0
+1565.0,Thingbu,245.0
+0.0,West Kameng,246.0
+1566.0,Dirang,246.0
+1567.0,Thembang,246.0
+1568.0,Nafra,246.0
+1569.0,Bomdila,246.0
+1570.0,Kalaktang,246.0
+1571.0,Shergaon,246.0
+1572.0,Rupa,246.0
+1573.0,Singchung,246.0
+1574.0,Jamiri,246.0
+1575.0,Thrizino,246.0
+1576.0,Bhalukpong,246.0
+1577.0,Kamengbari-Doimara,246.0
+1578.0,Balemu,246.0
+0.0,East Kameng,247.0
+1579.0,Seijosa,247.0
+1580.0,Dissing-Passo,247.0
+1581.0,Pakke-Kessang,247.0
+1582.0,Pizirang(Veo),247.0
+1583.0,Richukrong,247.0
+1584.0,Seppa,247.0
+1585.0,Lada,247.0
+1586.0,Bameng,247.0
+1587.0,Pipu-Dipu,247.0
+1588.0,Gyawe Purang,247.0
+1589.0,Khenewa,247.0
+1590.0,Chayangtajo,247.0
+1591.0,Sawa,247.0
+0.0,Papum Pare,248.0
+1592.0,Balijan,248.0
+1593.0,Banderdawa,248.0
+1594.0,Sangdupota (Besar Nello),248.0
+1595.0,Taraso,248.0
+1596.0,Itanagar,248.0
+1597.0,Naharlagun,248.0
+1598.0,Doimukh,248.0
+1599.0,Gumto,248.0
+1600.0,Toru,248.0
+1601.0,Sagalee,248.0
+1602.0,Parang,248.0
+1603.0,Leporiang,248.0
+1604.0,Mengio,248.0
+1605.0,Kimin,248.0
+1606.0,Kakoi,248.0
+0.0,Upper Subansiri,249.0
+1607.0,Taksing,249.0
+1608.0,Limeking,249.0
+1609.0,Nacho,249.0
+1610.0,Siyum,249.0
+1611.0,Taliha,249.0
+1612.0,Payeng,249.0
+1613.0,Giba,249.0
+1614.0,Chetam (Peer Yapu),249.0
+1615.0,Daporijo,249.0
+1616.0,Puchi Geko,249.0
+1617.0,Dumporijo,249.0
+1618.0,Gussar,249.0
+1619.0,Gite-Ripa,249.0
+1620.0,Baririjo,249.0
+1621.0,Maro,249.0
+0.0,West Siang,250.0
+1622.0,Mechuka,250.0
+1623.0,Monigong,250.0
+1624.0,Pidi,250.0
+1625.0,Payum,250.0
+1626.0,Tato,250.0
+1627.0,Kaying,250.0
+1628.0,Darak,250.0
+1629.0,Kamba,250.0
+1630.0,Rumgong,250.0
+1631.0,Jomlo Mobuk,250.0
+1632.0,Liromoba,250.0
+1633.0,Yomcha,250.0
+1634.0,Aalo,250.0
+1635.0,Tirbin,250.0
+1636.0,Basar,250.0
+1637.0,Daring,250.0
+1638.0,Gensi,250.0
+1639.0,Sibe,250.0
+1640.0,Likabali,250.0
+1641.0,Kangku,250.0
+1642.0,Bagra,250.0
+0.0,East Siang,251.0
+1643.0,Boleng,251.0
+1644.0,Riga,251.0
+1645.0,Pangin,251.0
+1646.0,Kebang,251.0
+1647.0,Rebo-Perging,251.0
+1648.0,Koyu,251.0
+1649.0,Kora,251.0
+1650.0,Nari,251.0
+1651.0,New Seren,251.0
+1652.0,Bilat,251.0
+1653.0,Ruksin,251.0
+1654.0,Sille-Oyan,251.0
+1655.0,Pasighat,251.0
+1656.0,Mebo,251.0
+1657.0,Namsing,251.0
+0.0,Upper Siang,252.0
+1658.0,Tuting,252.0
+1659.0,Migging,252.0
+1660.0,Palling,252.0
+1661.0,Gelling,252.0
+1662.0,Singa,252.0
+1663.0,Yingkiong,252.0
+1664.0,Jengging,252.0
+1665.0,Geku,252.0
+1666.0,Mariyang,252.0
+1667.0,Mopom ( Adipasi ),252.0
+1668.0,Katan,252.0
+0.0,Changlang,253.0
+1669.0,Khimiyong,253.0
+1670.0,Yatdam,253.0
+1671.0,Changlang,253.0
+1672.0,Namtok,253.0
+1673.0,Manmao,253.0
+1674.0,Renuk,253.0
+1675.0,Lyngok-Longtoi,253.0
+1676.0,Nampong,253.0
+1677.0,Tikhak Rima Putok,253.0
+1678.0,Jairampur,253.0
+1679.0,Vijoynagar,253.0
+1680.0,Miao,253.0
+1681.0,Kharsang,253.0
+1682.0,Diyun,253.0
+1683.0,Bordumsa,253.0
+0.0,Tirap,254.0
+1684.0,Namsang,254.0
+1685.0,Soha,254.0
+1686.0,Khonsa,254.0
+1687.0,Dadam,254.0
+1688.0,Kanubari,254.0
+1689.0,Lawnu,254.0
+1690.0,Longding,254.0
+1691.0,Pumao,254.0
+1692.0,Pangchao,254.0
+1693.0,Wakka,254.0
+1694.0,Laju,254.0
+0.0,Lower Subansiri,255.0
+1695.0,Ziro (Sadar),255.0
+1696.0,Old Ziro,255.0
+1697.0,Yachuli,255.0
+1698.0,Yazali,255.0
+1699.0,Pistana,255.0
+1700.0,Kamporijo,255.0
+1701.0,Dollungmukh,255.0
+1702.0,Raga,255.0
+0.0,Kurung Kumey,256.0
+1703.0,Palin,256.0
+1704.0,Yangte,256.0
+1705.0,Sangram,256.0
+1706.0,Nyapin,256.0
+1707.0,Phassang,256.0
+1708.0,Koloriang,256.0
+1709.0,Chambang,256.0
+1710.0,Gangte,256.0
+1711.0,Tarak-Lengdi,256.0
+1712.0,Sarli,256.0
+1713.0,Parsi-Parlo,256.0
+1714.0,Damin,256.0
+1715.0,Longding Koling (Pipsorang),256.0
+1716.0,Tali,256.0
+0.0,Dibang Valley,257.0
+1717.0,Mipi,257.0
+1718.0,Anini,257.0
+1719.0,Etalin,257.0
+1720.0,Anelih,257.0
+1721.0,Kronli (Arzoo circle),257.0
+0.0,Lower Dibang Valley,258.0
+1722.0,Hunli,258.0
+1723.0,Desali,258.0
+1724.0,Roing,258.0
+1725.0,Dambuk,258.0
+1726.0,Tinali ( Paglam ),258.0
+1727.0,Koronu,258.0
+0.0,Lohit,259.0
+1728.0,Sunpura,259.0
+1729.0,Tezu,259.0
+1730.0,Wakro,259.0
+1731.0,Chongkham,259.0
+1732.0,Namsai,259.0
+1733.0,Lathao,259.0
+1734.0,Piyong,259.0
+1735.0,Lekang (Mahadevpur),259.0
+0.0,Anjaw,260.0
+1736.0,Hayuliang,260.0
+1737.0,Manchal,260.0
+1738.0,Goiliang,260.0
+1739.0,Chaglagam,260.0
+1740.0,Metengliang,260.0
+1741.0,Kibithoo,260.0
+1742.0,Walong,260.0
+1743.0,Hawai,260.0
+0.0,NAGALAND,0.0
+0.0,Mon,261.0
+1744.0,Naginimora,261.0
+1745.0,Tizit,261.0
+1746.0,Hunta,261.0
+1747.0,Shangnyu,261.0
+1748.0,Mon Sadar,261.0
+1749.0,Wakching,261.0
+1750.0,Aboi,261.0
+1751.0,Longshen,261.0
+1752.0,Phomching,261.0
+1753.0,Chen,261.0
+1754.0,Angjangyang,261.0
+1755.0,Mopong,261.0
+1756.0,Tobu,261.0
+1757.0,Monyakshu,261.0
+0.0,Mokokchung,262.0
+1758.0,Longchem,262.0
+1759.0,Alongkima,262.0
+1760.0,Tuli,262.0
+1761.0,Changtongya,262.0
+1762.0,Chuchuyimlang,262.0
+1763.0,Kubolong,262.0
+1764.0,Mangkolemba,262.0
+1765.0,Merangmen,262.0
+1766.0,Ongpangkong,262.0
+0.0,Zunheboto,263.0
+1767.0,V.K.,263.0
+1768.0,Akuluto,263.0
+1769.0,Suruhuto,263.0
+1770.0,Asuto,263.0
+1771.0,Aghunato,263.0
+1772.0,Zunheboto Sadar,263.0
+1773.0,Atoizu,263.0
+1774.0,Akuhaito,263.0
+1775.0,Pughoboto,263.0
+1776.0,Ghathashi,263.0
+1777.0,Satakha,263.0
+1778.0,Saptiqa,263.0
+1779.0,Satoi,263.0
+0.0,Wokha,264.0
+1780.0,Changpang,264.0
+1781.0,Aitepyong,264.0
+1782.0,Bhandari,264.0
+1783.0,Baghty,264.0
+1784.0,Sungro,264.0
+1785.0,Sanis,264.0
+1786.0,Lotsu,264.0
+1787.0,Ralan,264.0
+1788.0,Wozhuro,264.0
+1789.0,Wokha Sadar,264.0
+1790.0,Englan,264.0
+1791.0,Chukitong,264.0
+0.0,Dimapur,265.0
+1792.0,Niuland,265.0
+1793.0,Aquqhnaqua,265.0
+1794.0,Kuhoboto,265.0
+1795.0,Nihokhu,265.0
+1796.0,Dimapur Sadar,265.0
+1797.0,Chumukedima,265.0
+1798.0,Dhansiripar,265.0
+1799.0,Medziphema,265.0
+0.0,Phek,266.0
+1800.0,Sekruzu,266.0
+1801.0,Phek Sadar,266.0
+1802.0,Khuza,266.0
+1803.0,Meluri,266.0
+1804.0,Phor,266.0
+1805.0,Phokhungri,266.0
+1806.0,Chozuba,266.0
+1807.0,Chetheba,266.0
+1808.0,Sakraba,266.0
+1809.0,Pfutsero,266.0
+1810.0,Zuketsa,266.0
+1811.0,Khezhakeno,266.0
+1812.0,Chizami,266.0
+1813.0,Razieba,266.0
+0.0,Tuensang,267.0
+1814.0,Noksen,267.0
+1815.0,Chare,267.0
+1816.0,Longkhim,267.0
+1817.0,Tuensang Sadar,267.0
+1818.0,Ngoungchung,267.0
+1819.0,Sangsangnyu,267.0
+1820.0,Sotokur,267.0
+1821.0,Noklak,267.0
+1822.0,Chingmei,267.0
+1823.0,Nokhu,267.0
+1824.0,Panso,267.0
+1825.0,Shamator,267.0
+1826.0,Tsurungto,267.0
+1827.0,Chessore,267.0
+1828.0,Mangko,267.0
+1829.0,Thonoknyu,267.0
+0.0,Longleng,268.0
+1830.0,Tamlu,268.0
+1831.0,Namsang,268.0
+1832.0,Yongnyah,268.0
+1833.0,Longleng,268.0
+1834.0,Sakshi,268.0
+0.0,Kiphire,269.0
+1835.0,Seyochung,269.0
+1836.0,Amahator,269.0
+1837.0,Kiphire Sadar,269.0
+1838.0,Kiusam,269.0
+1839.0,Sitimi,269.0
+1840.0,Longmatra,269.0
+1841.0,Pungro,269.0
+1842.0,Khongsa,269.0
+0.0,Kohima,270.0
+1843.0,Tseminyu,270.0
+1844.0,Tsogin,270.0
+1845.0,Chiephobozou,270.0
+1846.0,Botsa,270.0
+1847.0,Kezocha,270.0
+1848.0,Jakhama,270.0
+1849.0,Kohima Sadar,270.0
+1850.0,Sechu-Zubza,270.0
+0.0,Peren,271.0
+1851.0,Pedi (Ngwalwa),271.0
+1852.0,Jalukie,271.0
+1853.0,Athibung,271.0
+1854.0,Kebai Khelma,271.0
+1855.0,Nsong,271.0
+1856.0,Tening,271.0
+1857.0,Peren,271.0
+0.0,MIZORAM,0.0
+0.0,Mamit,281.0
+1896.0,Zawlnuam,281.0
+1897.0,West Phaileng,281.0
+1898.0,Reiek,281.0
+0.0,Kolasib,282.0
+1899.0,'N' Thingdawl,282.0
+1900.0,Bilkhawthlir,282.0
+1901.0,Tlangnuam (Part),282.0
+0.0,Aizawl,283.0
+1902.0,Darlawn,283.0
+1903.0,Phullen,283.0
+1904.0,Aibawk,283.0
+1901.0,Tlangnuam (Part),283.0
+1905.0,Thingsulthliah (Part),283.0
+0.0,Champhai,284.0
+1906.0,Ngopa,284.0
+1907.0,Khawzawl,284.0
+1908.0,Champhai,284.0
+1909.0,Khawbung,284.0
+1911.0,East Lungdar (Part),284.0
+0.0,Serchhip,285.0
+1905.0,Thingsulthliah (Part),285.0
+1910.0,Serchhip,285.0
+1911.0,East Lungdar (Part),285.0
+0.0,Lunglei,286.0
+1912.0,West Bunghmun,286.0
+1913.0,Lungsen,286.0
+1914.0,Lunglei,286.0
+1915.0,Hnahthial,286.0
+0.0,Lawngtlai,287.0
+1916.0,Chawngte,287.0
+1917.0,Lawngtlai,287.0
+1918.0,S' Bungtlang,287.0
+1919.0,Sangau,287.0
+0.0,Saiha,288.0
+1920.0,Tuipang,288.0
+1921.0,Saiha,288.0
+0.0,TRIPURA,0.0
+0.0,West Tripura,289.0
+1922.0,Mohanpur,289.0
+1923.0,Hezamara,289.0
+1924.0,Padmabil,289.0
+1925.0,Khowai,289.0
+1926.0,Tulashikhar,289.0
+1927.0,Kalyanpur,289.0
+1928.0,Teliamura,289.0
+1929.0,Mungiakumi,289.0
+1930.0,Mandai,289.0
+1931.0,Jirania,289.0
+1932.0,Dukli,289.0
+1933.0,Jampuijala,289.0
+1934.0,Bishalgarh,289.0
+1935.0,Boxanagar,289.0
+1936.0,Melaghar,289.0
+1937.0,Kathalia,289.0
+0.0,South Tripura,290.0
+1938.0,Killa,290.0
+1939.0,Amarpur,290.0
+1940.0,Ompi,290.0
+1941.0,Matarbari,290.0
+1942.0,Kakraban,290.0
+1943.0,Rajnagar,290.0
+1944.0,Hrishyamukh,290.0
+1945.0,Bokafa,290.0
+1946.0,Karbuk,290.0
+1947.0,Rupaichhari,290.0
+1948.0,Satchand,290.0
+0.0,Dhalai,291.0
+1949.0,Salema,291.0
+1950.0,Manu,291.0
+1951.0,Ambassa,291.0
+1952.0,Chhamanu,291.0
+1953.0,Dumburnagar,291.0
+0.0,North Tripura,292.0
+1954.0,Gournagar,292.0
+1955.0,Kadamtala,292.0
+1956.0,Panisagar,292.0
+1957.0,Damchhara,292.0
+1958.0,Pencharthal,292.0
+1959.0,Kumarghat,292.0
+1960.0,Dasda,292.0
+1961.0,Jampuii hills,292.0
+99999.0,Area not under any Sub-district,289.0
+99999.0,Area not under any Sub-district,290.0
+99999.0,Area not under any Sub-district,291.0
+99999.0,Area not under any Sub-district,292.0
+0.0,MEGHALAYA,0.0
+0.0,West Garo Hills,293.0
+1962.0,Selsella,293.0
+1963.0,Dadenggiri,293.0
+1964.0,Tikrikilla,293.0
+1965.0,Rongram,293.0
+1966.0,Betasing,293.0
+1967.0,Zikzak,293.0
+1968.0,Gambegre,293.0
+1969.0,Dalu,293.0
+0.0,East Garo Hills,294.0
+1970.0,Resubelpara,294.0
+1971.0,Dambo Rongjeng,294.0
+1972.0,Kharkutta,294.0
+1973.0,Songsak,294.0
+1974.0,Samanda,294.0
+0.0,South Garo Hills,295.0
+1975.0,Chokpot,295.0
+1976.0,Gasuapara,295.0
+1977.0,Baghmara,295.0
+1978.0,Rongara,295.0
+0.0,West Khasi Hills,296.0
+1979.0,Mawshynrut,296.0
+1980.0,Nongstoin,296.0
+1981.0,Mawthadraishan,296.0
+1982.0,Mairang,296.0
+1983.0,Ranikor,296.0
+1984.0,Mawkyrwat,296.0
+0.0,Ribhoi,297.0
+1985.0,Umling,297.0
+1986.0,Jirang,297.0
+1987.0,Umsning,297.0
+0.0,East Khasi Hills,298.0
+1988.0,Mawphlang,298.0
+1989.0,Mylliem,298.0
+1990.0,Mawryngkneng,298.0
+1991.0,Mawkynrew,298.0
+1992.0,Khatarshnong Laitkroh,298.0
+1993.0,Mawsynram,298.0
+1994.0,Shella Bholaganj,298.0
+1995.0,Pynursla,298.0
+0.0,Jaintia Hills,299.0
+1996.0,Thadlaskein,299.0
+1997.0,Laskein,299.0
+1998.0,Amlarem,299.0
+1999.0,Khliehriat,299.0
+2000.0,Saipung,299.0
+0.0,ASSAM,0.0
+0.0,Kokrajhar,300.0
+2001.0,Gossaigaon (Pt),300.0
+2002.0,Bhowraguri,300.0
+2003.0,Dotoma,300.0
+2004.0,Kokrajhar (Pt),300.0
+2007.0,Golokganj (Pt),300.0
+2008.0,Dhubri (Pt),300.0
+2005.0,Bagribari (Pt),300.0
+2009.0,Bilasipara (Pt),300.0
+2010.0,Chapar (Pt),300.0
+0.0,Dhubri,301.0
+2001.0,Gossaigaon (Pt),301.0
+2006.0,Agamoni,301.0
+2007.0,Golokganj (Pt),301.0
+2008.0,Dhubri (Pt),301.0
+2005.0,Bagribari (Pt),301.0
+2009.0,Bilasipara (Pt),301.0
+2010.0,Chapar (Pt),301.0
+2011.0,South Salmara,301.0
+2012.0,Mankachar,301.0
+0.0,Goalpara,302.0
+2013.0,Lakhipur,302.0
+2014.0,Balijana,302.0
+2015.0,Matia,302.0
+2016.0,Dudhnai,302.0
+2017.0,Rangjuli,302.0
+0.0,Barpeta,303.0
+2018.0,Barnagar (Pt),303.0
+2019.0,Kalgachia,303.0
+2020.0,Baghbor,303.0
+2021.0,Chenga,303.0
+2022.0,Barpeta,303.0
+2023.0,Sarthebari,303.0
+2024.0,Bajali (Pt),303.0
+2025.0,Sarupeta (Pt),303.0
+2140.0,Jalah (Pt),303.0
+0.0,Morigaon,304.0
+2026.0,Mayong,304.0
+2027.0,Bhuragaon,304.0
+2028.0,Laharighat,304.0
+2029.0,Marigaon,304.0
+2030.0,Mikirbheta,304.0
+0.0,Nagaon,305.0
+2031.0,Kaliabor,305.0
+2032.0,Samaguri,305.0
+2033.0,Rupahi,305.0
+2034.0,Dhing,305.0
+2035.0,Nagaon,305.0
+2036.0,Raha,305.0
+2037.0,Kampur,305.0
+2038.0,Hojai,305.0
+2039.0,Doboka,305.0
+2040.0,Lanka,305.0
+0.0,Sonitpur,306.0
+2041.0,Dhekiajuli (Pt),306.0
+2042.0,Chariduar,306.0
+2043.0,Tezpur,306.0
+2044.0,Na-Duar,306.0
+2045.0,Biswanath,306.0
+2046.0,Helem,306.0
+2047.0,Gohpur,306.0
+0.0,Lakhimpur,307.0
+2048.0,Narayanpur,307.0
+2049.0,Bihpuria,307.0
+2050.0,Naobaicha,307.0
+2051.0,Kadam,307.0
+2052.0,North Lakhimpur,307.0
+2053.0,Dhakuakhana (Pt),307.0
+2054.0,Subansiri (Pt),307.0
+0.0,Dhemaji,308.0
+2055.0,Dhemaji,308.0
+2056.0,Sissibargaon,308.0
+2057.0,Jonai,308.0
+2053.0,Dhakuakhana (Pt),308.0
+2054.0,Subansiri (Pt),308.0
+2058.0,Gogamukh,308.0
+0.0,Tinsukia,309.0
+2059.0,Sadiya,309.0
+2060.0,Doom Dooma,309.0
+2061.0,Tinsukia,309.0
+2062.0,Margherita,309.0
+0.0,Dibrugarh,310.0
+2063.0,Dibrugarh West,310.0
+2064.0,Dibrugarh East,310.0
+2065.0,Chabua,310.0
+2066.0,Tengakhat,310.0
+2067.0,Moran,310.0
+2068.0,Tingkhong,310.0
+2069.0,Naharkatiya,310.0
+0.0,Sivasagar,311.0
+2070.0,Dimow,311.0
+2071.0,Sivasagar,311.0
+2072.0,Amguri,311.0
+2073.0,Nazira,311.0
+2074.0,Sonari,311.0
+2075.0,Mahmora,311.0
+0.0,Jorhat,312.0
+2076.0,Majuli,312.0
+2077.0,Jorhat West,312.0
+2078.0,Jorhat East,312.0
+2079.0,Teok,312.0
+2080.0,Titabor,312.0
+2081.0,Mariani,312.0
+0.0,Golaghat,313.0
+2082.0,Bokakhat,313.0
+2083.0,Khumtai,313.0
+2084.0,Dergaon,313.0
+2085.0,Golaghat,313.0
+2086.0,Morangi,313.0
+2087.0,Sarupathar,313.0
+0.0,Karbi Anglong,314.0
+2088.0,Donka,314.0
+2089.0,Diphu,314.0
+2090.0,Phuloni,314.0
+2091.0,Silonijan,314.0
+0.0,Dima Hasao,315.0
+2092.0,Umrangso,315.0
+2093.0,Haflong,315.0
+2094.0,Mahur,315.0
+2095.0,Maibong,315.0
+0.0,Cachar,316.0
+2096.0,Katigora,316.0
+2097.0,Silchar,316.0
+2098.0,Udarbond,316.0
+2099.0,Sonai,316.0
+2100.0,Lakhipur,316.0
+0.0,Karimganj,317.0
+2101.0,Karimganj,317.0
+2102.0,Badarpur,317.0
+2103.0,Nilambazar,317.0
+2104.0,Patharkandi,317.0
+2105.0,Ramkrishna Nagar,317.0
+0.0,Hailakandi,318.0
+2106.0,Algapur,318.0
+2107.0,Hailakandi,318.0
+2108.0,Lala,318.0
+2109.0,Katlichara,318.0
+0.0,Bongaigaon,319.0
+2110.0,Bongaigaon (Pt),319.0
+2111.0,Boitamari,319.0
+2112.0,Srijangram,319.0
+2115.0,Bijni (Pt),319.0
+2114.0,Sidli (Pt),319.0
+0.0,Chirang,320.0
+2004.0,Kokrajhar (Pt),320.0
+2113.0,Bengtol,320.0
+2114.0,Sidli (Pt),320.0
+2110.0,Bongaigaon (Pt),320.0
+,,320.0
+2115.0,Bijni (Pt),320.0
+2018.0,Barnagar (Pt),320.0
+0.0,Kamrup,321.0
+2141.0,Goreswar (Pt),321.0
+2116.0,Rangia (Pt),321.0
+2117.0,Koya,321.0
+2118.0,Kamalpur,321.0
+2119.0,Hajo,321.0
+2120.0,Chhaygaon,321.0
+2121.0,Goroimari,321.0
+2122.0,Chamaria,321.0
+2123.0,Nagarbera,321.0
+2124.0,Boko,321.0
+2125.0,Palasbari,321.0
+2126.0,North Guwahati (Pt),321.0
+0.0,Kamrup Metropolitan,322.0
+2127.0,Azara,322.0
+2126.0,North Guwahati (Pt),322.0
+2128.0,Guwahati,322.0
+2129.0,Dispur,322.0
+2130.0,Sonapur,322.0
+2131.0,Chandrapur,322.0
+0.0,Nalbari,323.0
+2142.0,Barama (Pt),323.0
+2132.0,Tihu (Pt),323.0
+2133.0,Pachim Nalbari,323.0
+2134.0,Barkhetri,323.0
+2135.0,Barbhag,323.0
+2136.0,Nalbari,323.0
+2137.0,Banekuchi,323.0
+2138.0,Ghograpar (Pt),323.0
+2139.0,Baganpara (Pt),323.0
+0.0,Baksa,324.0
+2018.0,Barnagar (Pt),324.0
+2024.0,Bajali (Pt),324.0
+2025.0,Sarupeta (Pt),324.0
+2140.0,Jalah (Pt),324.0
+2141.0,Goreswar (Pt),324.0
+2116.0,Rangia (Pt),324.0
+2142.0,Barama (Pt),324.0
+2132.0,Tihu (Pt),324.0
+2138.0,Ghograpar (Pt),324.0
+2143.0,Baska,324.0
+2139.0,Baganpara (Pt),324.0
+2144.0,Tamulpur,324.0
+2146.0,Pathorighat (Pt),324.0
+0.0,Darrang,325.0
+2145.0,Khoirabari (Pt),325.0
+2146.0,Pathorighat (Pt),325.0
+2147.0,Sipajhar,325.0
+2148.0,Mangaldoi (Pt),325.0
+2150.0,Kalaigaon (Pt),325.0
+2149.0,Dalgaon (Pt),325.0
+0.0,Udalguri,326.0
+2145.0,Khoirabari (Pt),326.0
+2146.0,Pathorighat (Pt),326.0
+2148.0,Mangaldoi (Pt),326.0
+2150.0,Kalaigaon (Pt),326.0
+2149.0,Dalgaon (Pt),326.0
+2151.0,Harisinga,326.0
+2152.0,Udalguri,326.0
+2153.0,Mazbat,326.0
+2041.0,Dhekiajuli (Pt),326.0
+0.0,WEST BENGAL,0.0
+0.0,Darjiling,327.0
+2154.0,Darjeeling Pulbazar,327.0
+2155.0,Rangli Rangliot,327.0
+2156.0,Kalimpong -I,327.0
+2157.0,Kalimpong - II,327.0
+2158.0,Gorubathan,327.0
+2159.0,Jorebunglow Sukiapokhri,327.0
+2160.0,Mirik,327.0
+2161.0,Kurseong,327.0
+2162.0,Matigara,327.0
+2163.0,Naxalbari,327.0
+2164.0,Phansidewa,327.0
+2165.0,Kharibari,327.0
+0.0,Jalpaiguri,328.0
+2166.0,Rajganj,328.0
+2167.0,Mal,328.0
+2168.0,Matiali,328.0
+2169.0,Nagrakata,328.0
+2170.0,Madarihat,328.0
+2171.0,Kalchini,328.0
+2172.0,Kumargram,328.0
+2173.0,Alipurduar - I,328.0
+2174.0,Alipurduar - II,328.0
+2175.0,Falakata,328.0
+2176.0,Dhupguri,328.0
+2177.0,Maynaguri,328.0
+2178.0,Jalpaiguri,328.0
+0.0,Koch Bihar,329.0
+2179.0,Haldibari,329.0
+2180.0,Mekliganj,329.0
+2181.0,Mathabhanga - I,329.0
+2182.0,Mathabhanga - II,329.0
+2183.0,Cooch Behar - I,329.0
+2184.0,Cooch Behar - II,329.0
+2185.0,Tufanganj - I,329.0
+2186.0,Tufanganj - II,329.0
+2187.0,Dinhata - I,329.0
+2188.0,Dinhata - II,329.0
+2189.0,Sitai,329.0
+2190.0,Sitalkuchi,329.0
+0.0,Uttar Dinajpur,330.0
+2191.0,Chopra,330.0
+2192.0,Islampur,330.0
+2193.0,Goalpokhar - I,330.0
+2194.0,Goalpokhar - II,330.0
+2195.0,Karandighi,330.0
+2196.0,Raiganj,330.0
+2197.0,Hemtabad,330.0
+2198.0,Kaliaganj,330.0
+2199.0,Itahar,330.0
+0.0,Dakshin Dinajpur,331.0
+2200.0,Kushmundi,331.0
+2201.0,Gangarampur,331.0
+2202.0,Kumarganj,331.0
+2203.0,Hilli,331.0
+2204.0,Balurghat,331.0
+99999.0,Area not under any Sub-district,331.0
+2205.0,Tapan,331.0
+2206.0,Bansihari,331.0
+2207.0,Harirampur,331.0
+0.0,Maldah,332.0
+2208.0,Harischandrapur - I,332.0
+2209.0,Harischandrapur - II,332.0
+2210.0,Chanchal - I,332.0
+2211.0,Chanchal - II,332.0
+2212.0,Ratua - I,332.0
+2213.0,Ratua - II,332.0
+2214.0,Gazole,332.0
+2215.0,Bamangola,332.0
+2216.0,Habibpur,332.0
+2217.0,Maldah (Old),332.0
+2218.0,English Bazar,332.0
+2219.0,Manikchak,332.0
+2220.0,Kaliachak - I,332.0
+2221.0,Kaliachak - II,332.0
+2222.0,Kaliachak - III,332.0
+0.0,Murshidabad,333.0
+2223.0,Farakka,333.0
+2224.0,Samserganj,333.0
+2225.0,Suti - I,333.0
+2226.0,Suti - II,333.0
+2227.0,Raghunathganj - I,333.0
+2228.0,Raghunathganj - II,333.0
+2229.0,Lalgola,333.0
+2230.0,Sagardighi,333.0
+2231.0,Bhagawangola - I,333.0
+2232.0,Bhagawangola - II,333.0
+2233.0,Raninagar - II,333.0
+2234.0,Jalangi,333.0
+2235.0,Domkal,333.0
+2236.0,Raninagar - I,333.0
+2237.0,Murshidabad Jiaganj,333.0
+2238.0,Nabagram,333.0
+2239.0,Khargram,333.0
+2240.0,Kandi,333.0
+2241.0,Berhampore,333.0
+2242.0,Hariharpara,333.0
+2243.0,Nawda,333.0
+2244.0,Beldanga - I,333.0
+2245.0,Beldanga - II,333.0
+2246.0,Bharatpur - II,333.0
+2247.0,Bharatpur - I,333.0
+2248.0,Burwan,333.0
+0.0,Birbhum,334.0
+2249.0,Murarai - I,334.0
+2250.0,Murarai - II,334.0
+2251.0,Nalhati - I,334.0
+2252.0,Nalhati - II,334.0
+2253.0,Rampurhat - I,334.0
+2254.0,Rampurhat - II,334.0
+2255.0,Mayureswar - I,334.0
+2256.0,Mayureswar - II,334.0
+2257.0,Mohammad Bazar,334.0
+2258.0,Rajnagar,334.0
+2259.0,Suri - I,334.0
+2260.0,Suri - II,334.0
+2261.0,Sainthia,334.0
+2262.0,Labpur,334.0
+2263.0,Nanoor,334.0
+2264.0,Bolpur Sriniketan,334.0
+2265.0,Illambazar,334.0
+2266.0,Dubrajpur,334.0
+2267.0,Khoyrasol,334.0
+0.0,Barddhaman,335.0
+2268.0,Salanpur,335.0
+2269.0,Barabani,335.0
+99999.0,Area not under any Sub-district,335.0
+2270.0,Jamuria,335.0
+2271.0,Raniganj,335.0
+2272.0,Ondal,335.0
+2273.0,Pandabeswar,335.0
+2274.0,Faridpur Durgapur,335.0
+2275.0,Kanksa,335.0
+2276.0,Ausgram - II,335.0
+2277.0,Ausgram - I,335.0
+2278.0,Mangolkote,335.0
+2279.0,Ketugram - I,335.0
+2280.0,Ketugram - II,335.0
+2281.0,Katwa - I,335.0
+2282.0,Katwa - II,335.0
+2283.0,Purbasthali - I,335.0
+2284.0,Purbasthali - II,335.0
+2285.0,Manteswar,335.0
+2286.0,Bhatar,335.0
+2287.0,Galsi - I,335.0
+2288.0,Galsi - II,335.0
+2289.0,Burdwan - I,335.0
+2290.0,Burdwan - II,335.0
+2291.0,Memari - I,335.0
+2292.0,Memari - II,335.0
+2293.0,Kalna - I,335.0
+2294.0,Kalna - II,335.0
+2295.0,Jamalpur,335.0
+2296.0,Raina - I,335.0
+2297.0,Khandaghosh,335.0
+2298.0,Raina - II,335.0
+0.0,Nadia,336.0
+2299.0,Karimpur - I,336.0
+2300.0,Karimpur - II,336.0
+2301.0,Tehatta - I,336.0
+2302.0,Tehatta - II,336.0
+2303.0,Kaliganj,336.0
+2304.0,Nakashipara,336.0
+2305.0,Chapra,336.0
+2306.0,Krishnagar - II,336.0
+2307.0,Nabadwip,336.0
+2308.0,Krishnagar - I,336.0
+2309.0,Krishnaganj,336.0
+2310.0,Hanskhali,336.0
+2311.0,Santipur,336.0
+2312.0,Ranaghat - I,336.0
+99999.0,Area not under any Sub-district,336.0
+2313.0,Ranaghat - II,336.0
+2314.0,Chakdah,336.0
+2315.0,Haringhata,336.0
+0.0,North Twenty Four Parganas,337.0
+2316.0,Bagda,337.0
+2317.0,Bongaon,337.0
+2318.0,Gaighata,337.0
+2319.0,Swarupnagar,337.0
+2320.0,Habra - I,337.0
+2321.0,Habra - II,337.0
+2322.0,Amdanga,337.0
+2323.0,Barrackpur - I,337.0
+99999.0,Area not under any Sub-district,337.0
+2324.0,Barrackpur - II,337.0
+2325.0,Barasat - I,337.0
+2326.0,Barasat - II,337.0
+2327.0,Deganga,337.0
+2328.0,Baduria,337.0
+2329.0,Basirhat - I,337.0
+2330.0,Basirhat - II,337.0
+2331.0,Haroa,337.0
+2332.0,Rajarhat,337.0
+2333.0,Minakhan,337.0
+2334.0,Sandeshkhali - I,337.0
+2335.0,Sandeshkhali - II,337.0
+2336.0,Hasnabad,337.0
+2337.0,Hingalganj,337.0
+0.0,Hugli,338.0
+2338.0,Goghat - I,338.0
+2339.0,Goghat - II,338.0
+2340.0,Arambag,338.0
+2341.0,Pursura,338.0
+2342.0,Tarakeswar,338.0
+2343.0,Dhaniakhali,338.0
+2344.0,Pandua,338.0
+2345.0,Balagarh,338.0
+2346.0,Chinsurah - Magra,338.0
+99999.0,Area not under any Sub-district,338.0
+2347.0,Polba - Dadpur,338.0
+2348.0,Haripal,338.0
+2349.0,Singur,338.0
+2350.0,Serampur Uttarpara,338.0
+2351.0,Chanditala - I,338.0
+2352.0,Chanditala - II,338.0
+2353.0,Jangipara,338.0
+2354.0,Khanakul - I,338.0
+2355.0,Khanakul - II,338.0
+0.0,Bankura,339.0
+2356.0,Saltora,339.0
+2357.0,Mejhia,339.0
+2358.0,Gangajalghati,339.0
+2359.0,Chhatna,339.0
+2360.0,Indpur,339.0
+2361.0,Bankura - I,339.0
+2362.0,Bankura - II,339.0
+2363.0,Barjora,339.0
+2364.0,Sonamukhi,339.0
+2365.0,Patrasayer,339.0
+2366.0,Indus,339.0
+2367.0,Kotulpur,339.0
+2368,Jaypur,339.0
+2369,Vishnupur,339.0
+2370,Onda,339.0
+2371,Taldangra,339.0
+2372,Simlapal,339.0
+2373,Khatra,339.0
+2374,Hirbandh,339.0
+2375,Ranibundh,339.0
+2376,Raipur,339.0
+2377,Sarenga,339.0
+0,Puruliya,340.0
+2378,Jaipur,340.0
+2379,Purulia - II,340.0
+2380,Para,340.0
+2381,Raghunathpur - II,340.0
+2382,Raghunathpur - I,340.0
+2383,Neturia,340.0
+2384,Santuri,340.0
+2385,Kashipur,340.0
+2386,Hura,340.0
+2387,Purulia - I,340.0
+2388,Puncha,340.0
+2389,Arsha,340.0
+2390,Jhalda - I,340.0
+2391,Jhalda - II,340.0
+2392,Bagmundi,340.0
+2393,Balarampur,340.0
+2394,Barabazar,340.0
+2395,Manbazar - I,340.0
+2396,Manbazar - II,340.0
+2397,Bundwan,340.0
+0,Haora,341.0
+2398,Udaynarayanpur,341.0
+2399,Amta - II,341.0
+2400,Amta - I,341.0
+2401,Jagatballavpur,341.0
+2402,Domjur,341.0
+2403,Bally Jagachha,341.0
+2404,Sankrail,341.0
+99999,Area not under any Sub-district,341.0
+2405,Panchla,341.0
+2406,Uluberia - II,341.0
+2407,Uluberia - I,341.0
+2408,Bagnan - I,341.0
+2409,Bagnan - II,341.0
+2410,Shyampur - I,341.0
+2411,Shyampur - II,341.0
+0,Kolkata,342.0
+0,South Twenty Four Parganas,343.0
+2412,Thakurpukur Mahestola,343.0
+2413,Budge Budge - I,343.0
+2414,Budge Budge - II,343.0
+2415,Bishnupur - I,343.0
+2416,Bishnupur - II,343.0
+2417,Sonarpur,343.0
+2418,Bhangar - I,343.0
+2419,Bhangar - II,343.0
+2420,Canning - I,343.0
+2421,Canning - II,343.0
+2422,Baruipur,343.0
+2423,Magrahat - II,343.0
+2424,Magrahat - I,343.0
+2425,Falta,343.0
+2426,Diamond Harbour - I,343.0
+2427,Diamond Harbour - II,343.0
+2428,Kulpi,343.0
+2429,Mandirbazar,343.0
+2430,Mathurapur - I,343.0
+2431,Jaynagar - I,343.0
+2432,Jaynagar - II,343.0
+2433,Kultali,343.0
+2434,Basanti,343.0
+2435,Gosaba,343.0
+2436,Mathurapur - II,343.0
+2437,Kakdwip,343.0
+2438,Sagar,343.0
+2439,Namkhana,343.0
+2440,Patharpratima,343.0
+0,Paschim Medinipur,344.0
+2441,Binpur - II,344.0
+2442,Binpur - I,344.0
+2443,Garbeta - II,344.0
+2444,Garbeta - I,344.0
+2445,Garbeta - III,344.0
+2446,Chandrakona - I,344.0
+2447,Chandrakona - II,344.0
+2448,Ghatal,344.0
+2449,Daspur - I,344.0
+2450,Daspur - II,344.0
+2451,Keshpur,344.0
+2452,Salbani,344.0
+2453,Midnapore,344.0
+2454,Jhargram,344.0
+2455,Jamboni,344.0
+2456,Gopiballavpur - II,344.0
+2457,Gopiballavpur - I,344.0
+2458,Nayagram,344.0
+2459,Sankrail,344.0
+2460,Kharagpur - I,344.0
+2461,Kharagpur - II,344.0
+2462,Debra,344.0
+2463,Pingla,344.0
+2464,Sabang,344.0
+2465,Narayangarh,344.0
+2466,Keshiary,344.0
+2467,Dantan - I,344.0
+2468,Dantan - II,344.0
+2469,Mohanpur,344.0
+0,Purba Medinipur,345.0
+2470,Panskura,345.0
+2471,Kolaghat,345.0
+2472,Tamluk,345.0
+2473,Sahid Matangini,345.0
+2474,Nanda Kumar,345.0
+2475,Mahisadal,345.0
+2476,Moyna,345.0
+2477,Potashpur - I,345.0
+2478,Potashpur - II,345.0
+2479,Bhagawanpur - II,345.0
+2480,Bhagawanpur - I,345.0
+2481,Chandipur,345.0
+2482,Sutahata,345.0
+2483,Haldia,345.0
+2484,Nandigram - I,345.0
+2485,Nandigram - II,345.0
+2486,Khejuri - I,345.0
+2487,Khejuri - II,345.0
+2488,Contai - I,345.0
+2489,Deshopran,345.0
+2490,Contai - III,345.0
+2491,Egra - I,345.0
+2492,Egra - II,345.0
+2493,Ramnagar - I,345.0
+2494,Ramnagar - II,345.0
+99999,Area not under any Sub-district,327.0
+99999,Area not under any Sub-district,328.0
+99999,Area not under any Sub-district,329.0
+99999,Area not under any Sub-district,330.0
+99999,Area not under any Sub-district,332.0
+99999,Area not under any Sub-district,333.0
+99999,Area not under any Sub-district,334.0
+99999,Area not under any Sub-district,339.0
+99999,Area not under any Sub-district,340.0
+99999,Area not under any Sub-district,342.0
+99999,Area not under any Sub-district,343.0
+99999,Area not under any Sub-district,344.0
+99999,Area not under any Sub-district,345.0
+0,JHARKHAND,0.0
+0,Garhwa,346.0
+2495,Kharaundhi,346.0
+2496,Bhawnathpur,346.0
+2497,Ketar,346.0
+2498,Kandi,346.0
+2499,Majhiaon,346.0
+2500,Bardiha,346.0
+2501,Ramna,346.0
+2502,Bishunpura,346.0
+2503,Nagaruntari,346.0
+2504,Dhurki,346.0
+2505,Sagma,346.0
+2506,Dandai,346.0
+2507,Chinia,346.0
+2508,Meral (Pipra Kalan),346.0
+2509,Garhwa,346.0
+2510,Danda,346.0
+2511,Ranka,346.0
+2512,Ramkanda,346.0
+2513,Bhandaria,346.0
+0,Chatra,347.0
+2514,Shaligram Ram Narayanpur(Hunterganj),347.0
+2515,Pratappur,347.0
+2516,Kunda,347.0
+2517,Lawalaung,347.0
+2518,Chatra,347.0
+2519,Kanha Chatti,347.0
+2520,Itkhori,347.0
+2521,Mayur Hand,347.0
+2522,Gidhaur,347.0
+2523,Pathalgora,347.0
+2524,Simaria,347.0
+2525,Tandwa,347.0
+0,Kodarma,348.0
+2526,Satgawan,348.0
+2527,Kodarma,348.0
+2528,Domchanch,348.0
+2529,Jainagar,348.0
+2530,Chandwara,348.0
+2531,Markacho,348.0
+0,Giridih,349.0
+2532,Gawan,349.0
+2533,Tisri,349.0
+2534,Deori,349.0
+2535,Dhanwar,349.0
+2536,Jamua,349.0
+2537,Bengabad,349.0
+2538,Gande,349.0
+2539,Giridih,349.0
+2540,Birni,349.0
+2541,Bagodar,349.0
+2542,Sariya,349.0
+2543,Dumri,349.0
+2544,Pirtanr,349.0
+0,Deoghar,350.0
+2545,Deoghar,350.0
+2546,Mohanpur,350.0
+2547,Sarwan,350.0
+2548,Sona Rai Tharhi,350.0
+2549,Devipur,350.0
+2550,Madhupur,350.0
+2551,Margo Munda,350.0
+2552,Karon,350.0
+2553,Sarath,350.0
+2554,Palojori,350.0
+0,Godda,351.0
+2555,Meherma,351.0
+2556,Thakurgangti,351.0
+2557,Boarijor,351.0
+2558,Mahagama,351.0
+2559,Pathargama,351.0
+2560,Bashant Rai,351.0
+2561,Godda,351.0
+2562,Poreyahat,351.0
+2563,Sundarpahari,351.0
+0,Sahibganj,352.0
+2564,Sahibganj,352.0
+2565,Mandro,352.0
+2566,Borio,352.0
+2567,Barhait,352.0
+2568,Taljhari,352.0
+2569,Rajmahal,352.0
+2570,Udhwa,352.0
+2571,Pathna,352.0
+2572,Barharwa,352.0
+0,Pakur,353.0
+2573,Litipara,353.0
+2574,Amrapara,353.0
+2575,Hiranpur,353.0
+2576,Pakaur,353.0
+2577,Maheshpur,353.0
+2578,Pakuria,353.0
+0,Dhanbad,354.0
+2579,Tundi,354.0
+2580,Purbi Tundi,354.0
+2581,Topchanchi,354.0
+2582,Baghmara-Cum-Katras,354.0
+2583,Gobindpur,354.0
+2584,Dhanbad-Cum-Kenduadih-Cum-Jagata,354.0
+2585,Jharia-Cum-Jorapokhar-Cum-Sindri,354.0
+2586,Baliapur,354.0
+2587,Nirsa-Cum-Chirkunda,354.0
+0,Bokaro,355.0
+2588,Nawadih,355.0
+2589,Chandrapura,355.0
+2590,Bermo,355.0
+2591,Gumia,355.0
+2592,Peterwar,355.0
+2593,Kasmar,355.0
+2594,Jaridih,355.0
+2595,Chas,355.0
+2596,Chandankiyari,355.0
+0,Lohardaga,356.0
+2597,Kisko,356.0
+2598,Peshrar,356.0
+2599,Kuru,356.0
+2600,Kairo,356.0
+2601,Lohardaga,356.0
+2602,Senha,356.0
+2603,Bhandra,356.0
+0,Purbi Singhbhum,357.0
+2604,Patamda,357.0
+2605,Boram,357.0
+2606,Golmuri-Cum-Jugsalai,357.0
+2607,Ghatshila,357.0
+2608,Potka,357.0
+2609,Musabani,357.0
+2610,Dumaria,357.0
+2611,Dhalbhumgarh,357.0
+2612,Gurbandha,357.0
+2613,Chakulia,357.0
+2614,Baharagora,357.0
+0,Palamu,358.0
+2615,Hussainabad,358.0
+2616,Haidernagar,358.0
+2617,Mohammad Ganj,358.0
+2618,Hariharganj,358.0
+2619,Pipra,358.0
+2620,Chhatarpur,358.0
+2621,Nawadiha Bazar/Nawadiha,358.0
+2622,Pandu,358.0
+2623,Untari Road,358.0
+2624,Bishrampur,358.0
+2625,Nawa Bazar,358.0
+2626,Patan,358.0
+2627,Padwa,358.0
+2628,Manatu,358.0
+2629,Tarhasi,358.0
+2630,Panki,358.0
+2631,Satbarwa,358.0
+2632,Nilambar-Pitambarpur(Lesliganj),358.0
+2633,Medininagar(Daltonganj),358.0
+2634,Chainpur,358.0
+0,Latehar,359.0
+2635,Manika,359.0
+2636,Barwadih,359.0
+2637,Mahuadanr,359.0
+2638,Garu,359.0
+2639,Latehar,359.0
+2640,Balumath,359.0
+2641,Bariyatu,359.0
+2642,Herhanj,359.0
+2643,Chandwa,359.0
+0,Hazaribagh,360.0
+2644,Chauparan,360.0
+2645,Barhi,360.0
+2646,Padma,360.0
+2647,Ichak,360.0
+2648,Tati Jhariya,360.0
+2649,Daru,360.0
+2650,Barkatha,360.0
+2651,Chalkusa,360.0
+2652,Bishungarh,360.0
+2653,Hazaribag,360.0
+2654,Katkamsandi,360.0
+2655,Katamdag,360.0
+2656,Keredari,360.0
+2657,Barkagaon,360.0
+2658,Churchu,360.0
+2659,Dadi,360.0
+0,Ramgarh,361.0
+2660,Patratu,361.0
+2661,Mandu,361.0
+2662,Ramgarh,361.0
+2663,Dulmi,361.0
+2664,Chitarpur,361.0
+2665,Gola,361.0
+0,Dumka,362.0
+2666,Saraiyahat,362.0
+2667,Jarmundi,362.0
+2668,Ramgarh,362.0
+2669,Gopikandar,362.0
+2670,Kathikund,362.0
+2671,Shikaripara,362.0
+2672,Ranishwar,362.0
+2673,Dumka,362.0
+2674,Jama,362.0
+2675,Masalia,362.0
+0,Jamtara,363.0
+2676,Narayanpur,363.0
+2677,Karma Tanr Vidyasagar,363.0
+2678,Jamtara,363.0
+2679,Nala,363.0
+2680,Fatehpur,363.0
+2681,Kundhit,363.0
+0,Ranchi,364.0
+2682,Burmu,364.0
+2683,Khelari,364.0
+2684,Kanke,364.0
+2685,Ormanjhi,364.0
+2686,Angara,364.0
+2687,Rahe,364.0
+2688,Silli,364.0
+2689,Sonahatu,364.0
+2690,Namkum,364.0
+2691,Ratu,364.0
+2692,Nagri,364.0
+2693,Mandar,364.0
+2694,Chanho,364.0
+2695,Bero,364.0
+2696,Itki,364.0
+2697,Lapung,364.0
+2698,Bundu,364.0
+2699,Tamar I,364.0
+0,Khunti,365.0
+2700,Karra,365.0
+2701,Torpa,365.0
+2702,Rania,365.0
+2703,Murhu,365.0
+2704,Khunti,365.0
+2705,Erki (Tamar II),365.0
+0,Gumla,366.0
+2706,Bishunpur,366.0
+2707,Ghaghra,366.0
+2708,Sisai,366.0
+2709,Verno,366.0
+2710,Kamdara,366.0
+2711,Basia,366.0
+2712,Gumla,366.0
+2713,Chainpur,366.0
+2714,Dumri,366.0
+2715,Albert Ekka(Jari),366.0
+2716,Raidih,366.0
+2717,Palkot,366.0
+0,Simdega,367.0
+2718,Simdega,367.0
+2719,Pakar Tanr,367.0
+2720,Kurdeg,367.0
+2721,Kersai,367.0
+2722,Bolba,367.0
+2723,Thethaitangar,367.0
+2724,Kolebira,367.0
+2725,Jaldega,367.0
+2726,Bansjor,367.0
+2727,Bano,367.0
+0,Pashchimi Singhbhum,368.0
+2728,Sonua,368.0
+2729,Gudri,368.0
+2730,Bandgaon,368.0
+2731,Chakradharpur,368.0
+2732,Khuntpani,368.0
+2733,Goilkera,368.0
+2734,Anandpur,368.0
+2735,Manoharpur,368.0
+2736,Noamundi,368.0
+2737,Tonto,368.0
+2738,Hat Gamharia,368.0
+2739,Chaibasa,368.0
+2740,Tantnagar,368.0
+2741,Manjhari,368.0
+2742,Jhinkpani,368.0
+2743,Jagannathpur,368.0
+2744,Kumardungi,368.0
+2745,Majhgaon,368.0
+0,Saraikela-Kharsawan,369.0
+2746,Kuchai,369.0
+2747,Kharsawan,369.0
+2748,Chandil,369.0
+2749,Ichagarh,369.0
+2750,Kukru,369.0
+2751,Nimdih,369.0
+2752,Adityapur(Gamharia),369.0
+2753,Saraikela,369.0
+2754,Gobindpur(Rajnagar),369.0
+0,ODISHA,0.0
+0,Bargarh,370.0
+2755,Paikamal,370.0
+2756,Jharbandha,370.0
+2757,Padmapur,370.0
+2758,Burden,370.0
+2759,Gaisilet,370.0
+2760,Melchhamunda,370.0
+2761,Sohela,370.0
+2762,Bijepur,370.0
+2763,Barapali,370.0
+2764,Bheden,370.0
+2765,Bargarh,370.0
+2766,Bargarh Sadar,370.0
+2767,Bhatli,370.0
+2768,Ambabhona,370.0
+2769,Attabira,370.0
+0,Jharsuguda,371.0
+2770,Rengali,371.0
+2771,Lakhanpur,371.0
+2772,Belpahar,371.0
+2773,Banaharapali,371.0
+2774,Orient,371.0
+2775,Brajarajnagar,371.0
+2776,Jharsuguda,371.0
+2777,Badmal,371.0
+2778,Laikera,371.0
+2779,Kolabira,371.0
+0,Sambalpur,372.0
+2780,Govindpur,372.0
+2781,Mahulpalli,372.0
+2782,Kochinda,372.0
+2783,Katarbaga,372.0
+2784,Thelkoloi,372.0
+2785,Rengali,372.0
+2786,Sasan,372.0
+2787,Hirakud,372.0
+2788,Burla,372.0
+2789,Dhanupali,372.0
+2790,Ainthapali,372.0
+2791,Sadar,372.0
+2792,Jamankira,372.0
+2793,Kisinda,372.0
+2794,Jujomura,372.0
+2795,Dhama,372.0
+2796,Charamal,372.0
+2797,Rairakhol,372.0
+2798,Naktideul,372.0
+2799,Sambalpur (M),372.0
+0,Debagarh,373.0
+2800,Debagarh,373.0
+2801,Barkot,373.0
+2802,Kundheigola,373.0
+2803,Reamal,373.0
+0,Sundargarh,374.0
+2804,Hemgir,374.0
+2805,Lephripara,374.0
+2806,Bhasma,374.0
+2807,Dharuadihi,374.0
+2808,Sundargarh Town,374.0
+2809,Sundargarh,374.0
+2810,Kinjirkela,374.0
+2811,Talasara,374.0
+2812,Baragaon,374.0
+2813,Kutra,374.0
+2814,Rajagangapur,374.0
+2815,Raiboga,374.0
+2816,Biramitrapur,374.0
+2817,Hatibari,374.0
+2818,Bisra,374.0
+2819,Bondamunda,374.0
+2820,Brahmani Tarang,374.0
+2821,Raghunathapali,374.0
+2822,Tangarapali,374.0
+2823,Lathikata,374.0
+2824,Chandiposh,374.0
+2825,Kamarposh Balang,374.0
+2826,Koida,374.0
+2827,Lahunipara,374.0
+2828,Gurundia,374.0
+2829,Tikaetpali,374.0
+2830,Banei,374.0
+2831,Mahulapada,374.0
+2832,Raurkela (M),374.0
+2833,Raurkela (ITS),374.0
+0,Kendujhar,375.0
+2834,Barbil,375.0
+2835,Bolani,375.0
+2836,Rugudi,375.0
+2837,Joda,375.0
+2838,Bamebari,375.0
+2839,Champua,375.0
+2840,Jhumpura,375.0
+2841,Baria,375.0
+2842,Turumunga,375.0
+2843,Patana,375.0
+2844,Kendujhar Sadar,375.0
+2845,Kendujhar Town,375.0
+2846,Nayakote,375.0
+2847,Kanjipani,375.0
+2848,Telkoi,375.0
+2849,Pandapara,375.0
+2850,Ghatgaon,375.0
+2851,Harichandanpur,375.0
+2852,Daitari,375.0
+2853,Ghasipura,375.0
+2854,Anandapur,375.0
+2855,Soso,375.0
+2856,Nandipada,375.0
+2857,Sainkul,375.0
+0,Mayurbhanj,376.0
+2858,Tiring,376.0
+2859,Bahalda,376.0
+2860,Jamda,376.0
+2861,Rairangpur Town,376.0
+2862,Gorumahisani,376.0
+2863,Jharpokharia,376.0
+2864,Bisoi,376.0
+2865,Rairangpur,376.0
+2866,Badampahar,376.0
+2867,Jashipur,376.0
+2868,Raruan,376.0
+2869,Ghagarbeda,376.0
+2870,Karanjia,376.0
+2871,Thakurmunda,376.0
+2872,Baripada Sadar,376.0
+2873,Baripada Town,376.0
+2874,Koliana,376.0
+2875,Bangiriposi,376.0
+2876,Chandua,376.0
+2877,Suliapada,376.0
+2878,Muruda,376.0
+2879,Rasagobindapur,376.0
+2880,Baisinga,376.0
+2881,Betanati,376.0
+2882,Barsahi,376.0
+2883,Khunta,376.0
+2884,Udala,376.0
+2885,Kaptipada,376.0
+2886,Sharata,376.0
+2887,Mahuldiha,376.0
+2888,Baripada (M),376.0
+0,Baleshwar,377.0
+2889,Raibania,377.0
+2890,Jaleswar,377.0
+2891,Bhograi,377.0
+2892,Kamarda,377.0
+2893,Baliapal,377.0
+2894,Singla,377.0
+2895,Basta,377.0
+2896,Rupsa,377.0
+2897,Baleshwar Sadar,377.0
+2897,Baleshwar Sadar,377.0
+2898,Sahadevkhunta,377.0
+2899,Chandipur,377.0
+2900,Balaramgadi Marine,377.0
+2901,Bampada,377.0
+2902,Remuna,377.0
+2903,Nilagiri,377.0
+2904,Berhampur,377.0
+2905,Oupada,377.0
+2906,Khaira,377.0
+2907,Soro,377.0
+2908,Similia,377.0
+2909,Baleshwar (M),377.0
+0,Bhadrak,378.0
+2910,Agarpada,378.0
+2911,Bant,378.0
+2912,Bhandari Pokhari,378.0
+2913,Dhamanagar,378.0
+2914,Bhadrak Rural,378.0
+2915,Basudebpur,378.0
+2916,Naikanidihi,378.0
+2917,Tihidi,378.0
+2918,Dhusuri,378.0
+2919,Chandabali,378.0
+2920,Bansada,378.0
+2921,Dhamara Marine,378.0
+0,Kendrapara,379.0
+2922,Rajkanika,379.0
+2923,Rajnagar,379.0
+2924,Jamboo Marine,379.0
+2925,Aali,379.0
+2926,Pattamundai,379.0
+2927,Kendrapara,379.0
+2928,Kendrapara Sadar,379.0
+2929,Nikirai,379.0
+2930,Derabish,379.0
+2931,Patkura,379.0
+2932,Marsaghai,379.0
+2933,Mahakalapada,379.0
+0,Jagatsinghapur,380.0
+2934,Paradip,380.0
+2935,Paradeep Lock,380.0
+2936,Kujang,380.0
+2937,Abhyachandpur,380.0
+2938,Ersama,380.0
+2939,Tirtol,380.0
+2940,Jagatsinghapur,380.0
+2941,Biridi,380.0
+2942,Naugaon,380.0
+2943,Balikuda,380.0
+0,Cuttack,381.0
+2944,Narasinghpur,381.0
+2945,Kanpur,381.0
+2946,Badamba,381.0
+2947,Baidyeswar,381.0
+2948,Banki,381.0
+2949,Tigiria,381.0
+2950,Athagad,381.0
+2951,Barang,381.0
+2952,Gurudijhatia,381.0
+2953,Khuntuni,381.0
+2954,Choudwar,381.0
+2955,Tangi,381.0
+2956,Mahanga,381.0
+2957,Salepur,381.0
+2958,Nischintakoili,381.0
+2959,Nemalo,381.0
+2960,Kishannagar,381.0
+2961,Jagatpur,381.0
+2962,Cuttack Sadar,381.0
+2963,Kandarpur,381.0
+2964,C.R.R.I.,381.0
+2965,Gobindpur,381.0
+2966,Olatapur,381.0
+2967,Niali,381.0
+2968,Cuttack (M Corp.),381.0
+0,Jajapur,382.0
+2969,Sukinda,382.0
+2970,Tomka,382.0
+2971,Kaliapani,382.0
+2972,Kalinganagar,382.0
+2973,Jakhapura,382.0
+2974,Jajapur Road,382.0
+2975,Korai,382.0
+2976,Panikoili,382.0
+2977,Jajapur,382.0
+2978,Jajpur Sadar,382.0
+2979,Dharmasala,382.0
+2980,Jenapur,382.0
+2981,Kuakhia,382.0
+2982,Badachana,382.0
+2983,Balichandrapur,382.0
+2984,Binjharpur,382.0
+2985,Bari - Ramachandrapur,382.0
+2986,Mangalpur,382.0
+0,Dhenkanal,383.0
+2987,Parajang,383.0
+2988,Kamakshyanagar,383.0
+2989,Kankadahad,383.0
+2990,Bhuban,383.0
+2991,Gandia,383.0
+2992,Nihalprasad,383.0
+2993,Tumusingha,383.0
+2994,Motunga,383.0
+2995,Bhusan Steel Limited,383.0
+2996,Balimi,383.0
+2997,Hindol,383.0
+2998,Rasol,383.0
+2999,Dhenkanal Sadar,383.0
+0,Anugul,384.0
+3000,Palalahada,384.0
+3001,Khamar,384.0
+3002,Rengali Damsite,384.0
+3003,Kaniha,384.0
+3004,N.T.P.C.,384.0
+3005,Samal Barrage,384.0
+3006,Talcher Sadar,384.0
+3007,Colliery,384.0
+3008,Bikrampur,384.0
+3009,Nalco,384.0
+3010,Banarpal,384.0
+2995,Bhusan Steel Limited,384.0
+3011,Anugul,384.0
+3012,Jarapada,384.0
+3013,Industrial,384.0
+3014,Chhendipada,384.0
+3015,Handapa,384.0
+3016,Kishorenagar,384.0
+3017,Athmallik,384.0
+3018,Kiakata,384.0
+3019,Thakurgarh,384.0
+3020,Purunakot,384.0
+3021,Bantala,384.0
+0,Nayagarh,385.0
+3022,Gania,385.0
+3023,Dasapalla,385.0
+3024,Banigochha,385.0
+3025,Nuagaon,385.0
+3026,Khandapada,385.0
+3027,Fategarh,385.0
+3028,Nayagarh,385.0
+3029,Itamati,385.0
+3030,Nayagarh Sadar,385.0
+3031,Odagaon,385.0
+3032,Sarankul,385.0
+3033,Ranapur,385.0
+0,Khordha,386.0
+3034,Bolagad,386.0
+3035,Begunia,386.0
+3036,Khordha,386.0
+3037,Khordha Sadar,386.0
+3038,Chandaka,386.0
+3039,Nandankanan,386.0
+3040,Saheednagar,386.0
+3041,Mancheswar,386.0
+3042,Balianta,386.0
+3043,Balipatna,386.0
+3044,Lingaraj,386.0
+3045,Airfield (Kapila Prasad),386.0
+3046,Uttara,386.0
+3047,Khandagiri,386.0
+3048,Tamando,386.0
+3049,Jatani,386.0
+3050,Jankia,386.0
+3051,Nirakarpur,386.0
+3052,Tangi,386.0
+3053,Balugaon,386.0
+3054,Banapur,386.0
+3055,Bhubaneswar (M Corp.),386.0
+0,Puri,387.0
+3056,Delanga,387.0
+3057,Pipili,387.0
+3058,Nimapada,387.0
+3059,Kakatpur,387.0
+3060,Astaranga,387.0
+3061,Konark,387.0
+3062,Gop,387.0
+3063,Ramachandi,387.0
+3064,Satyabadi,387.0
+3065,Chandanpur,387.0
+3066,Sadar,387.0
+3067,Brahmagiri,387.0
+3068,Gadisagada,387.0
+3069,Krushna Prasad,387.0
+3070,Puri (M),387.0
+0,Ganjam,388.0
+3071,Tarasingi,388.0
+3072,Buguda,388.0
+3073,Jagannath Prasad,388.0
+3074,Bhanjanagar,388.0
+3075,Gangapur,388.0
+3076,Surada,388.0
+3077,Badagada,388.0
+3078,Asika,388.0
+3079,Dharakote,388.0
+3080,Kabisuryanagar,388.0
+3081,Polasara,388.0
+3082,Kodala,388.0
+3083,Khalikote,388.0
+3084,Rambha,388.0
+3085,Chhatrapur,388.0
+3086,Ganjam,388.0
+3087,Chamakhandi,388.0
+3088,Arjyapalli Marine,388.0
+3089,Purusottampur,388.0
+3090,Hinjili,388.0
+3091,Patapur,388.0
+3092,Seragad,388.0
+3093,Brahmapur Sadar,388.0
+3094,Gopalpur,388.0
+3095,Golanthara,388.0
+3096,Digapahandi,388.0
+3097,Nuagaon,388.0
+3098,Jarada,388.0
+3109,Ramagiri,388.0
+3099,Brahmapur (M.Corp.),388.0
+0,Gajapati,389.0
+3100,Adva,389.0
+3101,Mohana,389.0
+3102,R.Udaygiri,389.0
+3103,Serango,389.0
+3104,Kashinagara,389.0
+3105,Parlakhemundi,389.0
+3106,Gurandi,389.0
+3107,Rayagada,389.0
+3108,Garabandha,389.0
+3109,Ramagiri,389.0
+0,Kandhamal,390.0
+3110,Gochhapada,390.0
+3111,Phulabani,390.0
+3112,Phulabani Town,390.0
+3113,Khajuripada,390.0
+3114,G.Udayagiri,390.0
+3115,Tikabali,390.0
+3116,Chakapada,390.0
+3117,Sarangagarh,390.0
+3118,Phiringia,390.0
+3119,Baliguda,390.0
+3120,Nuagaon,390.0
+3121,Tumudibandha,390.0
+3122,Belaghar,390.0
+3123,Kotagarh,390.0
+3124,Brahmanigaon,390.0
+3125,Daringbadi,390.0
+3126,Raikia,390.0
+0,Baudh,391.0
+3127,Kantamal,391.0
+3128,Manamunda,391.0
+3129,Baunsuni,391.0
+3130,Baudh Sadar,391.0
+3131,Puruna Katak,391.0
+3132,Harbhanga,391.0
+0,Subarnapur,392.0
+3133,Dunguripali,392.0
+3134,Rampur,392.0
+3135,Binika,392.0
+3136,Ulunda,392.0
+3137,Biramaharajpur,392.0
+3138,Subalaya,392.0
+3139,Sonapur,392.0
+3140,Tarbha,392.0
+0,Balangir,393.0
+3141,Loisinga,393.0
+3142,Balangir,393.0
+3143,Tushura,393.0
+3144,Patnagarh,393.0
+3145,Khaprakhol,393.0
+3146,Turekela,393.0
+3147,Belpara,393.0
+3148,Saintala,393.0
+3149,Kantabanji,393.0
+3150,Bangomunda,393.0
+3151,Sindhekela,393.0
+3152,Titlagarh,393.0
+0,Nuapada,394.0
+3153,Jonk,394.0
+3154,Nuapada,394.0
+3155,Komna,394.0
+3156,Khariar,394.0
+3157,Boden,394.0
+3158,Sinapali,394.0
+0,Kalahandi,395.0
+3159,Kesinga,395.0
+3160,Madanpur Rampur,395.0
+3161,Narala,395.0
+3162,Lanjigarh,395.0
+3163,Biswanathpur,395.0
+3164,Sadar,395.0
+3165,Kegaon,395.0
+3166,Junagarh,395.0
+3167,Golamunda,395.0
+3168,Dharamgarh,395.0
+3169,Kokasara,395.0
+3170,Jayapatna,395.0
+3171,Thuamul Rampur,395.0
+0,Rayagada,396.0
+3172,Ambadala,396.0
+3173,Muniguda,396.0
+3174,Chandrapur,396.0
+3175,Bishamakatak,396.0
+3176,Kalyanasingpur,396.0
+3177,Kashipur,396.0
+3178,Andirakanch,396.0
+3179,Tikiri,396.0
+3180,Doraguda,396.0
+3181,Rayagada,396.0
+3182,Seskhal,396.0
+3183,Gunupur,396.0
+3184,Gudari,396.0
+3185,Padmapur,396.0
+3186,Puttasing,396.0
+0,Nabarangapur,397.0
+3187,Raighar,397.0
+3188,Kundei,397.0
+3189,Umarkote,397.0
+3190,Chandahandi,397.0
+3191,Jharigan,397.0
+3192,Dabugan,397.0
+3193,Paparahandi,397.0
+3194,Kodinga,397.0
+3195,Kosagumuda,397.0
+3196,Nabarangapur,397.0
+3197,Tentulikhunti,397.0
+3198,Khatiguda,397.0
+0,Koraput,398.0
+3199,Kotpad,398.0
+3200,Boriguma,398.0
+3201,Bhairabsingipur,398.0
+3202,Dasamantapur,398.0
+3203,Lakshmipur,398.0
+3204,Narayanpatana,398.0
+3205,Bandhugaon,398.0
+3206,Kakiriguma,398.0
+3207,Koraput,398.0
+3208,Koraput Town,398.0
+3209,Jeypore,398.0
+3210,Kundura,398.0
+3211,Boipariguda,398.0
+3212,Machh kund,398.0
+3213,Padua,398.0
+3214,Nandapur,398.0
+3215,Similiguda,398.0
+3216,Sunabeda,398.0
+3217,Damonjodi,398.0
+3218,Pottangi,398.0
+3219,Kotiya,398.0
+0,Malkangiri,399.0
+3220,Malkangiri,399.0
+3221,Mathili,399.0
+3222,Mudulipada,399.0
+3223,Chitrakonda,399.0
+3224,Paparmetla,399.0
+3225,Jodamba,399.0
+3226,Orkel,399.0
+3227,Kalimela,399.0
+3228,Podia,399.0
+3229,M.V. 79,399.0
+3230,Motu,399.0
+0,CHHATTISGARH,0.0
+0,Koriya,400.0
+3231,Bharatpur,400.0
+3232,Baikunthpur,400.0
+3233,Sonhat,400.0
+3234,Manendragarh,400.0
+3235,Khadganva,400.0
+0,Surguja,401.0
+3236,Ramanujganj,401.0
+3237,Balrampur,401.0
+3238,Wadrafnagar,401.0
+3239,Pratappur,401.0
+3240,Samri(kusmi),401.0
+3241,Shankargarh,401.0
+3242,Surajpur,401.0
+3243,Oudgi,401.0
+3244,Bhaiyathan,401.0
+3245,Ramanujnagar,401.0
+3246,Premnagar,401.0
+3247,Ambikapur,401.0
+3248,Lakhanpur,401.0
+3249,Udaypur,401.0
+3250,Rajpur,401.0
+3251,Lundra,401.0
+3252,Sitapur,401.0
+3253,Batouli,401.0
+3254,Mainpat,401.0
+0,Jashpur,402.0
+3255,Bagicha,402.0
+3256,Kansabel,402.0
+3257,Jashpur,402.0
+3258,Manora,402.0
+3259,Kunkuri,402.0
+3260,Duldula,402.0
+3261,Farsabahar,402.0
+3262,Pathalgaon,402.0
+0,Raigarh,403.0
+3263,Udaipur (Dharamjaigarh),403.0
+3264,Lailunga,403.0
+3265,Gharghoda,403.0
+3266,Tamnar,403.0
+3267,Raigarh,403.0
+3268,Pusour,403.0
+3269,Kharsia,403.0
+3270,Sarangarh,403.0
+3271,Baramkela,403.0
+0,Korba,404.0
+3272,Katghora,404.0
+3273,Poundi-Uproda,404.0
+3274,Pali,404.0
+3275,Korba,404.0
+3276,Kartala,404.0
+0,Janjgir - Champa,405.0
+3277,Janjgir,405.0
+3278,Akaltara,405.0
+3279,Baloda,405.0
+3280,Nawagarh,405.0
+3281,Champa,405.0
+3282,Sakti,405.0
+3283,Pamgarh,405.0
+3284,Dabhra,405.0
+3285,Malkharoda,405.0
+3286,Jaijaipur,405.0
+0,Bilaspur,406.0
+3287,Pendra Road Gorella,406.0
+3288,Marwahi,406.0
+3289,Pendra,406.0
+3290,Lormi,406.0
+3291,Kota,406.0
+3292,Mungeli,406.0
+3293,Pathariya,406.0
+3294,Takhatpur,406.0
+3295,Bilaspur,406.0
+3296,Masturi,406.0
+3297,Bilha,406.0
+0,Kabeerdham,407.0
+3298,Kawardha,407.0
+3299,Bodla,407.0
+3300,Sahaspur Lohara,407.0
+3301,Pandariya,407.0
+0,Rajnandgaon,408.0
+3302,Chhuikhadan,408.0
+3303,Khairagarh,408.0
+3304,Dongargarh,408.0
+3305,Rajnandgaon,408.0
+3306,Chhuriya,408.0
+3307,Dongargaon,408.0
+3308,Mohla,408.0
+3309,Manpur,408.0
+3310,Ambagarh,408.0
+0,Durg,409.0
+3311,Nawagarh,409.0
+3312,Bemetara,409.0
+3313,Saja,409.0
+3314,Thanakhamria,409.0
+3315,Berla,409.0
+3316,Dhamdha,409.0
+3317,Durg,409.0
+3318,Patan,409.0
+3319,Gunderdehi,409.0
+3320,Dondi Luhara,409.0
+3321,Balod,409.0
+3322,Dondi,409.0
+3323,Gurur,409.0
+0,Raipur,410.0
+3324,Simga,410.0
+3325,Bhatapara,410.0
+3326,Baloda Bazar,410.0
+3327,Palari,410.0
+3328,Kasdol,410.0
+3329,Bilaigarh,410.0
+3330,Arang,410.0
+3331,Abhanpur,410.0
+3332,Raipur,410.0
+3333,Rajim,410.0
+3334,Tilda,410.0
+3335,Bindranavagarh(Gariyaband),410.0
+3336,Chhura,410.0
+3337,Mainpur,410.0
+3338,Deobhog,410.0
+0,Mahasamund,411.0
+3339,Basna,411.0
+3340,Saraipali,411.0
+3341,Mahasamund,411.0
+3342,Pithora,411.0
+3343,Bagbahra,411.0
+0,Dhamtari,412.0
+3344,Kurud,412.0
+3345,Magarlod,412.0
+3346,Dhamtari,412.0
+3347,Nagri,412.0
+0,Uttar Bastar Kanker,413.0
+3348,Charama,413.0
+3349,Bhanupratappur,413.0
+3350,Durgkondal,413.0
+3351,Kanker,413.0
+3352,Narharpur,413.0
+3353,Antagarh,413.0
+3354,Pakhanjur,413.0
+0,Bastar,414.0
+3355,Keskal,414.0
+3356,Bade Rajpur,414.0
+3357,Kondagaon,414.0
+3358,Makdi,414.0
+3359,Farasgaon,414.0
+3360,Jagdalpur,414.0
+3361,Lohandiguda,414.0
+3362,Bastanar,414.0
+3363,Bastar,414.0
+3364,Bakavand,414.0
+3365,Tokapal,414.0
+3366,Darbha,414.0
+0,Narayanpur,415.0
+3367,Narayanpur,415.0
+3368,Orchha,415.0
+0,Dakshin Bastar Dantewada,416.0
+3369,Dantewada,416.0
+3370,Gidam,416.0
+3371,Katekalyan,416.0
+3372,Kuakonda,416.0
+3373,Konta,416.0
+3374,Chhindgarh,416.0
+3375,Sukma,416.0
+0,Bijapur,417.0
+3376,Bhopalpattnam,417.0
+3377,Usur,417.0
+3378,Bijapur,417.0
+3379,Bhairamgarh,417.0
+Madhya Pradesh,,
+Sheopur,,1.0
+Morena,,2.0
+Bhind,,3.0
+Gwalior,,4.0
+Datia,,5.0
+Shivpuri,,6.0
+Guna,,7.0
+Ashoknagar *,,7.0
+Tikamgarh,,8.0
+Chhatarpur,,9.0
+Panna,,10.0
+Sagar,,11.0
+Damoh,,12.0
+Satna,,13.0
+Rewa,,14.0
+Umaria,,15.0
+Shahdol,,16.0
+Anuppur *,,16.0
+Sidhi,,17.0
+Singrauli *,,17.0
+Neemuch,,18.0
+Mandsaur,,19.0
+Ratlam,,20.0
+Ujjain,,21.0
+Shajapur,,22.0
+Dewas,,23.0
+Jhabua,,24.0
+Alirajpur *,,24.0
+Dhar,,25.0
+Indore,,26.0
+West Nimar,,27.0
+Barwani,,28.0
+East Nimar,,29.0
+Burhanpur *,,29.0
+Rajgarh,,30.0
+Vidisha,,31.0
+Bhopal,,32.0
+Sehore,,33.0
+Raisen,,34.0
+Betul,,35.0
+Harda,,36.0
+Hoshangabad,,37.0
+Katni,,38.0
+Jabalpur,,39.0
+Narsimhapur,,40.0
+Dindori,,41.0
+Mandla,,42.0
+Chhindwara,,43.0
+Seoni,,44.0
+Balaghat,,45.0
+0,GUJARAT,0.0
+0,Kachchh,468.0
+3722,Lakhpat,468.0
+3723,Rapar,468.0
+3724,Bhachau,468.0
+3725,Anjar,468.0
+3726,Bhuj,468.0
+3727,Nakhatrana,468.0
+3728,Abdasa,468.0
+3729,Mandvi,468.0
+3730,Mundra,468.0
+3731,Gandhidham,468.0
+0,Banas Kantha,469.0
+3732,Vav,469.0
+3733,Tharad,469.0
+3734,Dhanera,469.0
+3735,Dantiwada,469.0
+3736,Amirgadh,469.0
+3737,Danta,469.0
+3738,Vadgam,469.0
+3739,Palanpur,469.0
+3740,Deesa,469.0
+3741,Deodar,469.0
+3742,Bhabhar,469.0
+3743,Kankrej,469.0
+0,Patan,470.0
+3744,Santalpur,470.0
+3745,Radhanpur,470.0
+3746,Sidhpur,470.0
+3747,Patan,470.0
+3748,Harij,470.0
+3749,Sami,470.0
+3750,Chanasma,470.0
+0,Mahesana,471.0
+3751,Satlasana,471.0
+3752,Kheralu,471.0
+3753,Unjha,471.0
+3754,Visnagar,471.0
+3755,Vadnagar,471.0
+3756,Vijapur,471.0
+3757,Mahesana,471.0
+3758,Becharaji,471.0
+3759,Kadi,471.0
+0,Sabar Kantha,472.0
+3760,Khedbrahma,472.0
+3761,Vijaynagar,472.0
+3762,Vadali,472.0
+3763,Idar,472.0
+3764,Bhiloda,472.0
+3765,Meghraj,472.0
+3766,Himatnagar,472.0
+3767,Prantij,472.0
+3768,Talod,472.0
+3769,Modasa,472.0
+3770,Dhansura,472.0
+3771,Malpur,472.0
+3772,Bayad,472.0
+0,Gandhinagar,473.0
+3773,Kalol,473.0
+3774,Mansa,473.0
+3775,Gandhinagar,473.0
+3776,Dehgam,473.0
+0,Ahmadabad,474.0
+3777,Mandal,474.0
+3778,Detroj-Rampura,474.0
+3779,Viramgam,474.0
+3780,Sanand,474.0
+3781,Ahmadabad City,474.0
+3782,Daskroi,474.0
+3783,Dholka,474.0
+3784,Bavla,474.0
+3785,Ranpur,474.0
+3786,Barwala,474.0
+3787,Dhandhuka,474.0
+0,Surendranagar,475.0
+3788,Halvad,475.0
+3789,Dhrangadhra,475.0
+3790,Dasada,475.0
+3791,Lakhtar,475.0
+3792,Wadhwan,475.0
+3793,Muli,475.0
+3794,Chotila,475.0
+3795,Sayla,475.0
+3796,Chuda,475.0
+3797,Limbdi,475.0
+0,Rajkot,476.0
+3798,Maliya,476.0
+3799,Morvi,476.0
+3800,Tankara,476.0
+3800,Tankara,476.0
+3801,Wankaner,476.0
+3802,Paddhari,476.0
+3803,Rajkot,476.0
+3804,Lodhika,476.0
+3805,Kotda Sangani,476.0
+3806,Jasdan,476.0
+3807,Gondal,476.0
+3808,Jamkandorna,476.0
+3809,Upleta,476.0
+3810,Dhoraji,476.0
+3811,Jetpur,476.0
+0,Jamnagar,477.0
+3812,Okhamandal,477.0
+3813,Khambhalia,477.0
+3814,Jamnagar,477.0
+3815,Jodiya,477.0
+3816,Dhrol,477.0
+3817,Kalavad,477.0
+3818,Lalpur,477.0
+3819,Kalyanpur,477.0
+3820,Bhanvad,477.0
+3821,Jamjodhpur,477.0
+0,Porbandar,478.0
+3822,Porbandar,478.0
+3823,Ranavav,478.0
+3824,Kutiyana,478.0
+0,Junagadh,479.0
+3825,Manavadar,479.0
+3826,Vanthali,479.0
+3827,Junagadh,479.0
+3828,Bhesan,479.0
+3829,Visavadar,479.0
+3830,Mendarda,479.0
+3831,Keshod,479.0
+3832,Mangrol,479.0
+3833,Malia,479.0
+3834,Talala,479.0
+3835,Patan-Veraval,479.0
+3836,Sutrapada,479.0
+3837,Kodinar,479.0
+3838,Una,479.0
+0,Amreli,480.0
+3839,Kunkavav Vadia,480.0
+3840,Babra,480.0
+3841,Lathi,480.0
+3842,Lilia,480.0
+3843,Amreli,480.0
+3844,Bagasara,480.0
+3845,Dhari,480.0
+3846,Savar Kundla,480.0
+3847,Khambha,480.0
+3848,Jafrabad,480.0
+3849,Rajula,480.0
+0,Bhavnagar,481.0
+3850,Botad,481.0
+3851,Vallabhipur,481.0
+3852,Gadhada,481.0
+3853,Umrala,481.0
+3854,Bhavnagar,481.0
+3855,Ghogha,481.0
+3856,Sihor,481.0
+3857,Gariadhar,481.0
+3858,Palitana,481.0
+3859,Talaja,481.0
+3860,Mahuva,481.0
+0,Anand,482.0
+3861,Tarapur,482.0
+3862,Sojitra,482.0
+3863,Umreth,482.0
+3864,Anand,482.0
+3865,Petlad,482.0
+3866,Khambhat,482.0
+3867,Borsad,482.0
+3868,Anklav,482.0
+0,Kheda,483.0
+3869,Kapadvanj,483.0
+3870,Virpur,483.0
+3871,Balasinor,483.0
+3872,Kathlal,483.0
+3873,Mehmedabad,483.0
+3874,Kheda,483.0
+3875,Matar,483.0
+3876,Nadiad,483.0
+3877,Mahudha,483.0
+3878,Thasra,483.0
+0,Panch Mahals,484.0
+3879,Khanpur,484.0
+3880,Kadana,484.0
+3881,Santrampur,484.0
+3882,Lunawada,484.0
+3883,Shehera,484.0
+3884,Morwa (Hadaf),484.0
+3885,Godhra,484.0
+3886,Kalol,484.0
+3887,Ghoghamba,484.0
+3888,Halol,484.0
+3889,Jambughoda,484.0
+0,Dohad,485.0
+3890,Fatepura,485.0
+3891,Jhalod,485.0
+3892,Limkheda,485.0
+3893,Dohad,485.0
+3894,Garbada,485.0
+3895,Devgadbaria,485.0
+3896,Dhanpur,485.0
+0,Vadodara,486.0
+3897,Savli,486.0
+3898,Vadodara,486.0
+3899,Vaghodia,486.0
+3900,Jetpur Pavi,486.0
+3901,Chhota Udaipur,486.0
+3902,Kavant,486.0
+3903,Nasvadi,486.0
+3904,Sankheda,486.0
+3905,Dabhoi,486.0
+3906,Padra,486.0
+3907,Karjan,486.0
+3908,Sinor,486.0
+0,Narmada,487.0
+3909,Tilakwada,487.0
+3910,Nandod,487.0
+3911,Dediapada,487.0
+3912,Sagbara,487.0
+0,Bharuch,488.0
+3913,Jambusar,488.0
+3914,Amod,488.0
+3915,Vagra,488.0
+3916,Bharuch,488.0
+3917,Jhagadia,488.0
+3918,Anklesvar,488.0
+3919,Hansot,488.0
+3920,Valia,488.0
+0,The Dangs,489.0
+3921,The Dangs,489.0
+0,Navsari,490.0
+3922,Navsari,490.0
+3923,Jalalpore,490.0
+3924,Gandevi,490.0
+3925,Chikhli,490.0
+3926,Bansda,490.0
+0,Valsad,491.0
+3927,Valsad,491.0
+3928,Dharampur,491.0
+3929,Pardi,491.0
+3930,Kaprada,491.0
+3931,Umbergaon,491.0
+0,Surat,492.0
+3932,Olpad,492.0
+3933,Mangrol,492.0
+3934,Umarpada,492.0
+3935,Mandvi,492.0
+3936,Kamrej,492.0
+3937,Surat City,492.0
+3938,Chorasi,492.0
+3939,Palsana,492.0
+3940,Bardoli,492.0
+3941,Mahuva,492.0
+0,Tapi,493.0
+3942,Nizar,493.0
+3943,Uchchhal,493.0
+3944,Songadh,493.0
+3945,Vyara,493.0
+3946,Valod,493.0
+0,DAMAN & DIU,0.0
+0,Diu,494.0
+3947,Diu,494.0
+0,Daman,495.0
+3948,Daman,495.0
+0,DADRA & NAGAR HAVELI,0.0
+0,Dadra & Nagar Haveli,496.0
+3949,Dadra & Nagar Haveli,496.0
+0,MAHARASHTRA,0.0
+0,Nandurbar,497.0
+3950,Akkalkuwa,497.0
+3951,Akrani,497.0
+3952,Talode,497.0
+3953,Shahade,497.0
+3954,Nandurbar,497.0
+3955,Nawapur,497.0
+0,Dhule,498.0
+3956,Shirpur,498.0
+3957,Sindkhede,498.0
+3958,Sakri,498.0
+3959,Dhule,498.0
+0,Jalgaon,499.0
+3960,Chopda,499.0
+3961,Yawal,499.0
+3962,Raver,499.0
+3963,Muktainagar,499.0
+3964,Bodvad,499.0
+3965,Bhusawal,499.0
+3966,Jalgaon,499.0
+3967,Erandol,499.0
+3968,Dharangaon,499.0
+3969,Amalner,499.0
+3970,Parola,499.0
+3971,Bhadgaon,499.0
+3972,Chalisgaon,499.0
+3973,Pachora,499.0
+3974,Jamner,499.0
+0,Buldana,500.0
+3975,Jalgaon (Jamod),500.0
+3976,Sangrampur,500.0
+3977,Shegaon,500.0
+3978,Nandura,500.0
+3979,Malkapur,500.0
+3980,Motala,500.0
+3981,Khamgaon,500.0
+3982,Mehkar,500.0
+3983,Chikhli,500.0
+3984,Buldana,500.0
+3985,Deolgaon Raja,500.0
+3986,Sindkhed Raja,500.0
+3987,Lonar,500.0
+0,Akola,501.0
+3988,Telhara,501.0
+3989,Akot,501.0
+3990,Balapur,501.0
+3991,Akola,501.0
+3992,Murtijapur,501.0
+3993,Patur,501.0
+3994,Barshitakli,501.0
+0,Washim,502.0
+3995,Malegaon,502.0
+3996,Mangrulpir,502.0
+3997,Karanja,502.0
+3998,Manora,502.0
+3999,Washim,502.0
+4000,Risod,502.0
+0,Amravati,503.0
+4001,Dharni,503.0
+4002,Chikhaldara,503.0
+4003,Anjangaon Surji,503.0
+4004,Achalpur,503.0
+4005,Chandurbazar,503.0
+4006,Morshi,503.0
+4007,Warud,503.0
+4008,Teosa,503.0
+4009,Amravati,503.0
+4010,Bhatkuli,503.0
+4011,Daryapur,503.0
+4012,Nandgaon-Khandeshwar,503.0
+4013,Chandur Railway,503.0
+4014,Dhamangaon Railway,503.0
+0,Wardha,504.0
+4015,Ashti,504.0
+4016,Karanja,504.0
+4017,Arvi,504.0
+4018,Seloo,504.0
+4019,Wardha,504.0
+4020,Deoli,504.0
+4021,Hinganghat,504.0
+4022,Samudrapur,504.0
+0,Nagpur,505.0
+4023,Narkhed,505.0
+4024,Katol,505.0
+4025,Kalameshwar,505.0
+4026,Savner,505.0
+4027,Parseoni,505.0
+4028,Ramtek,505.0
+4029,Mauda,505.0
+4030,Kamptee,505.0
+4031,Nagpur (Rural),505.0
+4032,Nagpur (Urban),505.0
+4033,Hingna,505.0
+4034,Umred,505.0
+4035,Kuhi,505.0
+4036,Bhiwapur,505.0
+0,Bhandara,506.0
+4037,Tumsar,506.0
+4038,Mohadi,506.0
+4039,Bhandara,506.0
+4040,Sakoli,506.0
+4041,Lakhani,506.0
+4042,Pauni,506.0
+4043,Lakhandur,506.0
+0,Gondiya,507.0
+4044,Tirora,507.0
+4045,Goregaon,507.0
+4046,Gondiya,507.0
+4047,Amgaon,507.0
+4048,Salekasa,507.0
+4049,Sadak-Arjuni,507.0
+4050,Arjuni Morgaon,507.0
+4051,Deori,507.0
+0,Gadchiroli,508.0
+4052,Desaiganj (Vadasa),508.0
+4053,Armori,508.0
+4054,Kurkheda,508.0
+4055,Korchi,508.0
+4056,Dhanora,508.0
+4057,Gadchiroli,508.0
+4058,Chamorshi,508.0
+4059,Mulchera,508.0
+4060,Etapalli,508.0
+4061,Bhamragad,508.0
+4062,Aheri,508.0
+4063,Sironcha,508.0
+0,Chandrapur,509.0
+4064,Warora,509.0
+4065,Chimur,509.0
+4066,Nagbhir,509.0
+4067,Brahmapuri,509.0
+4068,Sawali,509.0
+4069,Sindewahi,509.0
+4070,Bhadravati,509.0
+4071,Chandrapur,509.0
+4072,Mul,509.0
+4073,Pombhurna,509.0
+4074,Ballarpur,509.0
+4075,Korpana,509.0
+4076,Jiwati,509.0
+4077,Rajura,509.0
+4078,Gondpipri,509.0
+0,Yavatmal,510.0
+4079,Ner,510.0
+4080,Babulgaon,510.0
+4081,Kalamb,510.0
+4082,Yavatmal,510.0
+4083,Darwha,510.0
+4084,Digras,510.0
+4085,Pusad,510.0
+4086,Umarkhed,510.0
+4087,Mahagaon,510.0
+4088,Arni,510.0
+4089,Ghatanji,510.0
+4090,Kelapur,510.0
+4091,Ralegaon,510.0
+4092,Maregaon,510.0
+4093,Zari-Jamani,510.0
+4094,Wani,510.0
+0,Nanded,511.0
+4095,Mahoor,511.0
+4096,Kinwat,511.0
+4097,Himayatnagar,511.0
+4098,Hadgaon,511.0
+4099,Ardhapur,511.0
+4100,Nanded,511.0
+4101,Mudkhed,511.0
+4102,Bhokar,511.0
+4103,Umri,511.0
+4104,Dharmabad,511.0
+4105,Biloli,511.0
+4106,Naigaon (Khairgaon),511.0
+4107,Loha,511.0
+4108,Kandhar,511.0
+4109,Mukhed,511.0
+4110,Deglur,511.0
+0,Hingoli,512.0
+4111,Sengaon,512.0
+4112,Hingoli,512.0
+4113,Aundha (Nagnath),512.0
+4114,Kalamnuri,512.0
+4115,Basmath,512.0
+0,Parbhani,513.0
+4116,Sailu,513.0
+4117,Jintur,513.0
+4118,Parbhani,513.0
+4119,Manwath,513.0
+4120,Pathri,513.0
+4121,Sonpeth,513.0
+4122,Gangakhed,513.0
+4123,Palam,513.0
+4124,Purna,513.0
+0,Jalna,514.0
+4125,Bhokardan,514.0
+4126,Jafferabad,514.0
+4127,Jalna,514.0
+4128,Badnapur,514.0
+4129,Ambad,514.0
+4130,Ghansawangi,514.0
+4131,Partur,514.0
+4132,Mantha,514.0
+0,Aurangabad,515.0
+4133,Kannad,515.0
+4134,Soegaon,515.0
+4135,Sillod,515.0
+4136,Phulambri,515.0
+4137,Aurangabad,515.0
+4138,Khuldabad,515.0
+4139,Vaijapur,515.0
+4140,Gangapur,515.0
+4141,Paithan,515.0
+0,Nashik,516.0
+4142,Surgana,516.0
+4143,Kalwan,516.0
+4144,Deola,516.0
+4145,Baglan,516.0
+4146,Malegaon,516.0
+4147,Nandgaon,516.0
+4148,Chandvad,516.0
+4149,Dindori,516.0
+4150,Peint,516.0
+4151,Trimbakeshwar,516.0
+4152,Nashik,516.0
+4153,Igatpuri,516.0
+4154,Sinnar,516.0
+4155,Niphad,516.0
+4156,Yevla,516.0
+0,Thane,517.0
+4157,Talasari,517.0
+4158,Dahanu,517.0
+4159,Vikramgad,517.0
+4160,Jawhar,517.0
+4161,Mokhada,517.0
+4162,Vada,517.0
+4163,Palghar,517.0
+4164,Vasai,517.0
+4165,Thane,517.0
+4166,Bhiwandi,517.0
+4167,Shahapur,517.0
+4168,Kalyan,517.0
+4169,Ulhasnagar,517.0
+4170,Ambarnath,517.0
+4171,Murbad,517.0
+0,Mumbai Suburban,518.0
+0,Mumbai,519.0
+0,Raigarh,520.0
+4172,Uran,520.0
+4173,Panvel,520.0
+4174,Karjat,520.0
+4175,Khalapur,520.0
+4176,Pen,520.0
+4177,Alibag,520.0
+4178,Murud,520.0
+4179,Roha,520.0
+4180,Sudhagad,520.0
+4181,Mangaon,520.0
+4182,Tala,520.0
+4183,Shrivardhan,520.0
+4184,Mhasla,520.0
+4185,Mahad,520.0
+4186,Poladpur,520.0
+0,Pune,521.0
+4187,Junnar,521.0
+4188,Ambegaon,521.0
+4189,Shirur,521.0
+4190,Khed,521.0
+4191,Mawal,521.0
+4192,Mulshi,521.0
+4193,Haveli,521.0
+4194,Pune City,521.0
+4195,Daund,521.0
+4196,Purandhar,521.0
+4197,Velhe,521.0
+4198,Bhor,521.0
+4199,Baramati,521.0
+4200,Indapur,521.0
+0,Ahmadnagar,522.0
+4201,Akola,522.0
+4202,Sangamner,522.0
+4203,Kopargaon,522.0
+4204,Rahta,522.0
+4205,Shrirampur,522.0
+4206,Nevasa,522.0
+4207,Shevgaon,522.0
+4208,Pathardi,522.0
+4209,Nagar,522.0
+4210,Rahuri,522.0
+4211,Parner,522.0
+4212,Shrigonda,522.0
+4213,Karjat,522.0
+4214,Jamkhed,522.0
+0,Bid,523.0
+4215,Ashti,523.0
+4216,Patoda,523.0
+4217,Shirur (Kasar),523.0
+4218,Georai,523.0
+4219,Manjlegaon,523.0
+4220,Wadwani,523.0
+4221,Bid,523.0
+4222,Kaij,523.0
+4223,Dharur,523.0
+4224,Parli,523.0
+4225,Ambejogai,523.0
+0,Latur,524.0
+4226,Latur,524.0
+4227,Renapur,524.0
+4228,Ahmadpur,524.0
+4229,Jalkot,524.0
+4230,Chakur,524.0
+4231,Shirur-Anantpal,524.0
+4232,Ausa,524.0
+4233,Nilanga,524.0
+4234,Deoni,524.0
+4235,Udgir,524.0
+0,Osmanabad,525.0
+4236,Paranda,525.0
+4237,Bhum,525.0
+4238,Washi,525.0
+4239,Kalamb,525.0
+4240,Osmanabad,525.0
+4241,Tuljapur,525.0
+4242,Lohara,525.0
+4243,Umarga,525.0
+0,Solapur,526.0
+4244,Karmala,526.0
+4245,Madha,526.0
+4246,Barshi,526.0
+4247,Solapur North,526.0
+4248,Mohol,526.0
+4249,Pandharpur,526.0
+4250,Malshiras,526.0
+4251,Sangole,526.0
+4252,Mangalvedhe,526.0
+4253,Solapur South,526.0
+4254,Akkalkot,526.0
+0,Satara,527.0
+4255,Mahabaleshwar,527.0
+4256,Wai,527.0
+4257,Khandala,527.0
+4258,Phaltan,527.0
+4259,Man,527.0
+4260,Khatav,527.0
+4261,Koregaon,527.0
+4262,Satara,527.0
+4263,Jaoli,527.0
+4264,Patan,527.0
+4265,Karad,527.0
+0,Ratnagiri,528.0
+4266,Mandangad,528.0
+4267,Dapoli,528.0
+4268,Khed,528.0
+4269,Chiplun,528.0
+4270,Guhagar,528.0
+4271,Ratnagiri,528.0
+4272,Sangameshwar,528.0
+4273,Lanja,528.0
+4274,Rajapur,528.0
+0,Sindhudurg,529.0
+4275,Devgad,529.0
+4276,Vaibhavvadi,529.0
+4277,Kankavli,529.0
+4278,Malwan,529.0
+4279,Vengurla,529.0
+4280,Kudal,529.0
+4281,Sawantwadi,529.0
+4282,Dodamarg,529.0
+0,Kolhapur,530.0
+4283,Shahuwadi,530.0
+4284,Panhala,530.0
+4285,Hatkanangle,530.0
+4286,Shirol,530.0
+4287,Karvir,530.0
+4288,Bavda,530.0
+4289,Radhanagari,530.0
+4290,Kagal,530.0
+4291,Bhudargad,530.0
+4292,Ajra,530.0
+4293,Gadhinglaj,530.0
+4294,Chandgad,530.0
+0,Sangli,531.0
+4295,Shirala,531.0
+4296,Walwa,531.0
+4297,Palus,531.0
+4298,Kadegaon,531.0
+4299,Khanapur (Vita),531.0
+4300,Atpadi,531.0
+4301,Tasgaon,531.0
+4302,Miraj,531.0
+4303,Kavathemahankal,531.0
+4304,Jat,531.0
+99999,Area not under any Sub-district,518.0
+99999,Area not under any Sub-district,519.0
+0,ANDHRA PRADESH,0.0
+0,Adilabad,532.0
+4305,Tamsi,532.0
+4306,Adilabad,532.0
+4307,Jainad,532.0
+4308,Bela,532.0
+4309,Talamadugu,532.0
+4310,Gudihathnoor,532.0
+4311,Inderavelly,532.0
+4312,Narnoor,532.0
+4313,Kerameri,532.0
+4314,Wankdi,532.0
+4315,Sirpur (T),532.0
+4316,Kouthala,532.0
+4317,Bejjur,532.0
+4318,Kagaznagar,532.0
+4319,Asifabad,532.0
+4320,Jainoor,532.0
+4321,Utnoor,532.0
+4322,Ichoda,532.0
+4323,Bazarhathnoor,532.0
+4324,Boath,532.0
+4325,Neradigonda,532.0
+4326,Sirpur,532.0
+4327,Rebbana,532.0
+4328,Bhimini,532.0
+4329,Dahegaon,532.0
+4330,Vemanpalle,532.0
+4331,Nennal,532.0
+4332,Tandur,532.0
+4333,Tiryani,532.0
+4334,Jannaram,532.0
+4335,Kaddam (Peddur),532.0
+4336,Sarangapur,532.0
+4337,Kuntala,532.0
+4338,Kubeer,532.0
+4339,Bhainsa,532.0
+4340,Tanoor,532.0
+4341,Mudhole,532.0
+4342,Lokeswaram,532.0
+4343,Dilawarpur,532.0
+4344,Nirmal,532.0
+4345,Laxmanchanda,532.0
+4346,Mamda,532.0
+4347,Khanapur,532.0
+4348,Dandepalle,532.0
+4349,Kasipet,532.0
+4350,Bellampalle,532.0
+4351,Kotapalle,532.0
+4352,Mandamarri,532.0
+4353,Luxettipet,532.0
+4354,Mancherial,532.0
+4355,Jaipur,532.0
+4356,Chennur,532.0
+0,Nizamabad,533.0
+4357,Ranjal,533.0
+4358,Navipet,533.0
+4359,Nandipet,533.0
+4360,Armur,533.0
+4361,Balkonda,533.0
+4362,Mortad,533.0
+4363,Kammarpalle,533.0
+4364,Bheemgal,533.0
+4365,Velpur,533.0
+4366,Jakranpalle,533.0
+4367,Makloor,533.0
+4368,Nizamabad,533.0
+4369,Yedpalle,533.0
+4370,Bodhan,533.0
+4371,Kotgiri,533.0
+4372,Madnoor,533.0
+4373,Jukkal,533.0
+4374,Bichkunda,533.0
+4375,Birkoor,533.0
+4376,Varni,533.0
+4377,Dichpalle,533.0
+4378,Dharpalle,533.0
+4379,Sirkonda,533.0
+4380,Machareddy,533.0
+4381,Sadasivanagar,533.0
+4382,Gandhari,533.0
+4383,Banswada,533.0
+4384,Pitlam,533.0
+4385,Nizamsagar,533.0
+4386,Yellareddy,533.0
+4387,Nagareddipet,533.0
+4388,Lingampet,533.0
+4389,Tadwai,533.0
+4390,Kamareddy,533.0
+4391,Bhiknoor,533.0
+4392,Domakonda,533.0
+0,Karimnagar,534.0
+4393,Ibrahimpatnam,534.0
+4394,Mallapur,534.0
+4395,Raikal,534.0
+4396,Sarangapur,534.0
+4397,Dharmapuri,534.0
+4398,Velgatoor,534.0
+4399,Ramagundam,534.0
+4400,Kamanpur,534.0
+4401,Manthani,534.0
+4402,Kataram,534.0
+4403,Mahadevpur,534.0
+4404,Mutharam (Mahadevpur),534.0
+4405,Malharrao,534.0
+4406,Mutharam (Manthani),534.0
+4407,Srirampur,534.0
+4408,Peddapalle,534.0
+4409,Julapalle,534.0
+4410,Elgaid,534.0
+4411,Dharmaram,534.0
+4412,Gollapalle,534.0
+4413,Mallial,534.0
+4414,Jagtial,534.0
+4415,Medipalle,534.0
+4416,Koratla,534.0
+4417,Metpalle,534.0
+4418,Kathlapur,534.0
+4419,Chandurthi,534.0
+4420,Kodimial,534.0
+4421,Pegadapalle,534.0
+4422,Gangadhara,534.0
+4423,Ramadugu,534.0
+4424,Choppadandi,534.0
+4425,Sultanabad,534.0
+4426,Odela,534.0
+4427,Manakondur,534.0
+4428,Karimnagar,534.0
+4429,Boinpalle,534.0
+4430,Vemulawada,534.0
+4431,Konaraopeta,534.0
+4432,Yellareddipet,534.0
+4433,Gambhiraopet,534.0
+4434,Mustabad,534.0
+4435,Sircilla,534.0
+4436,Ellanthakunta,534.0
+4437,Bejjanki,534.0
+4438,Timmapur (LMD Colony),534.0
+4439,Veenavanka,534.0
+4440,Jammikunta,534.0
+4441,Shankarapatnam,534.0
+4442,Chigurumamidi,534.0
+4443,Koheda,534.0
+4444,Husnabad,534.0
+4445,Saidapur,534.0
+4446,Huzurabad,534.0
+4447,Kamalapur,534.0
+4448,Bheemadevarpalle,534.0
+4449,Elkathurthi,534.0
+0,Medak,535.0
+4450,Kangti,535.0
+4451,Manoor,535.0
+4452,Narayankhed,535.0
+4453,Kalher,535.0
+4454,Shankarampet (A),535.0
+4455,Papannapet,535.0
+4456,Medak,535.0
+4457,Ramayampet,535.0
+4458,Dubbak,535.0
+4459,Siddipet,535.0
+4460,Chinnakodur,535.0
+4461,Nangnoor,535.0
+4462,Kondapak,535.0
+4463,Thoguta,535.0
+4464,Mirdoddi,535.0
+4465,Doultabad,535.0
+4466,Chegunta,535.0
+4467,Shankarampet (R),535.0
+4468,Kulcharam,535.0
+4469,Tekmal,535.0
+4470,Alladurg,535.0
+4471,Regode,535.0
+4472,Raikode,535.0
+4473,Nyalkal,535.0
+4474,Zahirabad,535.0
+4475,Kohir,535.0
+4476,Jharasangam,535.0
+4477,Munpalle,535.0
+4478,Pulkal,535.0
+4479,Andole,535.0
+4480,Kowdipalle,535.0
+4481,Yeldurthy,535.0
+4482,Tupran,535.0
+4483,Gajwel,535.0
+4484,Jagdevpur,535.0
+4485,Wargal,535.0
+4486,Mulug,535.0
+4487,Shivampet,535.0
+4488,Narsapur,535.0
+4489,Hathnoora,535.0
+4490,Sadasivpet,535.0
+4491,Kondapur,535.0
+4492,Sangareddy,535.0
+4493,Jinnaram,535.0
+4494,Patancheru,535.0
+4495,Ramachandrapuram,535.0
+0,Hyderabad,536.0
+4496,Shaikpet,536.0
+4497,Ameerpet,536.0
+4498,Secunderabad,536.0
+4499,Tirumalagiri,536.0
+4500,Maredpalle,536.0
+4501,Musheerabad,536.0
+4502,Amberpet,536.0
+4503,Himayathnagar,536.0
+4504,Nampally,536.0
+4505,Khairatabad,536.0
+4506,Asifnagar,536.0
+4507,Golconda,536.0
+4508,Bahadurpura,536.0
+4509,Bandlaguda,536.0
+4510,Charminar,536.0
+4511,Saidabad,536.0
+0,Rangareddy,537.0
+4512,Marpalle,537.0
+4513,Mominpet,537.0
+4514,Nawabpet,537.0
+4515,Shankarpalle,537.0
+4516,Serilingampally,537.0
+4517,Balanagar,537.0
+4518,Qutubullapur,537.0
+4519,Medchal,537.0
+4520,Shamirpet,537.0
+4521,Malkajgiri,537.0
+4522,Keesara,537.0
+4523,Ghatkesar,537.0
+4524,Uppal,537.0
+4525,Hayathnagar,537.0
+4526,Saroornagar,537.0
+4527,Rajendranagar,537.0
+4528,Moinabad,537.0
+4529,Chevella,537.0
+4530,Vicarabad,537.0
+4531,Dharur,537.0
+4532,Bantwaram,537.0
+4533,Peddemul,537.0
+4534,Tandur,537.0
+4535,Basheerabad,537.0
+4536,Yelal,537.0
+4537,Doma,537.0
+4538,Gandeed,537.0
+4539,Kulkacharla,537.0
+4540,Pargi,537.0
+4541,Pudur,537.0
+4542,Shabad,537.0
+4543,Shamshabad,537.0
+4544,Maheswaram,537.0
+4545,Kandukur,537.0
+4546,Ibrahimpatnam,537.0
+4547,Manchal,537.0
+4548,Yacharam,537.0
+0,Mahbubnagar,538.0
+4549,Kodangal,538.0
+4550,Bomraspet,538.0
+4551,Kosgi,538.0
+4552,Doulathabad,538.0
+4553,Damaragidda,538.0
+4554,Maddur,538.0
+4555,Hanwada,538.0
+4556,Nawabpet,538.0
+4557,Balanagar,538.0
+4558,Kondurg,538.0
+4559,Farooqnagar,538.0
+4560,Kothur,538.0
+4561,Keshampet,538.0
+4562,Talakondapalle,538.0
+4563,Amangal,538.0
+4564,Madgul,538.0
+4565,Veldanda,538.0
+4566,Midjil,538.0
+4567,Jadcherla,538.0
+4568,Mahbubnagar,538.0
+4569,Koilkonda,538.0
+4570,Narayanpet,538.0
+4571,Utkoor,538.0
+4572,Dhanwada,538.0
+4573,Devarkadra,538.0
+4574,Bhoothpur,538.0
+4575,Thimmajipet,538.0
+4576,Kalwakurthy,538.0
+4577,Vangoor,538.0
+4578,Amrabad,538.0
+4579,Achampet,538.0
+4580,Uppununthala,538.0
+4581,Telkapalle,538.0
+4582,Tadoor,538.0
+4583,Nagarkurnool,538.0
+4584,Bijinapalle,538.0
+4585,Ghanpur,538.0
+4586,Addakal,538.0
+4587,Chinnachintakunta,538.0
+4588,Narva,538.0
+4589,Makthal,538.0
+4590,Maganoor,538.0
+4591,Dharur,538.0
+4592,Atmakur,538.0
+4593,Kothakota,538.0
+4594,Peddamandadi,538.0
+4595,Wanaparthy,538.0
+4596,Gopalpeta,538.0
+4597,Balmoor,538.0
+4598,Lingal,538.0
+4599,Peddakothapalle,538.0
+4600,Kodair,538.0
+4601,Pangal,538.0
+4602,Pebbair,538.0
+4603,Gadwal,538.0
+4604,Maldakal,538.0
+4605,Ghattu,538.0
+4606,Ieej,538.0
+4607,Itikyal,538.0
+4608,Veepangandla,538.0
+4609,Kollapur,538.0
+4610,Waddepalle,538.0
+4611,Manopad,538.0
+4612,Alampur,538.0
+0,Nalgonda,539.0
+4613,Bommalaramaram,539.0
+4614,M.Turkapalle,539.0
+4615,Rajapet,539.0
+4616,Yadagirigutta,539.0
+4617,Alair,539.0
+4618,Gundala,539.0
+4619,Thirumalgiri,539.0
+4620,Thungathurthi,539.0
+4621,Nuthankal,539.0
+4622,Atmakur (S),539.0
+4623,Jaji Reddi Gudem,539.0
+4624,Sali Gouraram,539.0
+4625,Mothkur,539.0
+4626,Atmakur (M),539.0
+4627,Valigonda,539.0
+4628,Bhongir,539.0
+4629,Bibinagar,539.0
+4630,Pochampalle,539.0
+4631,Choutuppal,539.0
+4632,Ramannapeta,539.0
+4633,Chityala,539.0
+4634,Narketpalle,539.0
+4635,Kattangoor,539.0
+4636,Nakrekal,539.0
+4637,Kethe Palle,539.0
+4638,Suryapet,539.0
+4639,Chivvemla,539.0
+4640,Mothey,539.0
+4641,Nadigudem,539.0
+4642,Munagala,539.0
+4643,Penpahad,539.0
+4644,Vemulapalle,539.0
+4645,Thipparthi,539.0
+4646,Nalgonda,539.0
+4647,Munugode,539.0
+4648,Narayanapur,539.0
+4649,Marriguda,539.0
+4650,Chintha Palle,539.0
+4651,Gundla Palle,539.0
+4652,Chandam Pet,539.0
+4653,Devarakonda,539.0
+4654,Nampalle,539.0
+4655,Chandur,539.0
+4656,Kangal,539.0
+4657,Gurrampode,539.0
+4658,Pedda Adiserla Palle,539.0
+4659,Peddavoora,539.0
+4660,Anumula,539.0
+4661,Nidamanur,539.0
+4662,Thripuraram,539.0
+4663,Dameracherla,539.0
+4664,Miryalaguda,539.0
+4665,Neredcherla,539.0
+4666,Garide Palle,539.0
+4667,Chilkur,539.0
+4668,Kodad,539.0
+4669,Huzurnagar,539.0
+4670,Mattam Palle,539.0
+4671,Mella Cheruvu,539.0
+0,Warangal,540.0
+4672,Cherial,540.0
+4673,Maddur,540.0
+4674,Bachannapet,540.0
+4675,Narmetta,540.0
+4676,Ghanpur (Station),540.0
+4677,Dharmasagar,540.0
+4678,Hasanparthy,540.0
+4679,Parkal,540.0
+4680,Mogullapalle,540.0
+4681,Chityal,540.0
+4682,Bhupalpalle,540.0
+4683,Ghanpur (Mulug),540.0
+4684,Venkatapur,540.0
+4685,Eturnagaram,540.0
+4686,Mangapet,540.0
+4687,Tadvai,540.0
+4688,Govindaraopet,540.0
+4689,Mulug,540.0
+4690,Regonda,540.0
+4691,Shayampet,540.0
+4692,Nallabelly,540.0
+4693,Duggondi,540.0
+4694,Atmakur,540.0
+4695,Hanamkonda,540.0
+4696,Zaffergadh,540.0
+4697,Palakurthi,540.0
+4698,Raghunathpalle,540.0
+4699,Jangaon,540.0
+4700,Lingalaghanpur,540.0
+4701,Devaruppula,540.0
+4702,Kodakandla,540.0
+4703,Raiparthy,540.0
+4704,Wardhannapet,540.0
+4705,Sangam,540.0
+4706,Warangal,540.0
+4707,Geesugonda,540.0
+4708,Narsampet,540.0
+4709,Khanapur,540.0
+4710,Kothagudem,540.0
+4711,Gudur,540.0
+4712,Chennaraopet,540.0
+4713,Nekkonda,540.0
+4714,Parvathagiri,540.0
+4715,Thorrur,540.0
+4716,Nellikudur,540.0
+4717,Kesamudram,540.0
+4718,Mahabubabad,540.0
+4719,Narsimhulapet,540.0
+4720,Maripeda,540.0
+4721,Kuravi,540.0
+4722,Dornakal,540.0
+0,Khammam,541.0
+4723,Wazeed,541.0
+4724,Venkatapuram,541.0
+4725,Pinapaka,541.0
+4726,Cherla,541.0
+4727,Manuguru,541.0
+4728,Aswapuram,541.0
+4729,Dummugudem,541.0
+4730,Bhadrachalam,541.0
+4731,Kunavaram,541.0
+4732,Chintur,541.0
+4733,Vararamachandrapuram,541.0
+4734,Velairpadu,541.0
+4735,Kukunoor,541.0
+4736,Burgampahad,541.0
+4737,Palwancha,541.0
+4738,Kothagudem,541.0
+4739,Tekulapalle,541.0
+4740,Yellandu,541.0
+4741,Gundala,541.0
+4742,Bayyaram,541.0
+4743,Garla,541.0
+4744,Singareni,541.0
+4745,Kamepalle,541.0
+4746,Julurpad,541.0
+4747,Chandrugonda,541.0
+4748,Mulkalapalle,541.0
+4749,Aswaraopeta,541.0
+4750,Dammapeta,541.0
+4751,Sathupalle,541.0
+4752,Penuballi,541.0
+4753,Enkuru,541.0
+4754,Thirumalayapalem,541.0
+4755,Kusumanchi,541.0
+4756,Khammam (Rural),541.0
+4757,Khammam (Urban),541.0
+4758,Mudigonda,541.0
+4759,Nelakondapalle,541.0
+4760,Chinthakani,541.0
+4761,Konijerla,541.0
+4762,Tallada,541.0
+4763,Kallur,541.0
+4764,Wyra,541.0
+4765,Bonakal,541.0
+4766,Madhira,541.0
+4767,Yerrupalem,541.0
+4768,Vemsoor,541.0
+0,Srikakulam,542.0
+4769,Veeraghattam,542.0
+4770,Seethampeta,542.0
+4771,Bhamini,542.0
+4772,Kothuru,542.0
+4773,Pathapatnam,542.0
+4774,Meliaputti,542.0
+4775,Palasa,542.0
+4776,Mandasa,542.0
+4777,Kanchili,542.0
+4778,Ichchapuram,542.0
+4779,Kaviti,542.0
+4780,Sompeta,542.0
+4781,Vajrapukothuru,542.0
+4782,Nandigam,542.0
+4783,Hiramandalam,542.0
+4784,Palakonda,542.0
+4785,Vangara,542.0
+4786,Regidi Amadalavalasa,542.0
+4787,Lakshminarsupeta,542.0
+4788,Saravakota,542.0
+4789,Tekkali,542.0
+4790,Santhabommali,542.0
+4791,Kotabommali,542.0
+4792,Jalumuru,542.0
+4793,Sarubujjili,542.0
+4794,Burja,542.0
+4795,Santhakaviti,542.0
+4796,Rajam,542.0
+4797,Ganguvarisigadam,542.0
+4798,Amadalavalasa,542.0
+4799,Narasannapeta,542.0
+4800,Polaki,542.0
+4801,Gara,542.0
+4802,Srikakulam,542.0
+4803,Ponduru,542.0
+4804,Laveru,542.0
+4805,Ranastalam,542.0
+4806,Etcherla,542.0
+0,Vizianagaram,543.0
+4807,Komarada,543.0
+4808,Gummalakshmipuram,543.0
+4809,Kurupam,543.0
+4810,Jiyyammavalasa,543.0
+4811,Garugubilli,543.0
+4812,Parvathipuram,543.0
+4813,Makkuva,543.0
+4814,Seethanagaram,543.0
+4815,Balijipeta,543.0
+4816,Bobbili,543.0
+4817,Salur,543.0
+4818,Pachipenta,543.0
+4819,Ramabhadrapuram,543.0
+4820,Badangi,543.0
+4821,Therlam,543.0
+4822,Merakamudidam,543.0
+4823,Dattirajeru,543.0
+4824,Mentada,543.0
+4825,Gajapathinagaram,543.0
+4826,Garividi,543.0
+4827,Cheepurupalle,543.0
+4828,Gurla,543.0
+4829,Bondapalle,543.0
+4830,Gantyada,543.0
+4831,Srungavarapukota,543.0
+4832,Vepada,543.0
+4833,Lakkavarapukota,543.0
+4834,Kothavalasa,543.0
+4835,Jami,543.0
+4836,Vizianagaram,543.0
+4837,Nellimarla,543.0
+4838,Pusapatirega,543.0
+4839,Denkada,543.0
+4840,Bhogapuram,543.0
+0,Visakhapatnam,544.0
+4841,Munchingi Puttu,544.0
+4842,Peda Bayalu,544.0
+4843,Dumbriguda,544.0
+4844,Araku Valley,544.0
+4845,Ananthagiri,544.0
+4846,Hukumpeta,544.0
+4847,Paderu,544.0
+4848,G.Madugula,544.0
+4849,Chintapalle,544.0
+4850,Gudem Kotha Veedhi,544.0
+4851,Koyyuru,544.0
+4852,Nathavaram,544.0
+4853,Golugonda,544.0
+4854,Narsipatnam,544.0
+4855,Rolugunta,544.0
+4856,Ravikamatham,544.0
+4857,Madugula,544.0
+4858,Cheedikada,544.0
+4859,Devarapalle,544.0
+4860,K.Kotapadu,544.0
+4861,Sabbavaram,544.0
+4862,Pendurthi,544.0
+4863,Anandapuram,544.0
+4864,Padmanabham,544.0
+4865,Bheemunipatnam,544.0
+4866,Visakhapatnam (Rural),544.0
+4867,Visakhapatnam (Urban),544.0
+4868,Pedagantyada,544.0
+4869,Gajuwaka,544.0
+4870,Paravada,544.0
+4871,Anakapalle,544.0
+4872,Chodavaram,544.0
+4873,Butchayyapeta,544.0
+4874,Kotauratla,544.0
+4875,Makavarapalem,544.0
+4876,Kasimkota,544.0
+4877,Munagapaka,544.0
+4878,Atchutapuram,544.0
+4879,Yelamanchili,544.0
+4880,Nakkapalle,544.0
+4881,Payakaraopeta,544.0
+4882,S.Rayavaram,544.0
+4883,Rambilli,544.0
+0,East Godavari,545.0
+4884,Maredumilli,545.0
+4885,Devipatnam,545.0
+4886,Y. Ramavaram,545.0
+4887,Addateegala,545.0
+4888,Rajavommangi,545.0
+4889,Kotananduru,545.0
+4890,Tuni,545.0
+4891,Rowthulapudi,545.0
+4892,Sankhavaram,545.0
+4893,Yeleswaram,545.0
+4894,Gangavaram,545.0
+4895,Rampachodavaram,545.0
+4896,Seethanagaram,545.0
+4897,Gokavaram,545.0
+4898,Jaggampeta,545.0
+4899,Kirlampudi,545.0
+4900,Prathipadu,545.0
+4901,Thondangi,545.0
+4902,Gollaprolu,545.0
+4903,Peddapuram,545.0
+4904,Gandepalle,545.0
+4905,Korukonda,545.0
+4906,Rajahmundry (Urban),545.0
+4907,Rajahmundry Rural,545.0
+4908,Rajanagaram,545.0
+4909,Rangampeta,545.0
+4910,Samalkota,545.0
+4911,Pithapuram,545.0
+4912,Kothapalle,545.0
+4913,Kakinada (Rural),545.0
+4914,Kakinada (Urban),545.0
+4915,Pedapudi,545.0
+4916,Biccavolu,545.0
+4917,Anaparthy,545.0
+4918,Kadiam,545.0
+4919,Atreyapuram,545.0
+4920,Mandapeta,545.0
+4921,Rayavaram,545.0
+4922,Karapa,545.0
+4923,Kajuluru,545.0
+4924,Ramachandrapuram,545.0
+4925,Alamuru,545.0
+4926,Ravulapalem,545.0
+4927,Kothapeta,545.0
+4928,Kapileswarapuram,545.0
+4929,Pamarru,545.0
+4930,Thallarevu,545.0
+4931,I. Polavaram,545.0
+4932,Mummidivaram,545.0
+4933,Ainavilli,545.0
+4934,P.Gannavaram,545.0
+4935,Ambajipeta,545.0
+4936,Mamidikuduru,545.0
+4937,Razole,545.0
+4938,Malikipuram,545.0
+4939,Sakhinetipalle,545.0
+4940,Allavaram,545.0
+4941,Amalapuram,545.0
+4942,Uppalaguptam,545.0
+4943,Katrenikona,545.0
+0,West Godavari,546.0
+4944,Chintalapudi,546.0
+4945,Lingapalem,546.0
+4946,T.Narasapuram,546.0
+4947,Jeelugu Milli,546.0
+4948,Buttayagudem,546.0
+4949,Polavaram,546.0
+4950,Tallapudi,546.0
+4951,Gopalapuram,546.0
+4952,Koyyalagudem,546.0
+4953,Jangareddigudem,546.0
+4954,Kamavarapukota,546.0
+4955,Dwarakatirumala,546.0
+4956,Nallajerla,546.0
+4957,Devarapalle,546.0
+4958,Kovvur,546.0
+4959,Chagallu,546.0
+4960,Nidadavole,546.0
+4961,Tadepalligudem,546.0
+4962,Unguturu,546.0
+4963,Bhimadole,546.0
+4964,Pedavegi,546.0
+4965,Pedapadu,546.0
+4966,Eluru,546.0
+4967,Denduluru,546.0
+4968,Nidamarru,546.0
+4969,Pentapadu,546.0
+4970,Undrajavaram,546.0
+4971,Peravali,546.0
+4972,Tanuku,546.0
+4973,Attili,546.0
+4974,Ganapavaram,546.0
+4975,Akividu,546.0
+4976,Undi,546.0
+4977,Palacoderu,546.0
+4978,Penumantra,546.0
+4979,Iragavaram,546.0
+4980,Penugonda,546.0
+4981,Achanta,546.0
+4982,Poduru,546.0
+4983,Veeravasaram,546.0
+4984,Bhimavaram,546.0
+4985,Kalla,546.0
+4986,Mogalthur,546.0
+4987,Narasapuram,546.0
+4988,Palacole,546.0
+4989,Yelamanchili,546.0
+0,Krishna,547.0
+4990,Vatsavai,547.0
+4991,Jaggayyapeta,547.0
+4992,Penuganchiprolu,547.0
+4993,Nandigama,547.0
+4994,Veerullapadu,547.0
+4995,Mylavaram,547.0
+4996,Gampalagudem,547.0
+4997,Tiruvuru,547.0
+4998,A.Konduru,547.0
+4999,Reddigudem,547.0
+5000,Vissannapet,547.0
+5001,Chatrai,547.0
+5002,Musunuru,547.0
+5003,Nuzvid,547.0
+5004,Bapulapadu,547.0
+5005,Agiripalle,547.0
+5006,G.Konduru,547.0
+5007,Kanchikacherla,547.0
+5008,Chandarlapadu,547.0
+5009,Ibrahimpatnam,547.0
+5010,Vijayawada (Urban),547.0
+5011,Vijayawada (Rural),547.0
+5012,Gannavaram,547.0
+5013,Unguturu,547.0
+5014,Nandivada,547.0
+5015,Mandavalli,547.0
+5016,Kaikalur,547.0
+5017,Kalidindi,547.0
+5018,Kruthivennu,547.0
+5019,Bantumilli,547.0
+5020,Mudinepalle,547.0
+5021,Gudivada,547.0
+5022,Pedaparupudi,547.0
+5023,Kankipadu,547.0
+5024,Penamaluru,547.0
+5025,Thotlavalluru,547.0
+5026,Pamidimukkala,547.0
+5027,Vuyyuru,547.0
+5028,Pamarru,547.0
+5029,Gudlavalleru,547.0
+5030,Pedana,547.0
+5031,Guduru,547.0
+5032,Movva,547.0
+5033,Ghantasala,547.0
+5034,Machilipatnam,547.0
+5035,Challapalle,547.0
+5036,Mopidevi,547.0
+5037,Avanigadda,547.0
+5038,Nagayalanka,547.0
+5039,Koduru,547.0
+0,Guntur,548.0
+5040,Macherla,548.0
+5041,Veldurthi,548.0
+5042,Durgi,548.0
+5043,Rentachintala,548.0
+5044,Gurazala,548.0
+5045,Dachepalle,548.0
+5046,Karempudi,548.0
+5047,Piduguralla,548.0
+5048,Machavaram,548.0
+5049,Bellamkonda,548.0
+5050,Atchampet,548.0
+5051,Krosuru,548.0
+5052,Amaravathi,548.0
+5053,Thullur,548.0
+5054,Tadepalle,548.0
+5055,Mangalagiri,548.0
+5056,Tadikonda,548.0
+5057,Pedakurapadu,548.0
+5058,Sattenapalle,548.0
+5059,Rajupalem,548.0
+5060,Nekarikallu,548.0
+5061,Bollapalle,548.0
+5062,Vinukonda,548.0
+5063,Nuzendla,548.0
+5064,Savalyapuram H/O Kanamarlapudi,548.0
+5065,Ipur,548.0
+5066,Rompicherla,548.0
+5067,Narasaraopet,548.0
+5068,Muppalla,548.0
+5069,Nadendla,548.0
+5070,"Chilakaluripet
+ H/O.Purushotha Patnam",548.0
+5071,Edlapadu,548.0
+5072,Phirangipuram,548.0
+5073,Medikonduru,548.0
+5074,Guntur,548.0
+5075,Pedakakani,548.0
+5076,Duggirala,548.0
+5077,Kollipara,548.0
+5078,Tenali,548.0
+5079,Chebrolu,548.0
+5080,Vatticherukuru,548.0
+5081,Prathipadu,548.0
+5082,Pedanandipadu,548.0
+5083,Kakumanu,548.0
+5084,Ponnur,548.0
+5085,Tsundur,548.0
+5086,Amruthalur,548.0
+5087,Vemuru,548.0
+5088,Kollur,548.0
+5089,Bhattiprolu,548.0
+5090,Cherukupalle H/O Arumbaka,548.0
+5091,Pittalavanipalem,548.0
+5092,Karlapalem,548.0
+5093,Bapatla,548.0
+5094,Nizampatnam,548.0
+5095,Nagaram,548.0
+5096,Repalle,548.0
+0,Prakasam,549.0
+5097,Yerragondapalem,549.0
+5098,Pullalacheruvu,549.0
+5099,Tripuranthakam,549.0
+5100,Dornala,549.0
+5101,Peda  Araveedu,549.0
+5102,Donakonda,549.0
+5103,Kurichedu,549.0
+5104,Santhamaguluru,549.0
+5105,Ballikurava,549.0
+5106,Martur,549.0
+5107,Yeddana Pudi,549.0
+5108,Parchur,549.0
+5109,Karamchedu,549.0
+5110,Inkollu,549.0
+5111,Janakavarampanguluru,549.0
+5112,Addanki,549.0
+5113,Mundlamuru,549.0
+5114,Darsi,549.0
+5115,Markapur,549.0
+5116,Ardhaveedu,549.0
+5117,Cumbum,549.0
+5118,Tarlupadu,549.0
+5119,Konakanamitla,549.0
+5120,Podili,549.0
+5121,Thallur,549.0
+5122,Korisapadu,549.0
+5123,Chirala,549.0
+5124,Vetapalem,549.0
+5125,Chinaganjam,549.0
+5126,Naguluppala Padu,549.0
+5127,Maddipadu,549.0
+5128,Chimakurthi,549.0
+5129,Marripudi,549.0
+5130,Hanumanthuni Padu,549.0
+5131,Bestawaripeta,549.0
+5132,Racherla,549.0
+5133,Giddalur,549.0
+5134,Komarolu,549.0
+5135,Veligandla,549.0
+5136,Kanigiri,549.0
+5137,Kondapi,549.0
+5138,Santhanuthala Padu,549.0
+5139,Ongole,549.0
+5140,Kotha Patnam,549.0
+5141,Tangutur,549.0
+5142,Zarugumilli,549.0
+5143,Ponnaluru,549.0
+5144,Pedacherlo Palle,549.0
+5145,Chandra Sekhara Puram,549.0
+5146,Pamur,549.0
+5147,Voletivaripalem,549.0
+5148,Kandukur,549.0
+5149,Singarayakonda,549.0
+5150,Lingasamudram,549.0
+5151,Gudluru,549.0
+5152,Ulavapadu,549.0
+0,Sri Potti Sriramulu Nellore,550.0
+5153,Seetharamapuram,550.0
+5154,Udayagiri,550.0
+5155,Varikuntapadu,550.0
+5156,Kondapuram,550.0
+5157,Jaladanki,550.0
+5158,Kavali,550.0
+5159,Bogole,550.0
+5160,Kaligiri,550.0
+5161,Vinjamur,550.0
+5162,Duttalur,550.0
+5163,Marripadu,550.0
+5164,Atmakur,550.0
+5165,Anumasamudrampeta,550.0
+5166,Dagadarthi,550.0
+5167,Allur,550.0
+5168,Vidavalur,550.0
+5169,Kodavalur,550.0
+5170,Buchireddipalem,550.0
+5171,Sangam,550.0
+5172,Chejerla,550.0
+5173,Ananthasagaram,550.0
+5174,Kaluvoya,550.0
+5175,Rapur,550.0
+5176,Podalakur,550.0
+5177,Nellore,550.0
+5178,Kovur,550.0
+5179,Indukurpet,550.0
+5180,Thotapalligudur,550.0
+5181,Muthukur,550.0
+5182,Venkatachalam,550.0
+5183,Manubolu,550.0
+5184,Gudur,550.0
+5185,Sydapuram,550.0
+5186,Dakkili,550.0
+5187,Venkatagiri,550.0
+5188,Balayapalle,550.0
+5189,Ojili,550.0
+5190,Chillakur,550.0
+5191,Kota,550.0
+5192,Vakadu,550.0
+5193,Chittamur,550.0
+5194,Naidupet,550.0
+5195,Pellakur,550.0
+5196,Doravarisatram,550.0
+5197,Sullurpeta,550.0
+5198,Tada,550.0
+0,Y.S.R.,551.0
+5199,Kondapuram,551.0
+5200,Mylavaram,551.0
+5201,Peddamudium,551.0
+5202,Rajupalem,551.0
+5203,Duvvur,551.0
+5204,S.Mydukur,551.0
+5205,Brahmamgarimattam,551.0
+5206,Sri Avadhutha Kasinayana,551.0
+5207,Kalasapadu,551.0
+5208,Porumamilla,551.0
+5209,B.Kodur,551.0
+5210,Badvel,551.0
+5211,Gopavaram,551.0
+5212,Khajipet,551.0
+5213,Chapad,551.0
+5214,Proddatur,551.0
+5215,Jammalamadugu,551.0
+5216,Muddanur,551.0
+5217,Simhadripuram,551.0
+5218,Lingala,551.0
+5219,Pulivendla,551.0
+5220,Vemula,551.0
+5221,Thondur,551.0
+5222,Veerapunayunipalle,551.0
+5223,Yerraguntla,551.0
+5224,Kamalapuram,551.0
+5225,Vallur,551.0
+5226,Chennur,551.0
+5227,Atlur,551.0
+5228,Vontimitta,551.0
+5229,Sidhout,551.0
+5230,Kadapa,551.0
+5231,Chinthakommadinne,551.0
+5232,Pendlimarri,551.0
+5233,Vempalle,551.0
+5234,Chakrayapet,551.0
+5235,Galiveedu,551.0
+5236,Chinnamandem,551.0
+5237,Sambepalle,551.0
+5238,T Sundupalle,551.0
+5239,Rayachoti,551.0
+5240,Lakkireddipalle,551.0
+5241,Ramapuram,551.0
+5242,Veeraballe,551.0
+5243,Nandalur,551.0
+5244,Penagalur,551.0
+5245,Chitvel,551.0
+5246,Rajampet,551.0
+5247,Pullampeta,551.0
+5248,Obulavaripalle,551.0
+5249,Kodur,551.0
+0,Kurnool,552.0
+5250,Mantralayam,552.0
+5251,Kosigi,552.0
+5252,Kowthalam,552.0
+5253,Pedda Kadubur,552.0
+5254,Yemmiganur,552.0
+5255,Nandavaram,552.0
+5256,C.Belagal,552.0
+5257,Gudur,552.0
+5258,Kallur,552.0
+5259,Kurnool,552.0
+5260,Nandikotkur,552.0
+5261,Pagidyala,552.0
+5262,Jupadu Bungalow,552.0
+5263,Kothapalle,552.0
+5264,Srisailam,552.0
+5265,Atmakur,552.0
+5266,Pamulapadu,552.0
+5267,Midthur,552.0
+5268,Orvakal,552.0
+5269,Kodumur,552.0
+5270,Gonegandla,552.0
+5271,Adoni,552.0
+5272,Holagunda,552.0
+5273,Halaharvi,552.0
+5274,Alur,552.0
+5275,Aspari,552.0
+5276,Devanakonda,552.0
+5277,Krishnagiri,552.0
+5278,Veldurthi,552.0
+5279,Bethamcherla,552.0
+5280,Panyam,552.0
+5281,Gadivemula,552.0
+5282,Velgode,552.0
+5283,Bandi Atmakur,552.0
+5284,Nandyal,552.0
+5285,Mahanandi,552.0
+5286,Sirvel,552.0
+5287,Gospadu,552.0
+5288,Banaganapalle,552.0
+5289,Dhone,552.0
+5290,Pattikonda,552.0
+5291,Chippagiri,552.0
+5292,Maddikera (East),552.0
+5293,Tuggali,552.0
+5294,Peapally,552.0
+5295,Owk,552.0
+5296,Koilkuntla,552.0
+5297,Rudravaram,552.0
+5298,Allagadda,552.0
+5299,Dornipadu,552.0
+5300,Sanjamala,552.0
+5301,Kolimigundla,552.0
+5302,Uyyalawada,552.0
+5303,Chagalamarri,552.0
+0,Anantapur,553.0
+5304,D.Hirehal,553.0
+5305,Rayadurg,553.0
+5306,Kanekal,553.0
+5307,Bommanahal,553.0
+5308,Vidapanakal,553.0
+5309,Guntakal,553.0
+5310,Gooty,553.0
+5311,Peddavadugur,553.0
+5312,Yadiki,553.0
+5313,Tadpatri,553.0
+5314,Peddapappur,553.0
+5315,Pamidi,553.0
+5316,Vajrakarur,553.0
+5317,Uravakonda,553.0
+5318,Beluguppa,553.0
+5319,Gummagatta,553.0
+5320,Brahmasamudram,553.0
+5321,Kalyandurg,553.0
+5322,Atmakur,553.0
+5323,Kudair,553.0
+5324,Garladinne,553.0
+5325,Singanamala,553.0
+5326,Putlur,553.0
+5327,Yellanur,553.0
+5328,Narpala,553.0
+5329,Bukkaraya Samudram,553.0
+5330,Anantapur,553.0
+5331,Raptadu,553.0
+5332,Settur,553.0
+5333,Kundurpi,553.0
+5334,Kambadur,553.0
+5335,Kanaganapalle,553.0
+5336,Dharmavaram,553.0
+5337,Bathalapalle,553.0
+5338,Tadimarri,553.0
+5339,Mudigubba,553.0
+5340,Talupula,553.0
+5341,Nambulipulikunta,553.0
+5342,Gandlapenta,553.0
+5343,Kadiri,553.0
+5344,Nallamada,553.0
+5345,Bukkapatnam,553.0
+5346,Kothacheruvu,553.0
+5347,Chennekothapalle,553.0
+5348,Ramagiri,553.0
+5349,Roddam,553.0
+5350,Madakasira,553.0
+5351,Amarapuram,553.0
+5352,Gudibanda,553.0
+5353,Rolla,553.0
+5354,Agali,553.0
+5355,Parigi,553.0
+5356,Penukonda,553.0
+5357,Puttaparthi,553.0
+5358,Obuladevaracheruvu,553.0
+5359,Nallacheruvu,553.0
+5360,Tanakal,553.0
+5361,Amadagur,553.0
+5362,Gorantla,553.0
+5363,Somandepalle,553.0
+5364,Hindupur,553.0
+5365,Lepakshi,553.0
+5366,Chilamathur,553.0
+0,Chittoor,554.0
+5367,Mulakalacheruvu,554.0
+5368,Thamballapalle,554.0
+5369,Peddamandyam,554.0
+5370,Gurramkonda,554.0
+5371,Kalakada,554.0
+5372,Kambhamvaripalle,554.0
+5373,Rompicherla,554.0
+5374,Yerravaripalem,554.0
+5375,Tirupati (Rural),554.0
+5376,Renigunta,554.0
+5377,Yerpedu,554.0
+5378,Srikalahasti,554.0
+5379,Thottambedu,554.0
+5380,Buchinaidu Kandriga,554.0
+5381,Varadaiahpalem,554.0
+5382,K.V.B.Puram,554.0
+5383,Tirupati (Urban),554.0
+5384,Chandragiri,554.0
+5385,Chinnagottigallu,554.0
+5386,Pileru,554.0
+5387,Kalikiri,554.0
+5388,Valmikipuram,554.0
+5389,Kurabalakota,554.0
+5390,Pedda Thippasamudram,554.0
+5391,B.Kothakota,554.0
+5392,Madanapalle,554.0
+5393,Nimmanapalle,554.0
+5394,Sodam,554.0
+5395,Pulicherla,554.0
+5396,Pakala,554.0
+5397,Vedurukuppam,554.0
+5398,Ramachandrapuram,554.0
+5399,Vadamalapeta,554.0
+5400,Narayanavanam,554.0
+5401,Pichatur,554.0
+5402,Satyavedu,554.0
+5403,Nagalapuram,554.0
+5404,Nindra,554.0
+5405,Vijayapuram,554.0
+5406,Nagari,554.0
+5407,Puttur,554.0
+5408,Karvetinagar,554.0
+5409,Penumuru,554.0
+5410,Puthalapattu,554.0
+5411,Irala,554.0
+5412,Somala,554.0
+5413,Chowdepalle,554.0
+5414,Ramasamudram,554.0
+5415,Punganur,554.0
+5416,Peddapanjani,554.0
+5417,Gangavaram,554.0
+5418,Thavanampalle,554.0
+5419,Srirangarajapuram,554.0
+5420,Gangadhara Nellore,554.0
+5421,Chittoor,554.0
+5422,Palamaner,554.0
+5423,Baireddipalle,554.0
+5424,Venkatagirikota,554.0
+5425,Santhipuram,554.0
+5426,Gudupalle,554.0
+5427,Kuppam,554.0
+5428,Ramakuppam,554.0
+5429,Bangarupalem,554.0
+5430,Yadamarri,554.0
+5431,Gudipala,554.0
+5432,Palasamudram,554.0
+0,KARNATAKA,0.0
+0,Belgaum,555.0
+5433,Chikodi,555.0
+5434,Athni,555.0
+5435,Raybag,555.0
+5436,Gokak,555.0
+5437,Hukeri,555.0
+5438,Belgaum,555.0
+5439,Khanapur,555.0
+5440,Sampgaon,555.0
+5441,Parasgad,555.0
+5442,Ramdurg,555.0
+0,Bagalkot,556.0
+5443,Jamkhandi,556.0
+5444,Bilgi,556.0
+5445,Mudhol,556.0
+5446,Badami,556.0
+5447,Bagalkot,556.0
+5448,Hungund,556.0
+0,Bijapur,557.0
+5449,Bijapur,557.0
+5450,Indi,557.0
+5451,Sindgi,557.0
+5452,Basavana Bagevadi,557.0
+5453,Muddebihal,557.0
+0,Bidar,558.0
+5454,Basavakalyan,558.0
+5455,Bhalki,558.0
+5456,Aurad,558.0
+5457,Bidar,558.0
+5458,Homnabad,558.0
+0,Raichur,559.0
+5459,Lingsugur,559.0
+5460,Devadurga,559.0
+5461,Raichur,559.0
+5462,Manvi,559.0
+5463,Sindhnur,559.0
+0,Koppal,560.0
+5464,Yelbarga,560.0
+5465,Kushtagi,560.0
+5466,Gangawati,560.0
+5467,Koppal,560.0
+0,Gadag,561.0
+5468,Nargund,561.0
+5469,Ron,561.0
+5470,Gadag,561.0
+5471,Shirhatti,561.0
+5472,Mundargi,561.0
+0,Dharwad,562.0
+5473,Dharwad,562.0
+5474,Navalgund,562.0
+5475,Hubli,562.0
+5476,Kalghatgi,562.0
+5477,Kundgol,562.0
+0,Uttara Kannada,563.0
+5478,Karwar,563.0
+5479,Supa,563.0
+5480,Haliyal,563.0
+5481,Yellapur,563.0
+5482,Mundgod,563.0
+5483,Sirsi,563.0
+5484,Ankola,563.0
+5485,Kumta,563.0
+5486,Siddapur,563.0
+5487,Honavar,563.0
+5488,Bhatkal,563.0
+0,Haveri,564.0
+5489,Shiggaon,564.0
+5490,Savanur,564.0
+5491,Hangal,564.0
+5492,Haveri,564.0
+5493,Byadgi,564.0
+5494,Hirekerur,564.0
+5495,Ranibennur,564.0
+0,Bellary,565.0
+5496,Hadagalli,565.0
+5497,Hagaribommanahalli,565.0
+5498,Hospet,565.0
+5499,Siruguppa,565.0
+5500,Bellary,565.0
+5501,Sandur,565.0
+5502,Kudligi,565.0
+0,Chitradurga,566.0
+5503,Molakalmuru,566.0
+5504,Challakere,566.0
+5505,Chitradurga,566.0
+5506,Holalkere,566.0
+5507,Hosdurga,566.0
+5508,Hiriyur,566.0
+0,Davanagere,567.0
+5509,Harihar,567.0
+5510,Harapanahalli,567.0
+5511,Jagalur,567.0
+5512,Davanagere,567.0
+5513,Honnali,567.0
+5514,Channagiri,567.0
+0,Shimoga,568.0
+5515,Sagar,568.0
+5516,Sorab,568.0
+5517,Shikarpur,568.0
+5518,Hosanagara,568.0
+5519,Tirthahalli,568.0
+5520,Shimoga,568.0
+5521,Bhadravati,568.0
+0,Udupi,569.0
+5522,Kundapura,569.0
+5523,Udupi,569.0
+5524,Karkal,569.0
+0,Chikmagalur,570.0
+5525,Sringeri,570.0
+5526,Koppa,570.0
+5527,Narasimharajapura,570.0
+5528,Tarikere,570.0
+5529,Kadur,570.0
+5530,Chikmagalur,570.0
+5531,Mudigere,570.0
+0,Tumkur,571.0
+5532,Chiknayakanhalli,571.0
+5533,Sira,571.0
+5534,Pavagada,571.0
+5535,Madhugiri,571.0
+5536,Koratagere,571.0
+5537,Tumkur,571.0
+5538,Gubbi,571.0
+5539,Tiptur,571.0
+5540,Turuvekere,571.0
+5541,Kunigal,571.0
+0,Bangalore,572.0
+5542,Bangalore North,572.0
+5543,Bangalore South,572.0
+5544,Bangalore East,572.0
+5545,Anekal,572.0
+0,Mandya,573.0
+5546,Krishnarajpet,573.0
+5547,Nagamangala,573.0
+5548,Pandavapura,573.0
+5549,Shrirangapattana,573.0
+5550,Mandya,573.0
+5551,Maddur,573.0
+5552,Malavalli,573.0
+0,Hassan,574.0
+5553,Sakleshpur,574.0
+5554,Belur,574.0
+5555,Arsikere,574.0
+5556,Hassan,574.0
+5557,Alur,574.0
+5558,Arkalgud,574.0
+5559,Hole Narsipur,574.0
+5560,Channarayapatna,574.0
+0,Dakshina Kannada,575.0
+5561,Mangalore,575.0
+5562,Bantval,575.0
+5563,Beltangadi,575.0
+5564,Puttur,575.0
+5565,Sulya,575.0
+0,Kodagu,576.0
+5566,Madikeri,576.0
+5567,Somvarpet,576.0
+5568,Virajpet,576.0
+0,Mysore,577.0
+5569,Piriyapatna,577.0
+5570,Hunsur,577.0
+5571,Krishnarajanagara,577.0
+5572,Mysore,577.0
+5573,Heggadadevankote,577.0
+5574,Nanjangud,577.0
+5575,Tirumakudal - Narsipur,577.0
+0,Chamarajanagar,578.0
+5576,Gundlupet,578.0
+5577,Chamarajanagar,578.0
+5578,Yelandur,578.0
+5579,Kollegal,578.0
+0,Gulbarga,579.0
+5580,Aland,579.0
+5581,Afzalpur,579.0
+5582,Gulbarga,579.0
+5583,Chincholi,579.0
+5584,Sedam,579.0
+5585,Chitapur,579.0
+5586,Jevargi,579.0
+0,Yadgir,580.0
+5587,Shorapur,580.0
+5588,Shahpur,580.0
+5589,Yadgir,580.0
+0,Kolar,581.0
+5590,Srinivaspur,581.0
+5591,Kolar,581.0
+5592,Malur,581.0
+5593,Bangarapet,581.0
+5594,Mulbagal,581.0
+0,Chikkaballapura,582.0
+5595,Gauribidanur,582.0
+5596,Chikkaballapura,582.0
+5597,Gudibanda,582.0
+5598,Bagepalli,582.0
+5599,Sidlaghatta,582.0
+5600,Chintamani,582.0
+0,Bangalore Rural,583.0
+5601,Nelamangala,583.0
+5602,Dod Ballapur,583.0
+5603,Devanahalli,583.0
+5604,Hosakote,583.0
+0,Ramanagara,584.0
+5605,Magadi,584.0
+5606,Ramanagara,584.0
+5607,Channapatna,584.0
+5608,Kanakapura,584.0
+99999,Area not under any Sub-district,556.0
+99999,Area not under any Sub-district,562.0
+99999,Area not under any Sub-district,563.0
+99999,Area not under any Sub-district,572.0
+0,GOA,0.0
+0,North Goa,585.0
+5609,Pernem,585.0
+5610,Bardez,585.0
+5611,Tiswadi,585.0
+5612,Bicholim,585.0
+5613,Satari,585.0
+5614,Ponda,585.0
+0,South Goa,586.0
+5615,Mormugao,586.0
+5616,Salcete,586.0
+5617,Quepem,586.0
+5618,Sanguem,586.0
+5619,Canacona,586.0
+0,LAKSHADWEEP,0.0
+0,Lakshadweep,587.0
+5620,Amini,587.0
+5621,Bitra,587.0
+5622,Chetlat,587.0
+5623,Kiltan,587.0
+5624,Kadmat,587.0
+5625,Kavaratti,587.0
+5626,Agatti,587.0
+5627,Andrott,587.0
+5628,Kalpeni,587.0
+5629,Minicoy,587.0
+0,KERALA,0.0
+0,Kasaragod,588.0
+5630,Kasaragod,588.0
+5631,Hosdurg,588.0
+0,Kannur,589.0
+5632,Taliparamba,589.0
+5633,Kannur,589.0
+5634,Thalassery,589.0
+0,Wayanad,590.0
+5635,Mananthavady,590.0
+5636,Sulthanbathery,590.0
+5637,Vythiri,590.0
+0,Kozhikode,591.0
+5638,Vadakara,591.0
+5639,Quilandy,591.0
+5640,Kozhikode,591.0
+0,Malappuram,592.0
+5641,Ernad,592.0
+5642,Nilambur,592.0
+5643,Perinthalmanna,592.0
+5644,Tirur,592.0
+5645,Tirurangadi,592.0
+5646,Ponnani,592.0
+0,Palakkad,593.0
+5647,Ottappalam,593.0
+5648,Mannarkad,593.0
+5649,Palakkad,593.0
+5650,Chittur,593.0
+5651,Alathur,593.0
+0,Thrissur,594.0
+5652,Talappilly,594.0
+5653,Chavakkad,594.0
+5654,Thrissur,594.0
+5655,Kodungallur,594.0
+5656,Mukundapuram,594.0
+0,Ernakulam,595.0
+5657,Kunnathunad,595.0
+5658,Aluva,595.0
+5659,Paravur,595.0
+5660,Kochi,595.0
+5661,Kanayannur,595.0
+5662,Muvattupuzha,595.0
+5663,Kothamangalam,595.0
+0,Idukki,596.0
+5664,Devikulam,596.0
+5665,Udumbanchola,596.0
+5666,Thodupuzha,596.0
+5667,Peerumade,596.0
+0,Kottayam,597.0
+5668,Meenachil,597.0
+5669,Vaikom,597.0
+5670,Kottayam,597.0
+5671,Changanassery,597.0
+5672,Kanjirappally,597.0
+0,Alappuzha,598.0
+5673,Cherthala,598.0
+5674,Ambalappuzha,598.0
+5675,Kuttanad,598.0
+5676,Karthikappally,598.0
+5677,Chengannur,598.0
+5678,Mavelikkara,598.0
+0,Pathanamthitta,599.0
+5679,Thiruvalla,599.0
+5680,Mallappally,599.0
+5681,Ranni,599.0
+5682,Kozhenchery,599.0
+5683,Adoor,599.0
+0,Kollam,600.0
+5684,Karunagappally,600.0
+5685,Kunnathur,600.0
+5686,Pathanapuram,600.0
+5687,Kottarakkara,600.0
+5688,Kollam,600.0
+0,Thiruvananthapuram,601.0
+5689,Chirayinkeezhu,601.0
+5690,Nedumangad,601.0
+5691,Thiruvananthapuram,601.0
+5692,Neyyattinkara,601.0
+0,TAMIL NADU,0.0
+0,Thiruvallur,602.0
+5693,Gummidipoondi,602.0
+5694,Ponneri,602.0
+5695,Uthukkottai,602.0
+5696,Tiruttani,602.0
+5697,Pallipattu,602.0
+5698,Thiruvallur,602.0
+5699,Poonamallee,602.0
+5700,Ambattur,602.0
+5701,Mathavaram,602.0
+0,Chennai,603.0
+0,Kancheepuram,604.0
+5702,Sriperumbudur,604.0
+5703,Tambaram,604.0
+5704,Alandur,604.0
+5705,Sholinganallur,604.0
+5706,Chengalpattu,604.0
+5707,Kancheepuram,604.0
+5708,Uthiramerur,604.0
+5709,Tirukalukundram,604.0
+5710,Maduranthakam,604.0
+5711,Cheyyur,604.0
+0,Vellore,605.0
+5712,Gudiyatham,605.0
+5713,Katpadi,605.0
+5714,Wallajah,605.0
+5715,Arakonam,605.0
+5716,Arcot,605.0
+5717,Vellore,605.0
+5718,Vaniyambadi,605.0
+5719,Ambur,605.0
+5720,Tirupathur,605.0
+0,Tiruvannamalai,606.0
+5721,Arani,606.0
+5722,Cheyyar,606.0
+5723,Vandavasi,606.0
+5724,Polur,606.0
+5725,Chengam,606.0
+5726,Thandrampet,606.0
+5727,Tiruvannamalai,606.0
+0,Viluppuram,607.0
+5728,Gingee,607.0
+5729,Tindivanam,607.0
+5730,Vanur,607.0
+5731,Viluppuram,607.0
+5732,Tirukkoyilur,607.0
+5733,Sankarapuram,607.0
+5734,Kallakkurichi,607.0
+5735,Ulundurpettai,607.0
+0,Salem,608.0
+5736,Mettur,608.0
+5737,Omalur,608.0
+5738,Edappadi,608.0
+5739,Sankari,608.0
+5740,Salem,608.0
+5741,Yercaud,608.0
+5742,Vazhapadi,608.0
+5743,Attur,608.0
+5744,Gangavalli,608.0
+0,Namakkal,609.0
+5745,Tiruchengode,609.0
+5746,Rasipuram,609.0
+5747,Namakkal,609.0
+5748,Paramathi-Velur,609.0
+0,Erode,610.0
+5749,Sathyamangalam,610.0
+5750,Bhavani,610.0
+5751,Gobichettipalayam,610.0
+5752,Perundurai,610.0
+5753,Erode,610.0
+0,The Nilgiris,611.0
+5754,Panthalur,611.0
+5755,Gudalur,611.0
+5756,Udhagamandalam,611.0
+5757,Kotagiri,611.0
+5758,Coonoor,611.0
+5759,Kundah,611.0
+0,Dindigul,612.0
+5760,Palani,612.0
+5761,Oddanchatram,612.0
+5762,Vedasandur,612.0
+5763,Natham,612.0
+5764,Dindigul,612.0
+5765,Attur,612.0
+5766,Kodaikanal,612.0
+5767,Nilakkottai,612.0
+0,Karur,613.0
+5768,Aravakurichi,613.0
+5769,Karur,613.0
+5770,Krishnarayapuram,613.0
+5771,Kulithalai,613.0
+5772,Kadavur,613.0
+0,Tiruchirappalli,614.0
+5773,Thottiyam,614.0
+5774,Musiri,614.0
+5775,Thuraiyur,614.0
+5776,Manachanallur,614.0
+5777,Lalgudi,614.0
+5778,Srirangam,614.0
+5779,Tiruchirappalli,614.0
+5780,Thiruverumbur,614.0
+5781,Manapparai,614.0
+0,Perambalur,615.0
+5782,Veppanthattai,615.0
+5783,Perambalur,615.0
+5784,Kunnam,615.0
+0,Ariyalur,616.0
+5785,Sendurai,616.0
+5786,Udayarpalayam,616.0
+5787,Ariyalur,616.0
+0,Cuddalore,617.0
+5788,Panruti,617.0
+5789,Cuddalore,617.0
+5790,Kurinjipadi,617.0
+5791,Chidambaram,617.0
+5792,Kattumannarkoil,617.0
+5793,Virudhachalam,617.0
+5794,Tittakudi,617.0
+0,Nagapattinam,618.0
+5795,Sirkali,618.0
+5796,Mayiladuthurai,618.0
+5797,Kuthalam,618.0
+5798,Tharangambadi,618.0
+5799,Nagapattinam,618.0
+5800,Kilvelur,618.0
+5801,Thirukkuvalai,618.0
+5802,Vedaranyam,618.0
+0,Thiruvarur,619.0
+5803,Valangaiman,619.0
+5804,Kodavasal,619.0
+5805,Nannilam,619.0
+5806,Thiruvarur,619.0
+5807,Needamangalam,619.0
+5808,Mannargudi,619.0
+5809,Thiruthuraipoondi,619.0
+0,Thanjavur,620.0
+5810,Thiruvidaimarudur,620.0
+5811,Kumbakonam,620.0
+5812,Papanasam,620.0
+5813,Thiruvaiyaru,620.0
+5814,Thanjavur,620.0
+5815,Orathanadu,620.0
+5816,Pattukkottai,620.0
+5817,Peravurani,620.0
+0,Pudukkottai,621.0
+5818,Iluppur,621.0
+5819,Kulathur,621.0
+5820,Gandarvakkottai,621.0
+5821,Pudukkottai,621.0
+5822,Thirumayam,621.0
+5823,Ponnamaravathi,621.0
+5824,Alangudi,621.0
+5825,Karambakudi,621.0
+5826,Aranthangi,621.0
+5827,Manamelkudi,621.0
+5828,Avudayarkoil,621.0
+0,Sivaganga,622.0
+5829,Tirupathur,622.0
+5830,Karaikkudi,622.0
+5831,Devakottai,622.0
+5832,Sivaganga,622.0
+5833,Manamadurai,622.0
+5834,Ilayangudi,622.0
+0,Madurai,623.0
+5835,Melur,623.0
+5836,Madurai North,623.0
+5837,Vadipatti,623.0
+5838,Usilampatti,623.0
+5839,Peraiyur,623.0
+5840,Thirumangalam,623.0
+5841,Madurai South,623.0
+0,Theni,624.0
+5842,Bodinayakanur,624.0
+5843,Periyakulam,624.0
+5844,Theni,624.0
+5845,Uthamapalayam,624.0
+5846,Andipatti,624.0
+0,Virudhunagar,625.0
+5847,Rajapalayam,625.0
+5848,Srivilliputhur,625.0
+5849,Sivakasi,625.0
+5850,Virudhunagar,625.0
+5851,Kariapatti,625.0
+5852,Tiruchuli,625.0
+5853,Aruppukkottai,625.0
+5854,Sattur,625.0
+0,Ramanathapuram,626.0
+5855,Tiruvadanai,626.0
+5856,Paramakudi,626.0
+5857,Mudukulathur,626.0
+5858,Kamuthi,626.0
+5859,Kadaladi,626.0
+5860,Ramanathapuram,626.0
+5861,Rameswaram,626.0
+0,Thoothukkudi,627.0
+5862,Kovilpatti,627.0
+5863,Ettayapuram,627.0
+5864,Vilathikulam,627.0
+5865,Ottapidaram,627.0
+5866,Thoothukkudi,627.0
+5867,Srivaikuntam,627.0
+5868,Tiruchendur,627.0
+5869,Sathankulam,627.0
+0,Tirunelveli,628.0
+5870,Sivagiri,628.0
+5871,Sankarankoil,628.0
+5872,Veerakeralamputhur,628.0
+5873,Tenkasi,628.0
+5874,Shenkottai,628.0
+5875,Alangulam,628.0
+5876,Tirunelveli,628.0
+5877,Palayamkottai,628.0
+5878,Ambasamudram,628.0
+5879,Nanguneri,628.0
+5880,Radhapuram,628.0
+0,Kanniyakumari,629.0
+5881,Vilavancode,629.0
+5882,Kalkulam,629.0
+5883,Thovala,629.0
+5884,Agastheeswaram,629.0
+0,Dharmapuri,630.0
+5885,Palakkodu,630.0
+5886,Harur,630.0
+5887,Pappireddipatti,630.0
+5888,Dharmapuri,630.0
+5889,Pennagaram,630.0
+0,Krishnagiri,631.0
+5890,Hosur,631.0
+5891,Krishnagiri,631.0
+5892,Denkanikottai,631.0
+5893,Pochampalli,631.0
+5894,Uthangarai,631.0
+0,Coimbatore,632.0
+5895,Mettupalayam,632.0
+5896,Sulur,632.0
+5897,Coimbatore North,632.0
+5898,Coimbatore South,632.0
+5899,Pollachi,632.0
+5900,Valparai,632.0
+0,Tiruppur,633.0
+5901,Kangeyam,633.0
+5902,Dharapuram,633.0
+5903,Avanashi,633.0
+5904,Tiruppur,633.0
+5905,Palladam,633.0
+5906,Udumalaipettai,633.0
+5907,Madathukulam,633.0
+99999,Area not under any Sub-district,603.0
+0,PUDUCHERRY,0.0
+0,Yanam,634.0
+5908,Yanam Taluk,634.0
+0,Puducherry,635.0
+5909,Puducherry Taluk,635.0
+5910,Ozhukarai Taluk,635.0
+5911,Villianur Taluk,635.0
+5912,Bahour Taluk,635.0
+0,Mahe,636.0
+5913,Mahe Taluk,636.0
+0,Karaikal,637.0
+5914,Karaikal Taluk,637.0
+5915,Thirunallar Taluk,637.0
+0,ANDAMAN & NICOBAR ISLANDS,0.0
+0,Nicobars,638.0
+5916,Car Nicobar,638.0
+5917,Nancowry,638.0
+5918,Great Nicobar,638.0
+0,North  & Middle Andaman,639.0
+5919,Diglipur,639.0
+5920,Mayabunder,639.0
+5921,Rangat,639.0
+0,South Andaman,640.0
+5922,Ferrargunj,640.0
+5923,Port Blair,640.0
+5924,Little Andaman,640.0

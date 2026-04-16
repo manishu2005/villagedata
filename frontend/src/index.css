@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.input {
+  @apply w-full p-3 rounded-lg bg-white/20 text-white placeholder-gray-300 focus:outline-none;
+}
+
+.btn {
+  @apply w-full p-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg;
+}

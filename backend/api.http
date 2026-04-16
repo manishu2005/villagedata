@@ -1,0 +1,102 @@
+# ### Register
+# POST http://localhost:5000/api/v1/auth/register
+# Content-Type: application/json
+
+# {
+#   "email": "test@company.com",
+#   "password": "12345678",
+#   "bussinessName": "My Company",
+#   "phone": "9999999999"
+# }
+
+# ### Admin Login
+# POST http://localhost:5000/api/v1/auth/login
+# Content-Type: application/json
+
+# {
+#   "email": "mnish@villageapi.com",
+#   "password": "mnish@123"
+# }
+
+# ### Get all users
+# GET http://localhost:5000/api/v1/admin/users
+# Authorization: Bearer "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzc1ODAwOTE4LCJleHAiOjE3NzU4ODczMTh9.qpbW72IoV4hcUtt1m-h0QTEdlhP2Ju71s6BSe883kS0"
+
+# ###
+# PATCH http://localhost:5000/api/v1/admin/users/1/approve
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzc1ODAwOTE4LCJleHAiOjE3NzU4ODczMTh9.qpbW72IoV4hcUtt1m-h0QTEdlhP2Ju71s6BSe883kS0
+
+# ### User Login
+# POST http://localhost:5000/api/v1/auth/login
+# Content-Type: application/json
+
+# {
+#   "email": "test@company.com",
+#   "password": "12345678"
+# }
+
+# ### Create API Key
+# POST http://localhost:5000/api/v1/create-key
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6IlVTRVIiLCJpYXQiOjE3NzU4MDI5MTIsImV4cCI6MTc3NTg4OTMxMn0.kup_VjzQvMVr5Lfhe4Wl7WzYRHoOr3oQ5SJmRw-Djmk
+
+# ### Get villages
+# GET http://localhost:5000/api/v1/villages
+# x-api-key: ak_6226847aa5b4a62311a64c755fde8164
+# x-api-secret: as_ac89b6d9997fa18d0998c6e464002bae
+
+# ###
+# GET http://localhost:5000/api/v1/states
+
+# ###
+# GET http://localhost:5000/api/v1/states/1/districts
+
+# ###
+# GET http://localhost:5000/api/v1/districts/1/subdistricts
+
+
+# ###
+# GET http://localhost:5000/api/v1/subdistricts/1/villages?page=1&limit=10
+
+# ###
+# GET http://localhost:5000/api/v1/search?q=delhi
+# x-api-key: ak_6226847aa5b4a62311a64c755fde8164
+# x-api-secret: as_ac89b6d9997fa18d0998c6e464002bae
+
+# ###
+# GET http://localhost:5000/api/v1/requests-trend
+
+# ###
+# GET http://localhost:5000/api/v1/response-time
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6IlVTRVIiLCJpYXQiOjE3NzU4MDI5MTIsImV4cCI6MTc3NTg4OTMxMn0.kup_VjzQvMVr5Lfhe4Wl7WzYRHoOr3oQ5SJmRw-Djmk
+
+# ###
+# GET http://localhost:5000/api/v1/logs
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6IlVTRVIiLCJpYXQiOjE3NzU4MDI5MTIsImV4cCI6MTc3NTg4OTMxMn0.kup_VjzQvMVr5Lfhe4Wl7WzYRHoOr3oQ5SJmRw-Djmk
+
+# ###
+# GET http://localhost:5000/api/v1/states/1/districts
+
+# ###
+# PATCH http://localhost:5000/api/v1/admin/users/1/approve
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzc1ODAwOTE4LCJleHAiOjE3NzU4ODczMTh9.qpbW72IoV4hcUtt1m-h0QTEdlhP2Ju71s6BSe883kS0
+
+# ###
+# PATCH http://localhost:5000/api/v1/admin/users/1/reject
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzc1ODAwOTE4LCJleHAiOjE3NzU4ODczMTh9.qpbW72IoV4hcUtt1m-h0QTEdlhP2Ju71s6BSe883kS0
+
+# {
+#     "userId": 1,
+#     "reason": "Invalid GST documents"
+# }
+
+# ###
+# PATCH http://localhost:5000/api/v1/admin/users/1/suspend
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzc1ODAwOTE4LCJleHAiOjE3NzU4ODczMTh9.qpbW72IoV4hcUtt1m-h0QTEdlhP2Ju71s6BSe883kS0
+
+# ###
+# DELETE  http://localhost:5000/api/v1/admin/users/1
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzc1ODAwOTE4LCJleHAiOjE3NzU4ODczMTh9.qpbW72IoV4hcUtt1m-h0QTEdlhP2Ju71s6BSe883kS0
+
